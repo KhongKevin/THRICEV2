@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-28",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5462,
+      "category": "Science & Nature",
+      "answer": "Thigh",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The femoral arteries run the length of what five-letter body part whose largest muscle is the vastus lateralis?"
+        },
+        {
+          "points": 2,
+          "question": "The width of the pelvis and the angle of one's femurs determines if one has a \"gap,\" named for what location of the hamstrings?"
+        },
+        {
+          "points": 1,
+          "question": "Whether lean or thick, the region of the human body between the hip and the knee is called the WHAT?"
+        }
+      ]
+    },
+    {
+      "id": 5464,
+      "category": "Arts & Culture",
+      "answer": "Drumstick",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The light 7A is common in jazz, whereas the heavier 2B is preferred in hard rock. I'm talking about different types of what objects?"
+        },
+        {
+          "points": 2,
+          "question": "The bead, shaft, and butt are the parts of what musical implement that marching band corps often tape for protection?"
+        },
+        {
+          "points": 1,
+          "question": "Whether you're hitting a cymbal or a snare, you'll want what percussion instrument accessory that's typically made of wood?"
+        }
+      ]
+    },
+    {
+      "id": 5461,
+      "category": "Consumer Stuff",
+      "answer": "Stuffing",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"Farce\" and \"forcemeat\" are some of the archaic names for what mixed-up food found in recipe books as far backs as Ancient Rome?"
+        },
+        {
+          "points": 2,
+          "question": "Ruth Siems invented what boxed Stove Top product made with dried onions, celery, and parsley?"
+        },
+        {
+          "points": 1,
+          "question": "Noting food health hazards, the USDA does NOT recommend cooking what side of breadcrumbs and veggies inside of a turkey?"
+        }
+      ]
+    },
+    {
+      "id": 5469,
+      "category": "Social Sciences",
+      "answer": "Thanksgiving",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Celebrating the toppling of Maurice Bishop's government, in Grenada October 25th is known as \"WHAT Day\"?"
+        },
+        {
+          "points": 2,
+          "question": "Linked to the 1579 voyage of Martin Frobisher, Canadians observe what holiday on the second Monday in October?"
+        },
+        {
+          "points": 1,
+          "question": "Inspired by a meeting between the Wampanoag and the Pilgrims, in the U.S. what holiday occurs on the fourth Thursday in November?"
+        }
+      ]
+    },
+    {
+      "id": 5471,
+      "category": "Entertainment",
+      "answer": "The Leftovers",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Before she was Aunt Lydia in \"The Handmaid's Tale,\" Ann Dowd played cult leader Patti Levin in what supernatural drama?"
+        },
+        {
+          "points": 2,
+          "question": "Nora Durst works for the Department of Sudden Departure in what Tom Perrota novel-turned Justin Theroux-show?"
+        },
+        {
+          "points": 1,
+          "question": "After a rapture-like event causes 140 million to disappear, we follow those who remain on Earth, hence the title of what re-heatable HBO series?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1248,
+    "dailyId": "1291",
+    "retrievedAt": "2026-11-28T19:05:26.451424+00:00"
+  }
+}
