@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-29",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5483,
+      "category": "Entertainment",
+      "answer": "Cinderella",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Ann-Magret in \"10th Kingdom\" and Jessy Schram in \"Once Upon a Time\" both portrayed what public domain character?"
+        },
+        {
+          "points": 2,
+          "question": "Netflix's \"Steps\" focuses on the siblings of what classic character also played by Anna Kendrick in \"Into the Woods\"?"
+        },
+        {
+          "points": 1,
+          "question": "\"The Glass Slipper\" and \"If the Shoe Fits\" are adaptations of what fairy tale whose main character just wants to go the ball, dammit?"
+        }
+      ]
+    },
+    {
+      "id": 5482,
+      "category": "Consumer Stuff",
+      "answer": "Cyber Monday",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In a November 2005 press release describing consumer trends, Shop.org's Ellen Davis coined what two-word marketing term?"
+        },
+        {
+          "points": 2,
+          "question": "As opposed to the unofficial Sofa Sunday, the faster speeds of office wi-fi is what led what corporate holiday to occur on a weekday?"
+        },
+        {
+          "points": 1,
+          "question": "Known for its e-commerce and online shopping deals, in the U.S. what \"day\" occurs three days after Black Friday?"
+        }
+      ]
+    },
+    {
+      "id": 5466,
+      "category": "Arts & Culture",
+      "answer": "Grandma Moses",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"Catching the Thanksgiving Turkey\" is a work by what folk artist with a dedicated museum in Bennington, Vermont?"
+        },
+        {
+          "points": 2,
+          "question": "Only starting to paint around the age of 78, what artist used glitter for the snow in her maple syrup-inspired \"Sugaring Off\"?"
+        },
+        {
+          "points": 1,
+          "question": "Mother to ten kids with plenty of babes of their own, the artist behind the apt series \"Over the River\" is \"WHO Moses\"?"
+        }
+      ]
+    },
+    {
+      "id": 5480,
+      "category": "Social Sciences",
+      "answer": "Pueblo",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "An infamous submarine named after the cultural descendants of the Anasazi, the \"USS WHAT\" was captured by North Korea in 1968?"
+        },
+        {
+          "points": 2,
+          "question": "Rebelling against Spain in 1680, the medicine man Popé' united the Hopi, Zuni, and other members of what culture known for its use of adobe?"
+        },
+        {
+          "points": 1,
+          "question": "The Spanish word for \"town\" or \"dwelling\" gave us the name of both the communal houses and what people who lived in them in New Mexico and Arizona?"
+        }
+      ]
+    },
+    {
+      "id": 5484,
+      "category": "Science & Nature",
+      "answer": "Clownfish",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "All 30 species in what damselfish subfamily are born male and turn into females when/or if the lead fish dies?"
+        },
+        {
+          "points": 2,
+          "question": "Some anemone develop symbiotic relationships with what saltwater fish, whose mucus coating allows them to live inside their tentacles without being stung?"
+        },
+        {
+          "points": 1,
+          "question": "Kind of contrary to its message, \"Finding Nemo\" led to a boom in the pet trade for what orange-and-white-striped fish?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1249,
+    "dailyId": "1292",
+    "retrievedAt": "2026-11-29T19:31:07.470937+00:00"
+  }
+}

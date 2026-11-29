@@ -1,104 +1,104 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5462,
-      "category": "Science & Nature",
-      "answer": "Thigh",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The femoral arteries run the length of what five-letter body part whose largest muscle is the vastus lateralis?"
-        },
-        {
-          "points": 2,
-          "question": "The width of the pelvis and the angle of one's femurs determines if one has a \"gap,\" named for what location of the hamstrings?"
-        },
-        {
-          "points": 1,
-          "question": "Whether lean or thick, the region of the human body between the hip and the knee is called the WHAT?"
-        }
-      ]
-    },
-    {
-      "id": 5464,
-      "category": "Arts & Culture",
-      "answer": "Drumstick",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The light 7A is common in jazz, whereas the heavier 2B is preferred in hard rock. I'm talking about different types of what objects?"
-        },
-        {
-          "points": 2,
-          "question": "The bead, shaft, and butt are the parts of what musical implement that marching band corps often tape for protection?"
-        },
-        {
-          "points": 1,
-          "question": "Whether you're hitting a cymbal or a snare, you'll want what percussion instrument accessory that's typically made of wood?"
-        }
-      ]
-    },
-    {
-      "id": 5461,
-      "category": "Consumer Stuff",
-      "answer": "Stuffing",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "\"Farce\" and \"forcemeat\" are some of the archaic names for what mixed-up food found in recipe books as far backs as Ancient Rome?"
-        },
-        {
-          "points": 2,
-          "question": "Ruth Siems invented what boxed Stove Top product made with dried onions, celery, and parsley?"
-        },
-        {
-          "points": 1,
-          "question": "Noting food health hazards, the USDA does NOT recommend cooking what side of breadcrumbs and veggies inside of a turkey?"
-        }
-      ]
-    },
-    {
-      "id": 5469,
-      "category": "Social Sciences",
-      "answer": "Thanksgiving",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Celebrating the toppling of Maurice Bishop's government, in Grenada October 25th is known as \"WHAT Day\"?"
-        },
-        {
-          "points": 2,
-          "question": "Linked to the 1579 voyage of Martin Frobisher, Canadians observe what holiday on the second Monday in October?"
-        },
-        {
-          "points": 1,
-          "question": "Inspired by a meeting between the Wampanoag and the Pilgrims, in the U.S. what holiday occurs on the fourth Thursday in November?"
-        }
-      ]
-    },
-    {
-      "id": 5471,
+      "id": 5483,
       "category": "Entertainment",
-      "answer": "The Leftovers",
+      "answer": "Cinderella",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Before she was Aunt Lydia in \"The Handmaid's Tale,\" Ann Dowd played cult leader Patti Levin in what supernatural drama?"
+          "question": "Ann-Magret in \"10th Kingdom\" and Jessy Schram in \"Once Upon a Time\" both portrayed what public domain character?"
         },
         {
           "points": 2,
-          "question": "Nora Durst works for the Department of Sudden Departure in what Tom Perrota novel-turned Justin Theroux-show?"
+          "question": "Netflix's \"Steps\" focuses on the siblings of what classic character also played by Anna Kendrick in \"Into the Woods\"?"
         },
         {
           "points": 1,
-          "question": "After a rapture-like event causes 140 million to disappear, we follow those who remain on Earth, hence the title of what re-heatable HBO series?"
+          "question": "\"The Glass Slipper\" and \"If the Shoe Fits\" are adaptations of what fairy tale whose main character just wants to go the ball, dammit?"
+        }
+      ]
+    },
+    {
+      "id": 5482,
+      "category": "Consumer Stuff",
+      "answer": "Cyber Monday",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In a November 2005 press release describing consumer trends, Shop.org's Ellen Davis coined what two-word marketing term?"
+        },
+        {
+          "points": 2,
+          "question": "As opposed to the unofficial Sofa Sunday, the faster speeds of office wi-fi is what led what corporate holiday to occur on a weekday?"
+        },
+        {
+          "points": 1,
+          "question": "Known for its e-commerce and online shopping deals, in the U.S. what \"day\" occurs three days after Black Friday?"
+        }
+      ]
+    },
+    {
+      "id": 5466,
+      "category": "Arts & Culture",
+      "answer": "Grandma Moses",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"Catching the Thanksgiving Turkey\" is a work by what folk artist with a dedicated museum in Bennington, Vermont?"
+        },
+        {
+          "points": 2,
+          "question": "Only starting to paint around the age of 78, what artist used glitter for the snow in her maple syrup-inspired \"Sugaring Off\"?"
+        },
+        {
+          "points": 1,
+          "question": "Mother to ten kids with plenty of babes of their own, the artist behind the apt series \"Over the River\" is \"WHO Moses\"?"
+        }
+      ]
+    },
+    {
+      "id": 5480,
+      "category": "Social Sciences",
+      "answer": "Pueblo",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "An infamous submarine named after the cultural descendants of the Anasazi, the \"USS WHAT\" was captured by North Korea in 1968?"
+        },
+        {
+          "points": 2,
+          "question": "Rebelling against Spain in 1680, the medicine man Popé' united the Hopi, Zuni, and other members of what culture known for its use of adobe?"
+        },
+        {
+          "points": 1,
+          "question": "The Spanish word for \"town\" or \"dwelling\" gave us the name of both the communal houses and what people who lived in them in New Mexico and Arizona?"
+        }
+      ]
+    },
+    {
+      "id": 5484,
+      "category": "Science & Nature",
+      "answer": "Clownfish",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "All 30 species in what damselfish subfamily are born male and turn into females when/or if the lead fish dies?"
+        },
+        {
+          "points": 2,
+          "question": "Some anemone develop symbiotic relationships with what saltwater fish, whose mucus coating allows them to live inside their tentacles without being stung?"
+        },
+        {
+          "points": 1,
+          "question": "Kind of contrary to its message, \"Finding Nemo\" led to a boom in the pet trade for what orange-and-white-striped fish?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1248,
-    "dailyId": "1291",
-    "retrievedAt": "2026-11-28T19:05:26.451424+00:00"
+    "quizNumber": 1249,
+    "dailyId": "1292",
+    "retrievedAt": "2026-11-29T19:31:07.470937+00:00"
   }
 }
