@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-30",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5481,
+      "category": "Consumer Stuff",
+      "answer": "Biscuits",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Angel, drop, and cathead are some North American styles of what food that evolved from hardtack?"
+        },
+        {
+          "points": 2,
+          "question": "Often paired with tea, in the UK what word is used to describe baked goods like shortbread and chocolate chip cookies?"
+        },
+        {
+          "points": 1,
+          "question": "Buttermilk powder is used to make that cheesy Red Lobster bread known as \"Cheddar Bay WHATS\"?"
+        }
+      ]
+    },
+    {
+      "id": 5486,
+      "category": "Entertainment",
+      "answer": "Jenna Ortega",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What \"Klara and the Sun\" star did a riff on \"Death Becomes Her\" in the Sabrina Carpenter music video for \"Taste\"?"
+        },
+        {
+          "points": 2,
+          "question": "Breaking out as the young Jane in \"Jane the Virgin,\" what modern day scream queen has since appeared in \"X,\" \"Death of a Unicorn,\" and \"Scream VI\"?"
+        },
+        {
+          "points": 1,
+          "question": "Before appearing in \"Beetlejuice Beetlejuice,\" what famous Jenna auditioned for \"Wednesday\" while covered in fake blood?"
+        }
+      ]
+    },
+    {
+      "id": 5478,
+      "category": "Arts & Culture",
+      "answer": "Totem Pole",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Haida and Tlingit peoples are known for what style of art that can be memorial, mortuary, frontal, and shame-based in style?"
+        },
+        {
+          "points": 2,
+          "question": "A favorite Alaskan photo op! Raven and his wife Fogwoman appear on the 55-foot sculpture known as the \"Chief Johnson WHAT WHAT\"?"
+        },
+        {
+          "points": 1,
+          "question": "Red cedar trees are the preferred medium for what Indigenous structures that often depict various animals and carved faces in a vertical stack?"
+        }
+      ]
+    },
+    {
+      "id": 5479,
+      "category": "Social Sciences",
+      "answer": "Comanche",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "One of the few members of Custer's cavalry to survive the Battle of the Little Bighorn was a horse named for what tribe that broke off from the Shoshone?"
+        },
+        {
+          "points": 2,
+          "question": "Buffalo Hump and Quanah Parker were leaders of what \"Lords of the Southern Plains\" who fought a series of battles against the Texas Rangers?"
+        },
+        {
+          "points": 1,
+          "question": "Like Cherokee, there's a Jeep that's starts with \"C\" named for what people who had a long standing rivalry with the Apache?"
+        }
+      ]
+    },
+    {
+      "id": 5485,
+      "category": "Science & Nature",
+      "answer": "Measles",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Blue-white dots known as Koplik spots are an early symptom of what illness whose \"3 C's\" are cough, coryza, and conjunctivitis?"
+        },
+        {
+          "points": 2,
+          "question": "Whereas chickenpox is itchier and usually starts on the chest and back, the rash caused by what other virus starts around the hairline?"
+        },
+        {
+          "points": 1,
+          "question": "The MMR vaccine that prevents against mumps and rubella also defends against what disease that's had a resurgence in the U.S. in recent years?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1250,
+    "dailyId": "1293",
+    "retrievedAt": "2026-12-01T00:18:24.237020+00:00"
+  }
+}

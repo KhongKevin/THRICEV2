@@ -1,104 +1,104 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5483,
-      "category": "Entertainment",
-      "answer": "Cinderella",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Ann-Magret in \"10th Kingdom\" and Jessy Schram in \"Once Upon a Time\" both portrayed what public domain character?"
-        },
-        {
-          "points": 2,
-          "question": "Netflix's \"Steps\" focuses on the siblings of what classic character also played by Anna Kendrick in \"Into the Woods\"?"
-        },
-        {
-          "points": 1,
-          "question": "\"The Glass Slipper\" and \"If the Shoe Fits\" are adaptations of what fairy tale whose main character just wants to go the ball, dammit?"
-        }
-      ]
-    },
-    {
-      "id": 5482,
+      "id": 5481,
       "category": "Consumer Stuff",
-      "answer": "Cyber Monday",
+      "answer": "Biscuits",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "In a November 2005 press release describing consumer trends, Shop.org's Ellen Davis coined what two-word marketing term?"
+          "question": "Angel, drop, and cathead are some North American styles of what food that evolved from hardtack?"
         },
         {
           "points": 2,
-          "question": "As opposed to the unofficial Sofa Sunday, the faster speeds of office wi-fi is what led what corporate holiday to occur on a weekday?"
+          "question": "Often paired with tea, in the UK what word is used to describe baked goods like shortbread and chocolate chip cookies?"
         },
         {
           "points": 1,
-          "question": "Known for its e-commerce and online shopping deals, in the U.S. what \"day\" occurs three days after Black Friday?"
+          "question": "Buttermilk powder is used to make that cheesy Red Lobster bread known as \"Cheddar Bay WHATS\"?"
         }
       ]
     },
     {
-      "id": 5466,
+      "id": 5486,
+      "category": "Entertainment",
+      "answer": "Jenna Ortega",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What \"Klara and the Sun\" star did a riff on \"Death Becomes Her\" in the Sabrina Carpenter music video for \"Taste\"?"
+        },
+        {
+          "points": 2,
+          "question": "Breaking out as the young Jane in \"Jane the Virgin,\" what modern day scream queen has since appeared in \"X,\" \"Death of a Unicorn,\" and \"Scream VI\"?"
+        },
+        {
+          "points": 1,
+          "question": "Before appearing in \"Beetlejuice Beetlejuice,\" what famous Jenna auditioned for \"Wednesday\" while covered in fake blood?"
+        }
+      ]
+    },
+    {
+      "id": 5478,
       "category": "Arts & Culture",
-      "answer": "Grandma Moses",
+      "answer": "Totem Pole",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "\"Catching the Thanksgiving Turkey\" is a work by what folk artist with a dedicated museum in Bennington, Vermont?"
+          "question": "The Haida and Tlingit peoples are known for what style of art that can be memorial, mortuary, frontal, and shame-based in style?"
         },
         {
           "points": 2,
-          "question": "Only starting to paint around the age of 78, what artist used glitter for the snow in her maple syrup-inspired \"Sugaring Off\"?"
+          "question": "A favorite Alaskan photo op! Raven and his wife Fogwoman appear on the 55-foot sculpture known as the \"Chief Johnson WHAT WHAT\"?"
         },
         {
           "points": 1,
-          "question": "Mother to ten kids with plenty of babes of their own, the artist behind the apt series \"Over the River\" is \"WHO Moses\"?"
+          "question": "Red cedar trees are the preferred medium for what Indigenous structures that often depict various animals and carved faces in a vertical stack?"
         }
       ]
     },
     {
-      "id": 5480,
+      "id": 5479,
       "category": "Social Sciences",
-      "answer": "Pueblo",
+      "answer": "Comanche",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "An infamous submarine named after the cultural descendants of the Anasazi, the \"USS WHAT\" was captured by North Korea in 1968?"
+          "question": "One of the few members of Custer's cavalry to survive the Battle of the Little Bighorn was a horse named for what tribe that broke off from the Shoshone?"
         },
         {
           "points": 2,
-          "question": "Rebelling against Spain in 1680, the medicine man Popé' united the Hopi, Zuni, and other members of what culture known for its use of adobe?"
+          "question": "Buffalo Hump and Quanah Parker were leaders of what \"Lords of the Southern Plains\" who fought a series of battles against the Texas Rangers?"
         },
         {
           "points": 1,
-          "question": "The Spanish word for \"town\" or \"dwelling\" gave us the name of both the communal houses and what people who lived in them in New Mexico and Arizona?"
+          "question": "Like Cherokee, there's a Jeep that's starts with \"C\" named for what people who had a long standing rivalry with the Apache?"
         }
       ]
     },
     {
-      "id": 5484,
+      "id": 5485,
       "category": "Science & Nature",
-      "answer": "Clownfish",
+      "answer": "Measles",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "All 30 species in what damselfish subfamily are born male and turn into females when/or if the lead fish dies?"
+          "question": "Blue-white dots known as Koplik spots are an early symptom of what illness whose \"3 C's\" are cough, coryza, and conjunctivitis?"
         },
         {
           "points": 2,
-          "question": "Some anemone develop symbiotic relationships with what saltwater fish, whose mucus coating allows them to live inside their tentacles without being stung?"
+          "question": "Whereas chickenpox is itchier and usually starts on the chest and back, the rash caused by what other virus starts around the hairline?"
         },
         {
           "points": 1,
-          "question": "Kind of contrary to its message, \"Finding Nemo\" led to a boom in the pet trade for what orange-and-white-striped fish?"
+          "question": "The MMR vaccine that prevents against mumps and rubella also defends against what disease that's had a resurgence in the U.S. in recent years?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1249,
-    "dailyId": "1292",
-    "retrievedAt": "2026-11-29T19:31:07.470937+00:00"
+    "quizNumber": 1250,
+    "dailyId": "1293",
+    "retrievedAt": "2026-12-01T00:18:24.237020+00:00"
   }
 }
