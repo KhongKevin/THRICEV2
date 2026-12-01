@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5496,
+      "category": "Social Sciences",
+      "answer": "Arizona",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Barringer Meteorite Crater is a big ol' landmark in what Four Corners state where David Spade started his stand-up career?"
+        },
+        {
+          "points": 2,
+          "question": "It's the only Four Corners state with a WNBA team, and the most recent to be admitted to the United States. Name it."
+        },
+        {
+          "points": 1,
+          "question": "The Navajo Nation recognizes Daylight Saving Time, unlike the rest of which Four Corners state that shares the Hoover Dam with Nevada?"
+        }
+      ]
+    },
+    {
+      "id": 5500,
+      "category": "Entertainment",
+      "answer": "Winter",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Edgar whose group dropped the classic rock hit \"Frankenstein\" shares what surname with the lead singer of Geese?"
+        },
+        {
+          "points": 2,
+          "question": "The Alex who played Bill in the \"Bill & Ted\" movies and the Ariel who played Alex Dunphy on \"Modern Family\" share what cold last name?"
+        },
+        {
+          "points": 1,
+          "question": "Despite having no special ice powers, the MCU's Bucky Barnes is best known as The WHO Soldier?"
+        }
+      ]
+    },
+    {
+      "id": 5477,
+      "category": "Arts & Culture",
+      "answer": "Wendigo",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In Stephen King's \"Pet Sematary,\" the ground is cursed because of what type of malevolent spirit found in Cree and Ojibwe folklore?"
+        },
+        {
+          "points": 2,
+          "question": "Around the turn of the century, psychologists named a psychosis after what cannibalistic monster with a frozen heart?"
+        },
+        {
+          "points": 1,
+          "question": "Sometimes depicted with antlers, what giants from Algonquin myth are the namesake of a Hulk villain that starts with \"W\"?"
+        }
+      ]
+    },
+    {
+      "id": 5502,
+      "category": "Science & Nature",
+      "answer": "Golgi apparatus",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Slapping proteins into vesicles inside a cell is the job of what organelle named for an Italian scientist?"
+        },
+        {
+          "points": 2,
+          "question": "Holmgren and Kopsch were other names used in conjunction with what cell \"apparatus\" that started getting called a \"complex\" in the '50s?"
+        },
+        {
+          "points": 1,
+          "question": "\"Internal reticular apparatus\" was the original name given to what G-word protein packer in eukaryote cells?"
+        }
+      ]
+    },
+    {
+      "id": 5487,
+      "category": "Consumer Stuff",
+      "answer": "Menthol",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Lloyd \"Spud\" Hughes created \"Cooled Cigarettes\" back in the 1920s, with the addition of what ingredient?"
+        },
+        {
+          "points": 2,
+          "question": "Newport sports a green pack to indicate the presence of what supposedly refreshing ingredient?"
+        },
+        {
+          "points": 1,
+          "question": "1933, Kools cigarettes embraced what ingredient that really doesn't help your breath?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1251,
+    "dailyId": "1294",
+    "retrievedAt": "2026-12-01T08:22:18.267528+00:00"
+  }
+}

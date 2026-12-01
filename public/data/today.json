@@ -1,104 +1,104 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5481,
-      "category": "Consumer Stuff",
-      "answer": "Biscuits",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Angel, drop, and cathead are some North American styles of what food that evolved from hardtack?"
-        },
-        {
-          "points": 2,
-          "question": "Often paired with tea, in the UK what word is used to describe baked goods like shortbread and chocolate chip cookies?"
-        },
-        {
-          "points": 1,
-          "question": "Buttermilk powder is used to make that cheesy Red Lobster bread known as \"Cheddar Bay WHATS\"?"
-        }
-      ]
-    },
-    {
-      "id": 5486,
-      "category": "Entertainment",
-      "answer": "Jenna Ortega",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "What \"Klara and the Sun\" star did a riff on \"Death Becomes Her\" in the Sabrina Carpenter music video for \"Taste\"?"
-        },
-        {
-          "points": 2,
-          "question": "Breaking out as the young Jane in \"Jane the Virgin,\" what modern day scream queen has since appeared in \"X,\" \"Death of a Unicorn,\" and \"Scream VI\"?"
-        },
-        {
-          "points": 1,
-          "question": "Before appearing in \"Beetlejuice Beetlejuice,\" what famous Jenna auditioned for \"Wednesday\" while covered in fake blood?"
-        }
-      ]
-    },
-    {
-      "id": 5478,
-      "category": "Arts & Culture",
-      "answer": "Totem Pole",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The Haida and Tlingit peoples are known for what style of art that can be memorial, mortuary, frontal, and shame-based in style?"
-        },
-        {
-          "points": 2,
-          "question": "A favorite Alaskan photo op! Raven and his wife Fogwoman appear on the 55-foot sculpture known as the \"Chief Johnson WHAT WHAT\"?"
-        },
-        {
-          "points": 1,
-          "question": "Red cedar trees are the preferred medium for what Indigenous structures that often depict various animals and carved faces in a vertical stack?"
-        }
-      ]
-    },
-    {
-      "id": 5479,
+      "id": 5496,
       "category": "Social Sciences",
-      "answer": "Comanche",
+      "answer": "Arizona",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "One of the few members of Custer's cavalry to survive the Battle of the Little Bighorn was a horse named for what tribe that broke off from the Shoshone?"
+          "question": "The Barringer Meteorite Crater is a big ol' landmark in what Four Corners state where David Spade started his stand-up career?"
         },
         {
           "points": 2,
-          "question": "Buffalo Hump and Quanah Parker were leaders of what \"Lords of the Southern Plains\" who fought a series of battles against the Texas Rangers?"
+          "question": "It's the only Four Corners state with a WNBA team, and the most recent to be admitted to the United States. Name it."
         },
         {
           "points": 1,
-          "question": "Like Cherokee, there's a Jeep that's starts with \"C\" named for what people who had a long standing rivalry with the Apache?"
+          "question": "The Navajo Nation recognizes Daylight Saving Time, unlike the rest of which Four Corners state that shares the Hoover Dam with Nevada?"
         }
       ]
     },
     {
-      "id": 5485,
-      "category": "Science & Nature",
-      "answer": "Measles",
+      "id": 5500,
+      "category": "Entertainment",
+      "answer": "Winter",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Blue-white dots known as Koplik spots are an early symptom of what illness whose \"3 C's\" are cough, coryza, and conjunctivitis?"
+          "question": "The Edgar whose group dropped the classic rock hit \"Frankenstein\" shares what surname with the lead singer of Geese?"
         },
         {
           "points": 2,
-          "question": "Whereas chickenpox is itchier and usually starts on the chest and back, the rash caused by what other virus starts around the hairline?"
+          "question": "The Alex who played Bill in the \"Bill & Ted\" movies and the Ariel who played Alex Dunphy on \"Modern Family\" share what cold last name?"
         },
         {
           "points": 1,
-          "question": "The MMR vaccine that prevents against mumps and rubella also defends against what disease that's had a resurgence in the U.S. in recent years?"
+          "question": "Despite having no special ice powers, the MCU's Bucky Barnes is best known as The WHO Soldier?"
+        }
+      ]
+    },
+    {
+      "id": 5477,
+      "category": "Arts & Culture",
+      "answer": "Wendigo",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In Stephen King's \"Pet Sematary,\" the ground is cursed because of what type of malevolent spirit found in Cree and Ojibwe folklore?"
+        },
+        {
+          "points": 2,
+          "question": "Around the turn of the century, psychologists named a psychosis after what cannibalistic monster with a frozen heart?"
+        },
+        {
+          "points": 1,
+          "question": "Sometimes depicted with antlers, what giants from Algonquin myth are the namesake of a Hulk villain that starts with \"W\"?"
+        }
+      ]
+    },
+    {
+      "id": 5502,
+      "category": "Science & Nature",
+      "answer": "Golgi apparatus",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Slapping proteins into vesicles inside a cell is the job of what organelle named for an Italian scientist?"
+        },
+        {
+          "points": 2,
+          "question": "Holmgren and Kopsch were other names used in conjunction with what cell \"apparatus\" that started getting called a \"complex\" in the '50s?"
+        },
+        {
+          "points": 1,
+          "question": "\"Internal reticular apparatus\" was the original name given to what G-word protein packer in eukaryote cells?"
+        }
+      ]
+    },
+    {
+      "id": 5487,
+      "category": "Consumer Stuff",
+      "answer": "Menthol",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Lloyd \"Spud\" Hughes created \"Cooled Cigarettes\" back in the 1920s, with the addition of what ingredient?"
+        },
+        {
+          "points": 2,
+          "question": "Newport sports a green pack to indicate the presence of what supposedly refreshing ingredient?"
+        },
+        {
+          "points": 1,
+          "question": "1933, Kools cigarettes embraced what ingredient that really doesn't help your breath?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1250,
-    "dailyId": "1293",
-    "retrievedAt": "2026-12-01T00:18:24.237020+00:00"
+    "quizNumber": 1251,
+    "dailyId": "1294",
+    "retrievedAt": "2026-12-01T08:22:18.267528+00:00"
   }
 }
