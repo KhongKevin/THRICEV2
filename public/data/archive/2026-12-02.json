@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-02",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5494,
+      "category": "Entertainment",
+      "answer": "The Grinch",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Walmart's \"WhoKnewVille?\" campaign robbed Walton Goggins of his charm by casting him as what kids' book character?"
+        },
+        {
+          "points": 2,
+          "question": "The highest-grossing Christmas film of all time hit theaters in 2018, starring Benedict Cumberbatch as what character?"
+        },
+        {
+          "points": 1,
+          "question": "Roger Ebert panned it as \"a dank, eerie, weird movie about a sour creature,\" but Ron Howard's 2000 Dr. Seuss film still became a classic thanks largely to Jim Carrey as what holiday hater?"
+        }
+      ]
+    },
+    {
+      "id": 5495,
+      "category": "Social Sciences",
+      "answer": "Yellow",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Alabama's state nickname and state bird have what color in their name?"
+        },
+        {
+          "points": 2,
+          "question": "Constantly filling up with silt that changes the shade of its waters, the sea to South Korea's west is named for what color?"
+        },
+        {
+          "points": 1,
+          "question": "I wrote a question, I wrote a question for you, and it was called what color in the name of China's second-longest river?"
+        }
+      ]
+    },
+    {
+      "id": 5492,
+      "category": "Consumer Stuff",
+      "answer": "Absolut",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Up until 2021, \"Country of Sweden\" appeared in beautiful cursive on the logo for what vodka brand?"
+        },
+        {
+          "points": 2,
+          "question": "American boycotts of Soviet booze, as well as collabs with Keith Haring and Andy Warhol gave a huge '80s boost to what vodka brand?"
+        },
+        {
+          "points": 1,
+          "question": "What vodka brand had to drop an \"e\" from their name because they couldn't trademark a certain common adjective in the United States?"
+        }
+      ]
+    },
+    {
+      "id": 5497,
+      "category": "Science & Nature",
+      "answer": "Slope",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "How much inclined soil or rock faces can withstand or undergo movement is the gist of a geologic condition known as WHAT stability?"
+        },
+        {
+          "points": 2,
+          "question": "Rise over run is the basic formula for determining what math ratio?"
+        },
+        {
+          "points": 1,
+          "question": "The ratio is usually denoted by an \"m\" and shares what S-word name with a thing you schuss down on a ski, uh, run?"
+        }
+      ]
+    },
+    {
+      "id": 5489,
+      "category": "Arts & Culture",
+      "answer": "1950s",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Chinua Achebe's \"Things Fall Apart\" came out near the end of what decade that would be the final years of Nigeria living under British colonial rule?"
+        },
+        {
+          "points": 2,
+          "question": "William Golding dropped \"The Lord of the Flies\" a couple of years after Operation Ivy dropped the first full-scale H-bomb test, near the beginning of what decade?"
+        },
+        {
+          "points": 1,
+          "question": "Kerouac's \"On the Road\" vroomed into booksellers a year after Ike enacted the Interstate Highway System, in the middle of what decade?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1252,
+    "dailyId": "1295",
+    "retrievedAt": "2026-12-02T09:20:51.620318+00:00"
+  }
+}

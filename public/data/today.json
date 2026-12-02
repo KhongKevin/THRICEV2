@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5496,
-      "category": "Social Sciences",
-      "answer": "Arizona",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The Barringer Meteorite Crater is a big ol' landmark in what Four Corners state where David Spade started his stand-up career?"
-        },
-        {
-          "points": 2,
-          "question": "It's the only Four Corners state with a WNBA team, and the most recent to be admitted to the United States. Name it."
-        },
-        {
-          "points": 1,
-          "question": "The Navajo Nation recognizes Daylight Saving Time, unlike the rest of which Four Corners state that shares the Hoover Dam with Nevada?"
-        }
-      ]
-    },
-    {
-      "id": 5500,
+      "id": 5494,
       "category": "Entertainment",
-      "answer": "Winter",
+      "answer": "The Grinch",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The Edgar whose group dropped the classic rock hit \"Frankenstein\" shares what surname with the lead singer of Geese?"
+          "question": "Walmart's \"WhoKnewVille?\" campaign robbed Walton Goggins of his charm by casting him as what kids' book character?"
         },
         {
           "points": 2,
-          "question": "The Alex who played Bill in the \"Bill & Ted\" movies and the Ariel who played Alex Dunphy on \"Modern Family\" share what cold last name?"
+          "question": "The highest-grossing Christmas film of all time hit theaters in 2018, starring Benedict Cumberbatch as what character?"
         },
         {
           "points": 1,
-          "question": "Despite having no special ice powers, the MCU's Bucky Barnes is best known as The WHO Soldier?"
+          "question": "Roger Ebert panned it as \"a dank, eerie, weird movie about a sour creature,\" but Ron Howard's 2000 Dr. Seuss film still became a classic thanks largely to Jim Carrey as what holiday hater?"
         }
       ]
     },
     {
-      "id": 5477,
-      "category": "Arts & Culture",
-      "answer": "Wendigo",
+      "id": 5495,
+      "category": "Social Sciences",
+      "answer": "Yellow",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "In Stephen King's \"Pet Sematary,\" the ground is cursed because of what type of malevolent spirit found in Cree and Ojibwe folklore?"
+          "question": "Alabama's state nickname and state bird have what color in their name?"
         },
         {
           "points": 2,
-          "question": "Around the turn of the century, psychologists named a psychosis after what cannibalistic monster with a frozen heart?"
+          "question": "Constantly filling up with silt that changes the shade of its waters, the sea to South Korea's west is named for what color?"
         },
         {
           "points": 1,
-          "question": "Sometimes depicted with antlers, what giants from Algonquin myth are the namesake of a Hulk villain that starts with \"W\"?"
+          "question": "I wrote a question, I wrote a question for you, and it was called what color in the name of China's second-longest river?"
         }
       ]
     },
     {
-      "id": 5502,
-      "category": "Science & Nature",
-      "answer": "Golgi apparatus",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Slapping proteins into vesicles inside a cell is the job of what organelle named for an Italian scientist?"
-        },
-        {
-          "points": 2,
-          "question": "Holmgren and Kopsch were other names used in conjunction with what cell \"apparatus\" that started getting called a \"complex\" in the '50s?"
-        },
-        {
-          "points": 1,
-          "question": "\"Internal reticular apparatus\" was the original name given to what G-word protein packer in eukaryote cells?"
-        }
-      ]
-    },
-    {
-      "id": 5487,
+      "id": 5492,
       "category": "Consumer Stuff",
-      "answer": "Menthol",
+      "answer": "Absolut",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Lloyd \"Spud\" Hughes created \"Cooled Cigarettes\" back in the 1920s, with the addition of what ingredient?"
+          "question": "Up until 2021, \"Country of Sweden\" appeared in beautiful cursive on the logo for what vodka brand?"
         },
         {
           "points": 2,
-          "question": "Newport sports a green pack to indicate the presence of what supposedly refreshing ingredient?"
+          "question": "American boycotts of Soviet booze, as well as collabs with Keith Haring and Andy Warhol gave a huge '80s boost to what vodka brand?"
         },
         {
           "points": 1,
-          "question": "1933, Kools cigarettes embraced what ingredient that really doesn't help your breath?"
+          "question": "What vodka brand had to drop an \"e\" from their name because they couldn't trademark a certain common adjective in the United States?"
+        }
+      ]
+    },
+    {
+      "id": 5497,
+      "category": "Science & Nature",
+      "answer": "Slope",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "How much inclined soil or rock faces can withstand or undergo movement is the gist of a geologic condition known as WHAT stability?"
+        },
+        {
+          "points": 2,
+          "question": "Rise over run is the basic formula for determining what math ratio?"
+        },
+        {
+          "points": 1,
+          "question": "The ratio is usually denoted by an \"m\" and shares what S-word name with a thing you schuss down on a ski, uh, run?"
+        }
+      ]
+    },
+    {
+      "id": 5489,
+      "category": "Arts & Culture",
+      "answer": "1950s",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Chinua Achebe's \"Things Fall Apart\" came out near the end of what decade that would be the final years of Nigeria living under British colonial rule?"
+        },
+        {
+          "points": 2,
+          "question": "William Golding dropped \"The Lord of the Flies\" a couple of years after Operation Ivy dropped the first full-scale H-bomb test, near the beginning of what decade?"
+        },
+        {
+          "points": 1,
+          "question": "Kerouac's \"On the Road\" vroomed into booksellers a year after Ike enacted the Interstate Highway System, in the middle of what decade?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1251,
-    "dailyId": "1294",
-    "retrievedAt": "2026-12-01T08:22:18.267528+00:00"
+    "quizNumber": 1252,
+    "dailyId": "1295",
+    "retrievedAt": "2026-12-02T09:20:51.620318+00:00"
   }
 }
