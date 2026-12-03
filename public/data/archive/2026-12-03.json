@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-03",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5509,
+      "category": "Entertainment",
+      "answer": "Up",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Director Pete Doctor's daughter did the voice of Ellie and drew the artwork in her adventure book featured in what 2009 film?"
+        },
+        {
+          "points": 2,
+          "question": "One of three animated films that have been nominated for Best Picture, what movie follows the story of Carl Fredricksen as he travels to Paradise Falls?"
+        },
+        {
+          "points": 1,
+          "question": "The Wilderness Explorer Russell and the talking dog Dug both appear in what Pixar film about a house that flies using balloons?"
+        }
+      ]
+    },
+    {
+      "id": 5507,
+      "category": "Social Sciences",
+      "answer": "George S. Patton",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Before leading the siege of Casablanca as part of Operation Torch, who represented the US at the 1912 Olympics in the first ever modern pentathlon?"
+        },
+        {
+          "points": 2,
+          "question": "Used only as a diversion on D-Day, what general was temporarily relieved of command for slapping two shell-shocked soldiers during the Sicily Campaign?"
+        },
+        {
+          "points": 1,
+          "question": "Ten-hut! George C. Scott famously played what other George who led American forces in WWII and was known as \"Old Blood and Guts\"?"
+        }
+      ]
+    },
+    {
+      "id": 5490,
+      "category": "Consumer Stuff",
+      "answer": "Nutter Butter",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A kid named Aidan with a legume cookie-shaped head popped up in some bizarre 2023 Tik Toks for what Nabisco cookies?"
+        },
+        {
+          "points": 2,
+          "question": "Robert B. Parker's detective Spenser derided what Nabisco sandwich cookie as tasting \"like a peanut-flavored matchbook\"?"
+        },
+        {
+          "points": 1,
+          "question": "“N is for the way you nut at me.” So went a 2022 tweet from what Nabisco peanut butter cookie that lost its damn mind?"
+        }
+      ]
+    },
+    {
+      "id": 5498,
+      "category": "Science & Nature",
+      "answer": "Greenhouse",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Via an experiment where he lined a glass vase with cork, the physicist Joseph Fournier is credited with discovering the \"WHAT effect\"?"
+        },
+        {
+          "points": 2,
+          "question": "Like the clouds on Venus, water vapor, methane, and CO2 absorb then re-emit infrared radiation and are known as \"WHAT gases\"?"
+        },
+        {
+          "points": 1,
+          "question": "Trapping the sun's heat inside, one of the causes of climate change is how our atmosphere functions like what glass building where plants are grown?"
+        }
+      ]
+    },
+    {
+      "id": 5488,
+      "category": "Arts & Culture",
+      "answer": "Louvre",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "If you've ever wanted a cardigan of Claude Lorrain's \"Seaport at Sunset,\" there's an agnès b.-designed one for sale from what major museum?"
+        },
+        {
+          "points": 2,
+          "question": "Lancôme paired Zendaya with the Nike of Samothrace in their collab with what ginormous European museum?"
+        },
+        {
+          "points": 1,
+          "question": "Labubu went apple-faced and smiled mercurially in tributes to Magritte's \"Son of Man\" and Da Vinci's \"Mona Lisa\" for Pop Mart's collab with what Parisian museum?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1253,
+    "dailyId": "1296",
+    "retrievedAt": "2026-12-03T13:47:02.359604+00:00"
+  }
+}
