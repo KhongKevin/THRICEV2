@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5509,
-      "category": "Entertainment",
-      "answer": "Up",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Director Pete Doctor's daughter did the voice of Ellie and drew the artwork in her adventure book featured in what 2009 film?"
-        },
-        {
-          "points": 2,
-          "question": "One of three animated films that have been nominated for Best Picture, what movie follows the story of Carl Fredricksen as he travels to Paradise Falls?"
-        },
-        {
-          "points": 1,
-          "question": "The Wilderness Explorer Russell and the talking dog Dug both appear in what Pixar film about a house that flies using balloons?"
-        }
-      ]
-    },
-    {
-      "id": 5507,
-      "category": "Social Sciences",
-      "answer": "George S. Patton",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Before leading the siege of Casablanca as part of Operation Torch, who represented the US at the 1912 Olympics in the first ever modern pentathlon?"
-        },
-        {
-          "points": 2,
-          "question": "Used only as a diversion on D-Day, what general was temporarily relieved of command for slapping two shell-shocked soldiers during the Sicily Campaign?"
-        },
-        {
-          "points": 1,
-          "question": "Ten-hut! George C. Scott famously played what other George who led American forces in WWII and was known as \"Old Blood and Guts\"?"
-        }
-      ]
-    },
-    {
-      "id": 5490,
+      "id": 5491,
       "category": "Consumer Stuff",
-      "answer": "Nutter Butter",
+      "answer": "Diablo",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "A kid named Aidan with a legume cookie-shaped head popped up in some bizarre 2023 Tik Toks for what Nabisco cookies?"
+          "question": "Released in the '90s, Lamborghini's first all-wheel drive model shared what name with a hot sauce-infused sandwich from \"Smokey and the Bandit\"?"
         },
         {
           "points": 2,
-          "question": "Robert B. Parker's detective Spenser derided what Nabisco sandwich cookie as tasting \"like a peanut-flavored matchbook\"?"
+          "question": "A Buck's fizz made with tequila, lime juice, and crème de cassis shares what Spanish name with an infernal Blizzard dungeon crawler game?"
         },
         {
           "points": 1,
-          "question": "“N is for the way you nut at me.” So went a 2022 tweet from what Nabisco peanut butter cookie that lost its damn mind?"
+          "question": "Taco Bell's spiciest sauce shares what hellish name with the screenwriter of \"Juno\" and \"Jennifer's Body\"?"
         }
       ]
     },
     {
-      "id": 5498,
-      "category": "Science & Nature",
-      "answer": "Greenhouse",
+      "id": 5506,
+      "category": "Social Sciences",
+      "answer": "Aristotle",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Via an experiment where he lined a glass vase with cork, the physicist Joseph Fournier is credited with discovering the \"WHAT effect\"?"
+          "question": "Hamartia is defined in \"Poetics\" and dolphins are separated from fish in \"History of Animals,\" both by what polymath?"
         },
         {
           "points": 2,
-          "question": "Like the clouds on Venus, water vapor, methane, and CO2 absorb then re-emit infrared radiation and are known as \"WHAT gases\"?"
+          "question": "King Philip II of Macedon hired what ancient author of the \"Nicomachean Ethics\" to tutor a young Alexander the Great?"
         },
         {
           "points": 1,
-          "question": "Trapping the sun's heat inside, one of the causes of climate change is how our atmosphere functions like what glass building where plants are grown?"
+          "question": "Socrates taught Plato, who in turn taught what other Greek philosopher known for his empiricism and formal use of logic?"
         }
       ]
     },
     {
-      "id": 5488,
+      "id": 5493,
+      "category": "Entertainment",
+      "answer": "Radiohead",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A wild old oak tree in Savernake Forest inspired what band to name an album \"The King of Limbs\"?"
+        },
+        {
+          "points": 2,
+          "question": "\"Pablo, honey? Please come to Florida.\" That's from a Jerky Boys prank call that inspired the title of what band's 1993 debut album?"
+        },
+        {
+          "points": 1,
+          "question": "\"Well, tell him to unblock it. It's our song.\" So said Thom Yorke about Prince blocking a YouTube video of his Coachella cover of band's \"Creep\"?"
+        }
+      ]
+    },
+    {
+      "id": 5508,
       "category": "Arts & Culture",
-      "answer": "Louvre",
+      "answer": "Pop Art",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "If you've ever wanted a cardigan of Claude Lorrain's \"Seaport at Sunset,\" there's an agnès b.-designed one for sale from what major museum?"
+          "question": "The UK's Independent Group was the precursor to what art style typified by Robert Rauschenberg's \"Combines\" and Jasper Johns's \"Flag\"?"
         },
         {
           "points": 2,
-          "question": "Lancôme paired Zendaya with the Nike of Samothrace in their collab with what ginormous European museum?"
+          "question": "Roy Lichtenstein made comic-book inspired paintings as part of what 1950s art movement that rejected abstract expressionism in favor of more consumerist styles?"
         },
         {
           "points": 1,
-          "question": "Labubu went apple-faced and smiled mercurially in tributes to Magritte's \"Son of Man\" and Da Vinci's \"Mona Lisa\" for Pop Mart's collab with what Parisian museum?"
+          "question": "Like the glittery genre of music today, noted soup can painter Andy Warhol appealed to mass culture as part of the \"WHAT Art\" movement?"
+        }
+      ]
+    },
+    {
+      "id": 5504,
+      "category": "Science & Nature",
+      "answer": "Catfish",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Shinto blames earthquakes on Namazu, a member of what barbel-sporting fish family that's formally known as Siluriformes?"
+        },
+        {
+          "points": 2,
+          "question": "Bullhead and Mekong giant are a couple of varieties of what bottom-feeding fish that you can catch by \"noodling\"?"
+        },
+        {
+          "points": 1,
+          "question": "\"Mudcats\" and \"chuckleheads\" are other names for what fry-able fish that kinda look like they have whiskers?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1253,
-    "dailyId": "1296",
-    "retrievedAt": "2026-12-03T13:47:02.359604+00:00"
+    "quizNumber": 1254,
+    "dailyId": "1297",
+    "retrievedAt": "2026-12-04T08:40:35.374739+00:00"
   }
 }

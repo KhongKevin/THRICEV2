@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5491,
+      "category": "Consumer Stuff",
+      "answer": "Diablo",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Released in the '90s, Lamborghini's first all-wheel drive model shared what name with a hot sauce-infused sandwich from \"Smokey and the Bandit\"?"
+        },
+        {
+          "points": 2,
+          "question": "A Buck's fizz made with tequila, lime juice, and crème de cassis shares what Spanish name with an infernal Blizzard dungeon crawler game?"
+        },
+        {
+          "points": 1,
+          "question": "Taco Bell's spiciest sauce shares what hellish name with the screenwriter of \"Juno\" and \"Jennifer's Body\"?"
+        }
+      ]
+    },
+    {
+      "id": 5506,
+      "category": "Social Sciences",
+      "answer": "Aristotle",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Hamartia is defined in \"Poetics\" and dolphins are separated from fish in \"History of Animals,\" both by what polymath?"
+        },
+        {
+          "points": 2,
+          "question": "King Philip II of Macedon hired what ancient author of the \"Nicomachean Ethics\" to tutor a young Alexander the Great?"
+        },
+        {
+          "points": 1,
+          "question": "Socrates taught Plato, who in turn taught what other Greek philosopher known for his empiricism and formal use of logic?"
+        }
+      ]
+    },
+    {
+      "id": 5493,
+      "category": "Entertainment",
+      "answer": "Radiohead",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A wild old oak tree in Savernake Forest inspired what band to name an album \"The King of Limbs\"?"
+        },
+        {
+          "points": 2,
+          "question": "\"Pablo, honey? Please come to Florida.\" That's from a Jerky Boys prank call that inspired the title of what band's 1993 debut album?"
+        },
+        {
+          "points": 1,
+          "question": "\"Well, tell him to unblock it. It's our song.\" So said Thom Yorke about Prince blocking a YouTube video of his Coachella cover of band's \"Creep\"?"
+        }
+      ]
+    },
+    {
+      "id": 5508,
+      "category": "Arts & Culture",
+      "answer": "Pop Art",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The UK's Independent Group was the precursor to what art style typified by Robert Rauschenberg's \"Combines\" and Jasper Johns's \"Flag\"?"
+        },
+        {
+          "points": 2,
+          "question": "Roy Lichtenstein made comic-book inspired paintings as part of what 1950s art movement that rejected abstract expressionism in favor of more consumerist styles?"
+        },
+        {
+          "points": 1,
+          "question": "Like the glittery genre of music today, noted soup can painter Andy Warhol appealed to mass culture as part of the \"WHAT Art\" movement?"
+        }
+      ]
+    },
+    {
+      "id": 5504,
+      "category": "Science & Nature",
+      "answer": "Catfish",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Shinto blames earthquakes on Namazu, a member of what barbel-sporting fish family that's formally known as Siluriformes?"
+        },
+        {
+          "points": 2,
+          "question": "Bullhead and Mekong giant are a couple of varieties of what bottom-feeding fish that you can catch by \"noodling\"?"
+        },
+        {
+          "points": 1,
+          "question": "\"Mudcats\" and \"chuckleheads\" are other names for what fry-able fish that kinda look like they have whiskers?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1254,
+    "dailyId": "1297",
+    "retrievedAt": "2026-12-04T08:40:35.374739+00:00"
+  }
+}
