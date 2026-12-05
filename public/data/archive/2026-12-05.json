@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-05",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5514,
+      "category": "Consumer Stuff",
+      "answer": "Latke",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Before the arrival of New World crops, ricotta cheese or buckwheat were used to make what schmaltz-fried dish?"
+        },
+        {
+          "points": 2,
+          "question": "The University of Chicago holds an annual debate over whether the Purim dish hamantashen is better than what oily applesauce dippers?"
+        },
+        {
+          "points": 1,
+          "question": "Good with sour cream, too.! What fried potato-and-egg-yolk dish gets its name from the Yiddish word for \"pancake\"?"
+        }
+      ]
+    },
+    {
+      "id": 5515,
+      "category": "Arts & Culture",
+      "answer": "Golem",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Film scholars claim Boris Karloff's take on \"Frankenstein\" was influenced by 1920 Paul Wegener and Carl Boese movie \"Der WHAT\"?"
+        },
+        {
+          "points": 2,
+          "question": "Writing the word for \"truth\" on its forehead, Rabbi Judah Loew is best known for bringing to life what automaton to protect the Jews of Prague?"
+        },
+        {
+          "points": 1,
+          "question": "RPGs like \"Dungeons and Dragons\" include stone, iron, and even flesh variants on what animatronic monster made of clay?"
+        }
+      ]
+    },
+    {
+      "id": 5511,
+      "category": "Social Sciences",
+      "answer": "John Locke",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Carolina colony constitution was drafted in part by what political theorist behind \"An Essay Concerning Human Understanding\"?"
+        },
+        {
+          "points": 2,
+          "question": "He's no Calvin, but what advocate of life, liberty, and property is often described as a ideological rival to Thomas Hobbes?"
+        },
+        {
+          "points": 1,
+          "question": "That bald guy on \"Lost\" was named after what English philosopher who maintained that natural rights were the, um, key to good governance?"
+        }
+      ]
+    },
+    {
+      "id": 5501,
+      "category": "Science & Nature",
+      "answer": "Caduceus",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The US Surgeon General's emblem crosses an anchor with what symbol that gets its name from the Ancient Greek for \"herald's wand\"?"
+        },
+        {
+          "points": 2,
+          "question": "The main symbol for medical professions is the Rod of Asclepius, except in the US where it's confused with what snakier messenger symbol?"
+        },
+        {
+          "points": 1,
+          "question": "Wrap two snakes around a winged staff and you get what Hermes-approved symbol that anagrams to CAUCUSED?"
+        }
+      ]
+    },
+    {
+      "id": 5512,
+      "category": "Entertainment",
+      "answer": "Hanukkah",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Jeremy Jordan plays New York \"deli royalty\" who falls for his rival, in the Hallmark original \"WHAT on Rye\"?"
+        },
+        {
+          "points": 2,
+          "question": "\"American Tail\" opens with the mice celebrating what holiday that's also depicted in the 1995 direct-to-video film \"Maccabees\"?"
+        },
+        {
+          "points": 1,
+          "question": "Adam Sandler's \"Eight Crazy Nights\" takes place in and around what Festival of Lights that started at sundown on December 4 this year?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1255,
+    "dailyId": "1298",
+    "retrievedAt": "2026-12-05T19:28:28.290779+00:00"
+  }
+}
