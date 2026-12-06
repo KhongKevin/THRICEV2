@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5523,
+      "category": "Consumer Stuff",
+      "answer": "Chocolate / Cacao",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Aztec ruler Moctezuma II reportedly chugged 50 cups a day of a beverage infused with what foodstuff"
+        },
+        {
+          "points": 2,
+          "question": "Loft's Candies is thought to be the first company to make Hanukkah gelt out of what substance?"
+        },
+        {
+          "points": 1,
+          "question": "Rodolphe Lindt developed the \"conching\" method of refining what delicious sweet that Milton S. Hershey called \"a permanent thing\"?"
+        }
+      ]
+    },
+    {
+      "id": 5510,
+      "category": "Entertainment",
+      "answer": "Shazam",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The stamina of Atlas, the power of Zeus, and the speed of Mercury are all possessed by the comic book superhero known for what catchphrase?"
+        },
+        {
+          "points": 2,
+          "question": "Marvel claiming a trademark on a certain word is the reason that Billy Batson's alter ego goes by what shout-able name?"
+        },
+        {
+          "points": 1,
+          "question": "No relation to the Shaq genie movie, Zachary Levi starred in what 2019 DC film about a young boy who can transform into a superhero?"
+        }
+      ]
+    },
+    {
+      "id": 5516,
+      "category": "Science & Nature",
+      "answer": "Oil",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Suspending the nonpolar substance between electrodes, elementary charge was demonstrated in 1909 via the \"WHAT drop experiment\"?"
+        },
+        {
+          "points": 2,
+          "question": "Triglycerides that are not solids or gases at room temperature fall into what group of liquids that are insoluble to water and usually flammable?"
+        },
+        {
+          "points": 1,
+          "question": "Like the greasy stuff made from canola and olives, another name for distilled petroleum is \"mineral WHAT\"?"
+        }
+      ]
+    },
+    {
+      "id": 5520,
+      "category": "Arts & Culture",
+      "answer": "Mark Rothko",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Barnett Newman's \"Broken Obelisk\" is on display in a Houston \"chapel\" alongside with fourteen paintings by what Latvian-American?"
+        },
+        {
+          "points": 2,
+          "question": "The play \"Red\" follows what artist as he makes the color field paintings he ultimately refused to hang in NYC's Seagram Building?"
+        },
+        {
+          "points": 1,
+          "question": "Sublime, bro! Luis from \"Ant-Man\" is a big fan of the colorful rectangles painted by what abstract expressionist named Mark?"
+        }
+      ]
+    },
+    {
+      "id": 5531,
+      "category": "Social Sciences",
+      "answer": "Yarmulke",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Catholic cardinals often wear a scarlet hat called a zucchetto that's eerily similar to what headgear that can be worn under a shtreimel?"
+        },
+        {
+          "points": 2,
+          "question": "\"Cover your head so that the fear of heaven may be upon you,\" so goes Talmud Shabbat 156b, one of the sources for what caps?"
+        },
+        {
+          "points": 1,
+          "question": "When not sleeping or bathing, Orthodox Jewish men wear what flat skullcaps that most other Jews only wear during prayer?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1256,
+    "dailyId": "1299",
+    "retrievedAt": "2026-12-06T19:28:50.222273+00:00"
+  }
+}
