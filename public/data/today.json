@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5522,
+      "id": 5525,
       "category": "Consumer Stuff",
-      "answer": "Rye",
+      "answer": "Dill",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "LSD was synthesized from the ergot-causing fungus C. purpurea, commonly found on what crop used in sissel bread?"
+          "question": "Per Roman myth, Anethus was turned into what plant that, along with sour cream, is used to garnish borscht?"
         },
         {
           "points": 2,
-          "question": "As opposed to wheat, pumpernickel is made from what hardy cereal that's also found in certain beers and whiskey?"
+          "question": "No relation to that boy from \"To Kill a Mockingbird,\" what member of the celery family is supposed to help with bloated or upset stomachs?"
         },
         {
           "points": 1,
-          "question": "Referring to a metaphor for the innocence of childhood, J.D. Salinger wrote \"The Catcher in the WHAT\"?"
+          "question": "As opposed to those sweet ones, what type of pickle gets its name from the herb it's soaked with?"
         }
       ]
     },
     {
-      "id": 5519,
+      "id": 5521,
       "category": "Arts & Culture",
-      "answer": "Hora",
+      "answer": "Mel Brooks",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The word \"chorus\" comes from the same Greek root as the name of what dance popularized in 1924 by the choreographer Baruch Agadati?"
+          "question": "The Eartha Kitt vehicle \"Shinbone Alley\" is a lesser-known musical from what longtime Thomas Meehan collaborator?"
         },
         {
           "points": 2,
-          "question": "Romanian unification is commonly celebrated with what style of circle dance that's associated with the song \"Hava Nagila\"?"
+          "question": "Frau Blücher sings \"He Vas My Boyfriend\" and Max Bialystock belts \"The King of Broadway\" in other musicals by what funny guy?"
         },
         {
           "points": 1,
-          "question": "Mazel tov! It's customary for Jewish brides and grooms to be hoisted up on chairs during what four-letter folk dance?"
+          "question": "\"The Producers\" and \"Young Frankenstein\" were Broadway shows created by what writer who briefly floated making a \"Spaceballs\" musical?"
         }
       ]
     },
     {
-      "id": 5517,
-      "category": "Science & Nature",
-      "answer": "Albert Einstein",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Leo Szilard co-designed a constant pressure refrigerator with what physicist who published four major works in the \"miraculous year\" of 1905?"
-        },
-        {
-          "points": 2,
-          "question": "Time dilation is a consequence of the special relativity theory proposed by what German-American?"
-        },
-        {
-          "points": 1,
-          "question": "The energy of a system equals the mass of the system times the square of the speed of light, or E=mc^2, per what genius?"
-        }
-      ]
-    },
-    {
-      "id": 5530,
-      "category": "Social Sciences",
-      "answer": "Peru",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "B'nai Moshe are a Jewish community originally from Trujillo, in what South American country where you'll find the famous Nazca lines?"
-        },
-        {
-          "points": 2,
-          "question": "Two red representing shed revolutionary blood flank a white stripe representing peace, on the flag of what nation where you can see the ruins of the Kingdom of Cusco?"
-        },
-        {
-          "points": 1,
-          "question": "The famous Inca citadel of Machu Picchu sits high above what coastal country's Sacred Valley?"
-        }
-      ]
-    },
-    {
-      "id": 5526,
+      "id": 5527,
       "category": "Entertainment",
-      "answer": "Dreidel",
+      "answer": "Curb Your Enthusiasm",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Estate Diamond Jewelry set a Guinness World Record with a $70,000 teetotum, aka what gambling object?"
+          "question": "Lin-Manuel Miranda gets into a heated paintball duel with the writer of the musical \"Fatwa,\" in what pretty good show?"
         },
         {
           "points": 2,
-          "question": "Dictating whether players add or take from the center pot, the Hebrew letters nun, gimel, hay, and shin are are written on the four sides of what toy?"
+          "question": "The 7th season of what pretty, pretty good show involves the main character trying to win back his wife Cheryl by staging a \"Seinfeld\" reunion?"
         },
         {
           "points": 1,
-          "question": "Though wood is more common, the title top is made \"of clay\" per the lyrics of the Hanukkah kids' song \"I Have a Little WHAT\"?"
+          "question": "Larry David does a pretty, pretty, pretty good job playing a version of himself in what HBO show?"
+        }
+      ]
+    },
+    {
+      "id": 5513,
+      "category": "Social Sciences",
+      "answer": "Solomon",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In Islamic folklore, a ring that granted its wearer control over spirits and jinn was known as the \"Seal of WHO\"?"
+        },
+        {
+          "points": 2,
+          "question": "In the Ketuvim of the Hebrew Bible, \"Proverbs,\" \"Ecclesiastes\" and \"The Song of Songs\" are traditionally attributed to what temple builder?"
+        },
+        {
+          "points": 1,
+          "question": "Son of David and host of the Queen of Sheba, what wise king is known for a story where he proposes splitting a baby in half?"
+        }
+      ]
+    },
+    {
+      "id": 5505,
+      "category": "Science & Nature",
+      "answer": "1800s",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The safety pin and Queen Victoria were born in what century?"
+        },
+        {
+          "points": 2,
+          "question": "Richard Owen came up with the word \"dinosaur\" in what century when Jules Verne dropped \"Journey to the Center of the Earth\"?"
+        },
+        {
+          "points": 1,
+          "question": "Bayer trademarked aspirin in Europe around the end of what century that saw the invention of dynamite?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1257,
-    "dailyId": "1300",
-    "retrievedAt": "2026-12-08T00:44:28.325006+00:00"
+    "quizNumber": 1258,
+    "dailyId": "1301",
+    "retrievedAt": "2026-12-08T05:59:21.426583+00:00"
   }
 }
