@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-07",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5522,
+      "category": "Consumer Stuff",
+      "answer": "Rye",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "LSD was synthesized from the ergot-causing fungus C. purpurea, commonly found on what crop used in sissel bread?"
+        },
+        {
+          "points": 2,
+          "question": "As opposed to wheat, pumpernickel is made from what hardy cereal that's also found in certain beers and whiskey?"
+        },
+        {
+          "points": 1,
+          "question": "Referring to a metaphor for the innocence of childhood, J.D. Salinger wrote \"The Catcher in the WHAT\"?"
+        }
+      ]
+    },
+    {
+      "id": 5519,
+      "category": "Arts & Culture",
+      "answer": "Hora",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The word \"chorus\" comes from the same Greek root as the name of what dance popularized in 1924 by the choreographer Baruch Agadati?"
+        },
+        {
+          "points": 2,
+          "question": "Romanian unification is commonly celebrated with what style of circle dance that's associated with the song \"Hava Nagila\"?"
+        },
+        {
+          "points": 1,
+          "question": "Mazel tov! It's customary for Jewish brides and grooms to be hoisted up on chairs during what four-letter folk dance?"
+        }
+      ]
+    },
+    {
+      "id": 5517,
+      "category": "Science & Nature",
+      "answer": "Albert Einstein",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Leo Szilard co-designed a constant pressure refrigerator with what physicist who published four major works in the \"miraculous year\" of 1905?"
+        },
+        {
+          "points": 2,
+          "question": "Time dilation is a consequence of the special relativity theory proposed by what German-American?"
+        },
+        {
+          "points": 1,
+          "question": "The energy of a system equals the mass of the system times the square of the speed of light, or E=mc^2, per what genius?"
+        }
+      ]
+    },
+    {
+      "id": 5530,
+      "category": "Social Sciences",
+      "answer": "Peru",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "B'nai Moshe are a Jewish community originally from Trujillo, in what South American country where you'll find the famous Nazca lines?"
+        },
+        {
+          "points": 2,
+          "question": "Two red representing shed revolutionary blood flank a white stripe representing peace, on the flag of what nation where you can see the ruins of the Kingdom of Cusco?"
+        },
+        {
+          "points": 1,
+          "question": "The famous Inca citadel of Machu Picchu sits high above what coastal country's Sacred Valley?"
+        }
+      ]
+    },
+    {
+      "id": 5526,
+      "category": "Entertainment",
+      "answer": "Dreidel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Estate Diamond Jewelry set a Guinness World Record with a $70,000 teetotum, aka what gambling object?"
+        },
+        {
+          "points": 2,
+          "question": "Dictating whether players add or take from the center pot, the Hebrew letters nun, gimel, hay, and shin are are written on the four sides of what toy?"
+        },
+        {
+          "points": 1,
+          "question": "Though wood is more common, the title top is made \"of clay\" per the lyrics of the Hanukkah kids' song \"I Have a Little WHAT\"?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1257,
+    "dailyId": "1300",
+    "retrievedAt": "2026-12-08T00:44:28.325006+00:00"
+  }
+}

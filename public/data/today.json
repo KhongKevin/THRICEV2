@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5523,
+      "id": 5522,
       "category": "Consumer Stuff",
-      "answer": "Chocolate / Cacao",
+      "answer": "Rye",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Aztec ruler Moctezuma II reportedly chugged 50 cups a day of a beverage infused with what foodstuff"
+          "question": "LSD was synthesized from the ergot-causing fungus C. purpurea, commonly found on what crop used in sissel bread?"
         },
         {
           "points": 2,
-          "question": "Loft's Candies is thought to be the first company to make Hanukkah gelt out of what substance?"
+          "question": "As opposed to wheat, pumpernickel is made from what hardy cereal that's also found in certain beers and whiskey?"
         },
         {
           "points": 1,
-          "question": "Rodolphe Lindt developed the \"conching\" method of refining what delicious sweet that Milton S. Hershey called \"a permanent thing\"?"
+          "question": "Referring to a metaphor for the innocence of childhood, J.D. Salinger wrote \"The Catcher in the WHAT\"?"
         }
       ]
     },
     {
-      "id": 5510,
-      "category": "Entertainment",
-      "answer": "Shazam",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The stamina of Atlas, the power of Zeus, and the speed of Mercury are all possessed by the comic book superhero known for what catchphrase?"
-        },
-        {
-          "points": 2,
-          "question": "Marvel claiming a trademark on a certain word is the reason that Billy Batson's alter ego goes by what shout-able name?"
-        },
-        {
-          "points": 1,
-          "question": "No relation to the Shaq genie movie, Zachary Levi starred in what 2019 DC film about a young boy who can transform into a superhero?"
-        }
-      ]
-    },
-    {
-      "id": 5516,
-      "category": "Science & Nature",
-      "answer": "Oil",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Suspending the nonpolar substance between electrodes, elementary charge was demonstrated in 1909 via the \"WHAT drop experiment\"?"
-        },
-        {
-          "points": 2,
-          "question": "Triglycerides that are not solids or gases at room temperature fall into what group of liquids that are insoluble to water and usually flammable?"
-        },
-        {
-          "points": 1,
-          "question": "Like the greasy stuff made from canola and olives, another name for distilled petroleum is \"mineral WHAT\"?"
-        }
-      ]
-    },
-    {
-      "id": 5520,
+      "id": 5519,
       "category": "Arts & Culture",
-      "answer": "Mark Rothko",
+      "answer": "Hora",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Barnett Newman's \"Broken Obelisk\" is on display in a Houston \"chapel\" alongside with fourteen paintings by what Latvian-American?"
+          "question": "The word \"chorus\" comes from the same Greek root as the name of what dance popularized in 1924 by the choreographer Baruch Agadati?"
         },
         {
           "points": 2,
-          "question": "The play \"Red\" follows what artist as he makes the color field paintings he ultimately refused to hang in NYC's Seagram Building?"
+          "question": "Romanian unification is commonly celebrated with what style of circle dance that's associated with the song \"Hava Nagila\"?"
         },
         {
           "points": 1,
-          "question": "Sublime, bro! Luis from \"Ant-Man\" is a big fan of the colorful rectangles painted by what abstract expressionist named Mark?"
+          "question": "Mazel tov! It's customary for Jewish brides and grooms to be hoisted up on chairs during what four-letter folk dance?"
         }
       ]
     },
     {
-      "id": 5531,
-      "category": "Social Sciences",
-      "answer": "Yarmulke",
+      "id": 5517,
+      "category": "Science & Nature",
+      "answer": "Albert Einstein",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Catholic cardinals often wear a scarlet hat called a zucchetto that's eerily similar to what headgear that can be worn under a shtreimel?"
+          "question": "Leo Szilard co-designed a constant pressure refrigerator with what physicist who published four major works in the \"miraculous year\" of 1905?"
         },
         {
           "points": 2,
-          "question": "\"Cover your head so that the fear of heaven may be upon you,\" so goes Talmud Shabbat 156b, one of the sources for what caps?"
+          "question": "Time dilation is a consequence of the special relativity theory proposed by what German-American?"
         },
         {
           "points": 1,
-          "question": "When not sleeping or bathing, Orthodox Jewish men wear what flat skullcaps that most other Jews only wear during prayer?"
+          "question": "The energy of a system equals the mass of the system times the square of the speed of light, or E=mc^2, per what genius?"
+        }
+      ]
+    },
+    {
+      "id": 5530,
+      "category": "Social Sciences",
+      "answer": "Peru",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "B'nai Moshe are a Jewish community originally from Trujillo, in what South American country where you'll find the famous Nazca lines?"
+        },
+        {
+          "points": 2,
+          "question": "Two red representing shed revolutionary blood flank a white stripe representing peace, on the flag of what nation where you can see the ruins of the Kingdom of Cusco?"
+        },
+        {
+          "points": 1,
+          "question": "The famous Inca citadel of Machu Picchu sits high above what coastal country's Sacred Valley?"
+        }
+      ]
+    },
+    {
+      "id": 5526,
+      "category": "Entertainment",
+      "answer": "Dreidel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Estate Diamond Jewelry set a Guinness World Record with a $70,000 teetotum, aka what gambling object?"
+        },
+        {
+          "points": 2,
+          "question": "Dictating whether players add or take from the center pot, the Hebrew letters nun, gimel, hay, and shin are are written on the four sides of what toy?"
+        },
+        {
+          "points": 1,
+          "question": "Though wood is more common, the title top is made \"of clay\" per the lyrics of the Hanukkah kids' song \"I Have a Little WHAT\"?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1256,
-    "dailyId": "1299",
-    "retrievedAt": "2026-12-06T19:28:50.222273+00:00"
+    "quizNumber": 1257,
+    "dailyId": "1300",
+    "retrievedAt": "2026-12-08T00:44:28.325006+00:00"
   }
 }
