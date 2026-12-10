@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-10",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5535,
+      "category": "Social Sciences",
+      "answer": "China",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In 2015, the FBI gave House Rep Eric Swalwell a defensive briefing about a fundraising honeypot spying for what nation?"
+        },
+        {
+          "points": 2,
+          "question": "Using DeepSeek and other AI for cyberespionage, Mustang Panda are a nefarious group based in what country?"
+        },
+        {
+          "points": 1,
+          "question": "Speaking of honey traps, Alice Huang is suspected to have targeted Jensen Huang (no relation) for what superpower?"
+        }
+      ]
+    },
+    {
+      "id": 5532,
+      "category": "Arts & Culture",
+      "answer": "Sundance Film Festival",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Mary G. Steiner Egyptian Theatre hosted the premiere of \"Reservoir Dogs\" during what then-young film festival?"
+        },
+        {
+          "points": 2,
+          "question": "\"Midnight Cowboy\" screened at the inaugural 1978 Utah/US Film Festival, six years before the event rebranded with what other cowboy name?"
+        },
+        {
+          "points": 1,
+          "question": "As of 2027, Boulder is the new home of what film festival named after a Robert Redford character?"
+        }
+      ]
+    },
+    {
+      "id": 5533,
+      "category": "Entertainment",
+      "answer": "Puck",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The pressed disc of ground coffee in an espresson portafilter basket is known either a \"cake\" or what apt sporting good?"
+        },
+        {
+          "points": 2,
+          "question": "The 1998 Stanley Cup was the last use of the short-lived FoxTrax \"smart\" version of what sporting good?"
+        },
+        {
+          "points": 1,
+          "question": "Inglasco is the NHL's official provider of what slappable piece of equipment?"
+        }
+      ]
+    },
+    {
+      "id": 5537,
+      "category": "Science & Nature",
+      "answer": "Upsilon",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In astrophysics, mass-to-light ratio gets denoted with what Greek alphabet letter?"
+        },
+        {
+          "points": 2,
+          "question": "Said to resemble the path of virtue or vice, what close-to-the-end of the Greek alphabet letter is known as the letter of Pythagoras?"
+        },
+        {
+          "points": 1,
+          "question": "Not to be confused with epsilon, what 25th Greek letter is used for as the symbol for Aries?"
+        }
+      ]
+    },
+    {
+      "id": 5534,
+      "category": "Consumer Stuff",
+      "answer": "Bologna",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Black pepper, nutmeg, and allspice are a few of the at least six surprising seasonings of what American mortadella variant?"
+        },
+        {
+          "points": 2,
+          "question": "South Africans slap up pink and inexpensive polony, similar in many ways to what Italian-named luncheon meat?"
+        },
+        {
+          "points": 1,
+          "question": "The name of what O.G. Lunchables mainstay has long been a SFW swap for \"horseshit\"?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1260,
+    "dailyId": "1303",
+    "retrievedAt": "2026-12-10T07:23:02.835891+00:00"
+  }
+}
