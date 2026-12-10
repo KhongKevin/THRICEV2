@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5525,
-      "category": "Consumer Stuff",
-      "answer": "Dill",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Per Roman myth, Anethus was turned into what plant that, along with sour cream, is used to garnish borscht?"
-        },
-        {
-          "points": 2,
-          "question": "No relation to that boy from \"To Kill a Mockingbird,\" what member of the celery family is supposed to help with bloated or upset stomachs?"
-        },
-        {
-          "points": 1,
-          "question": "As opposed to those sweet ones, what type of pickle gets its name from the herb it's soaked with?"
-        }
-      ]
-    },
-    {
-      "id": 5521,
-      "category": "Arts & Culture",
-      "answer": "Mel Brooks",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The Eartha Kitt vehicle \"Shinbone Alley\" is a lesser-known musical from what longtime Thomas Meehan collaborator?"
-        },
-        {
-          "points": 2,
-          "question": "Frau Blücher sings \"He Vas My Boyfriend\" and Max Bialystock belts \"The King of Broadway\" in other musicals by what funny guy?"
-        },
-        {
-          "points": 1,
-          "question": "\"The Producers\" and \"Young Frankenstein\" were Broadway shows created by what writer who briefly floated making a \"Spaceballs\" musical?"
-        }
-      ]
-    },
-    {
-      "id": 5527,
-      "category": "Entertainment",
-      "answer": "Curb Your Enthusiasm",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Lin-Manuel Miranda gets into a heated paintball duel with the writer of the musical \"Fatwa,\" in what pretty good show?"
-        },
-        {
-          "points": 2,
-          "question": "The 7th season of what pretty, pretty good show involves the main character trying to win back his wife Cheryl by staging a \"Seinfeld\" reunion?"
-        },
-        {
-          "points": 1,
-          "question": "Larry David does a pretty, pretty, pretty good job playing a version of himself in what HBO show?"
-        }
-      ]
-    },
-    {
-      "id": 5513,
+      "id": 5529,
       "category": "Social Sciences",
-      "answer": "Solomon",
+      "answer": "Hammer",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "In Islamic folklore, a ring that granted its wearer control over spirits and jinn was known as the \"Seal of WHO\"?"
+          "question": "Famously crushing the Ummayad invasion at the Battle of Tours, in Charles Martel's name means \"Charles the WHAT\" in old French?"
         },
         {
           "points": 2,
-          "question": "In the Ketuvim of the Hebrew Bible, \"Proverbs,\" \"Ecclesiastes\" and \"The Song of Songs\" are traditionally attributed to what temple builder?"
+          "question": "It's widely believed that Jewish freedom fighter Judas Maccabeus got his surname from the Aramaic word for what smithing tool/blunt weapon?"
         },
         {
           "points": 1,
-          "question": "Son of David and host of the Queen of Sheba, what wise king is known for a story where he proposes splitting a baby in half?"
+          "question": "Knocking home runs like they were nails in a plank of wood, baseball player Hank Aaron earned the nickname \"WHATT-ing Hank\"?"
         }
       ]
     },
     {
-      "id": 5505,
-      "category": "Science & Nature",
-      "answer": "1800s",
+      "id": 5524,
+      "category": "Consumer Stuff",
+      "answer": "Brisket",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The safety pin and Queen Victoria were born in what century?"
+          "question": "An Old Norse word for \"cartilage\" gave us the name of what cut of meat that's technically the cow's very long pectoral muscles?"
         },
         {
           "points": 2,
-          "question": "Richard Owen came up with the word \"dinosaur\" in what century when Jules Verne dropped \"Journey to the Center of the Earth\"?"
+          "question": "Barbecue owes a lot to Jewish and Irish immigrants, who used what tough meat found below the chuck to make corned beef?"
         },
         {
           "points": 1,
-          "question": "Bayer trademarked aspirin in Europe around the end of what century that saw the invention of dynamite?"
+          "question": "Typically smoked, braised, or roasted, low and slow is the name of the game for cooking what \"B\" cut that often gets sliced into strips?"
+        }
+      ]
+    },
+    {
+      "id": 5528,
+      "category": "Entertainment",
+      "answer": "The Marvelous Mrs. Maisel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Carol Burnett, \"Moms\" Mabley, and Lenny Bruce are all real-life people who pop up in what 1950s/1960s-set streaming show?"
+        },
+        {
+          "points": 2,
+          "question": "Alex Borstein won two Emmys for playing Susie Myerson, a talent manager in what Amy Sherman-Palladino comedy?"
+        },
+        {
+          "points": 1,
+          "question": "A Jewish divorcee who takes up stand-up comedy, Midge is the main character of the \"The Marvelous Mrs. WHO\"?"
+        }
+      ]
+    },
+    {
+      "id": 5518,
+      "category": "Arts & Culture",
+      "answer": "Isaac Bashevis Singer",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What author of \"The Magician of Lublin\" advocated for vegetarianism in books like \"Slave\" and \"Enemies: A Love Story\"?"
+        },
+        {
+          "points": 2,
+          "question": "The Spirit of Evil convinces \"Gimpel the Fool\" to pee in the town bread supply in a short story by what Nobel Laureate who wrote in Yiddish?"
+        },
+        {
+          "points": 1,
+          "question": "The movie \"Yentl\" was adapted from a story by what Jewish author, who ironically did not like watching all of the characters break into song?"
+        }
+      ]
+    },
+    {
+      "id": 5499,
+      "category": "Science & Nature",
+      "answer": "Libra",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Checks out: what Southern Hemisphere constellation lies between Virgo and Scorpius?"
+        },
+        {
+          "points": 2,
+          "question": "Lee Harvey Oswald's mid-October birthday inspired Don Delillo to use what constellation as the title of a novel about the guy?"
+        },
+        {
+          "points": 1,
+          "question": "Three stars supposedly form the \"balance beam\" of what equitable Zodiac constellation?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1258,
-    "dailyId": "1301",
-    "retrievedAt": "2026-12-08T05:59:21.426583+00:00"
+    "quizNumber": 1259,
+    "dailyId": "1302",
+    "retrievedAt": "2026-12-10T01:42:02.875696+00:00"
   }
 }
