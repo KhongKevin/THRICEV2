@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5538,
+      "category": "Social Sciences",
+      "answer": "Synagogue",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Restored in the '90s with the help of Tony Curtis and Estée Lauder, Budapest's Dohány Street has Europe's largest example of what building?"
+        },
+        {
+          "points": 2,
+          "question": "An elevated platform known as a bimah and a bath called a mikveh are typical fixtures of what places of worship?"
+        },
+        {
+          "points": 1,
+          "question": "The Aron Kodesh or \"Holy Ark\" is where the Torah scrolls are kept inside what Jewish houses of study and prayer?"
+        }
+      ]
+    },
+    {
+      "id": 5540,
+      "category": "Consumer Stuff",
+      "answer": "Baskin-Robbins",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Making their first kiss \"taste like chocolate,\" Barack and Michelle Obama's first date was at what chain founded by a pair of brothers-in-law?"
+        },
+        {
+          "points": 2,
+          "question": "Tubs of Pralines 'n Cream, Rainbow Sherbet, and Jamoca Almond Fudge are sold in grocery stores by what pink-lidded brand?"
+        },
+        {
+          "points": 1,
+          "question": "Burt B. and Irv R. merged their respective ice cream parlors, creating what chain with more than just 31 flavors?"
+        }
+      ]
+    },
+    {
+      "id": 5536,
+      "category": "Entertainment",
+      "answer": "Carly Rae Jepsen",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Tom Hanks and Justin Bieber co-star in the upbeat video for \"I Really Like You,\" a 2015 single from what Canadian pop star?"
+        },
+        {
+          "points": 2,
+          "question": "GTA VI gave a recent huge boost to 2015's \"Run Away With Me,\" by what three-named singer with a third-place finish on \"Canadian Idol\"?"
+        },
+        {
+          "points": 1,
+          "question": "\"Share It Maybe\" was Cookie Monster's parody of \"Call Me Maybe,\" still the biggest hit for what pop star?"
+        }
+      ]
+    },
+    {
+      "id": 5539,
+      "category": "Arts & Culture",
+      "answer": "Maus",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"My Father Bleeds History,\" and \"And Here My Troubles Began\" are the subtitles of volumes 1 & 2 of what 1992 Pulitzer Prize-winning work?"
+        },
+        {
+          "points": 2,
+          "question": "Art Spiegelman recounts his father's time in a concentration camp, in what graphic novel?"
+        },
+        {
+          "points": 1,
+          "question": "Americans are portrayed as dogs, Poles as pigs, Germans as cats, and Jews as the title animal in what postmodern memoir?"
+        }
+      ]
+    },
+    {
+      "id": 5503,
+      "category": "Science & Nature",
+      "answer": "Perl",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Oh, I get it: An onion is one of the logos used for what Larry Wall-developed programming language?"
+        },
+        {
+          "points": 2,
+          "question": "\"The Camel Book\" is a programming manual for what scripting language that had to drop an \"a\" from the middle of its precious name?"
+        },
+        {
+          "points": 1,
+          "question": "Not named with an initialism or acronym in mind, what programming language got the backronym \"Practical Extraction and Reporting Language\"?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1261,
+    "dailyId": "1304",
+    "retrievedAt": "2026-12-11T06:13:16.132672+00:00"
+  }
+}
