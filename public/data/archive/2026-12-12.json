@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-12",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5545,
+      "category": "Social Sciences",
+      "answer": "Bar/Bat mitzvah",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The obligation to wear the tallit and tefillin are granted by what ceremony that some undertake a second time at 70 years old?"
+        },
+        {
+          "points": 2,
+          "question": "From the Hebrew word for \"commandment,\" the name of what event essentially translates to \"son/daughter of the law\"?"
+        },
+        {
+          "points": 1,
+          "question": "In Judaism, generally, it's 12 years old for girls and 13 for boys when they undertake what coming-of-age ritual?"
+        }
+      ]
+    },
+    {
+      "id": 5543,
+      "category": "Consumer Stuff",
+      "answer": "Schnitzel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Legend has it that Field Marshal Joseph Radetzky tried costoletta alla Milanese in Italy, prompting him to return to the Habsburgs with what dish?"
+        },
+        {
+          "points": 2,
+          "question": "Despite it usually being served with potatoes, Maria from \"Sound of Music\" claims one of her favorite things is what food \"with noodles\"?"
+        },
+        {
+          "points": 1,
+          "question": "Pounded flat, breaded, and fried, veal cutlets are the meat of choice for making \"Wiener WHAT\"?"
+        }
+      ]
+    },
+    {
+      "id": 5547,
+      "category": "Arts & Culture",
+      "answer": "Salman Rushdie",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "You can build the fake title \"The Moor's Clown Feet\" using words from the bibliography of what Booker-winning author?"
+        },
+        {
+          "points": 2,
+          "question": "What Indian-born author's bibliography can you plunder for \"Grimus Midnight's Shame Verses\"?"
+        },
+        {
+          "points": 1,
+          "question": "What fatwa'ed author's bibliography can you turn into the fake title \"Satanic Knife Children\"?"
+        }
+      ]
+    },
+    {
+      "id": 5542,
+      "category": "Science & Nature",
+      "answer": "Hedy Lamarr",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Using a player piano-roll for their prototype, George Antheil co-invented \"frequency-hopping\" with what Austrian-American?"
+        },
+        {
+          "points": 2,
+          "question": "After building a torpedo guidance system used in WWII, what actress was gifted an inventor's kit by Howard Hughes so she could still tinker while at MGM?"
+        },
+        {
+          "points": 1,
+          "question": "Mel Brooks got sued for naming a character \"Hedley\" after what radio tech pioneer and star of \"Samson and Delilah\"?"
+        }
+      ]
+    },
+    {
+      "id": 5548,
+      "category": "Entertainment",
+      "answer": "Twister",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "There's a museum in Wakita, Oklahoma dedicated to what 1996 Jan de Bont blockbuster?"
+        },
+        {
+          "points": 2,
+          "question": "Van Halen recorded the instrumental \"Respect the Wind\" for what 1996 thrill ride that spawned a 2024 sequel?"
+        },
+        {
+          "points": 1,
+          "question": "The TOtable Tornado Observatory inspired the Dorothy monitoring device in what storm-chasin' Paxton and Hunt film?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1262,
+    "dailyId": "1305",
+    "retrievedAt": "2026-12-12T06:11:24.788998+00:00"
+  }
+}
