@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5545,
+      "id": 5549,
       "category": "Social Sciences",
-      "answer": "Bar/Bat mitzvah",
+      "answer": "Russia",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The obligation to wear the tallit and tefillin are granted by what ceremony that some undertake a second time at 70 years old?"
+          "question": "What's the only country that shares land borders with both Finland and Estonia?"
         },
         {
           "points": 2,
-          "question": "From the Hebrew word for \"commandment,\" the name of what event essentially translates to \"son/daughter of the law\"?"
+          "question": "What's the only country that shares land borders with both Estonia and Poland?"
         },
         {
           "points": 1,
-          "question": "In Judaism, generally, it's 12 years old for girls and 13 for boys when they undertake what coming-of-age ritual?"
+          "question": "What's the only country with land borders on both Poland and Mongolia?"
         }
       ]
     },
     {
-      "id": 5543,
+      "id": 5550,
       "category": "Consumer Stuff",
-      "answer": "Schnitzel",
+      "answer": "American Eagle",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Legend has it that Field Marshal Joseph Radetzky tried costoletta alla Milanese in Italy, prompting him to return to the Habsburgs with what dish?"
+          "question": "\"Syd for Short\" was a less-controversial Sydney Sweeney ad campaign for what mall mainstay?"
         },
         {
           "points": 2,
-          "question": "Despite it usually being served with potatoes, Maria from \"Sound of Music\" claims one of her favorite things is what food \"with noodles\"?"
+          "question": "Aerie is an offshoot brand made of what clothing chain that Abercrombie's sued at least thrice?"
         },
         {
           "points": 1,
-          "question": "Pounded flat, breaded, and fried, veal cutlets are the meat of choice for making \"Wiener WHAT\"?"
+          "question": "A screaming-ass bird adorns a lot of the polos of what flag-waving mall clothing chain?"
         }
       ]
     },
     {
-      "id": 5547,
+      "id": 5541,
       "category": "Arts & Culture",
-      "answer": "Salman Rushdie",
+      "answer": "Night",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "You can build the fake title \"The Moor's Clown Feet\" using words from the bibliography of what Booker-winning author?"
+          "question": "Elie Wiesel describes his experiences in the Sighet ghetto and liberation at Buchenwald in a 1956 memoir with what one-word title?"
         },
         {
           "points": 2,
-          "question": "What Indian-born author's bibliography can you plunder for \"Grimus Midnight's Shame Verses\"?"
+          "question": "Facing away from \"Day,\" what lounging Medici Chapel sculpture did Michelangelo depict with an owl under her knee?"
         },
         {
           "points": 1,
-          "question": "What fatwa'ed author's bibliography can you turn into the fake title \"Satanic Knife Children\"?"
+          "question": "Frédéric Chopin wrote 21 nocturnes, a piece of music meant to evoke or at least be played at what time of day?"
         }
       ]
     },
     {
-      "id": 5542,
+      "id": 5551,
       "category": "Science & Nature",
-      "answer": "Hedy Lamarr",
+      "answer": "Vas deferens",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Using a player piano-roll for their prototype, George Antheil co-invented \"frequency-hopping\" with what Austrian-American?"
+          "question": "Connected to the end of the epididymis, what duct gets its name from the Latin for \"carrying-away vessel\"?"
         },
         {
           "points": 2,
-          "question": "After building a torpedo guidance system used in WWII, what actress was gifted an inventor's kit by Howard Hughes so she could still tinker while at MGM?"
+          "question": "Inguinal hernia repairs can damage what two-word reproductive duct, stopping fertility cold?"
         },
         {
           "points": 1,
-          "question": "Mel Brooks got sued for naming a character \"Hedley\" after what radio tech pioneer and star of \"Samson and Delilah\"?"
+          "question": "If you wanted induced male infertility, a vasectomy ties off what duct that gives the procedure its name?"
         }
       ]
     },
     {
-      "id": 5548,
+      "id": 5546,
       "category": "Entertainment",
-      "answer": "Twister",
+      "answer": "SZA",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "There's a museum in Wakita, Oklahoma dedicated to what 1996 Jan de Bont blockbuster?"
+          "question": "The Kendrick Lamar collab \"Luther\" is the longest-running US number one single for what mononymous R&B singer?"
         },
         {
           "points": 2,
-          "question": "Van Halen recorded the instrumental \"Respect the Wind\" for what 1996 thrill ride that spawned a 2024 sequel?"
+          "question": "What three-letter singer dropped her album \"Ctrl\" shortly before snapping up an Oscar nod for \"All the Stars\"?"
         },
         {
           "points": 1,
-          "question": "The TOtable Tornado Observatory inspired the Dorothy monitoring device in what storm-chasin' Paxton and Hunt film?"
+          "question": "Wu-Tang members RZA and GZA helped inspire the stage name of what sharp \"Kill Bill\" singer?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1262,
-    "dailyId": "1305",
-    "retrievedAt": "2026-12-12T06:11:24.788998+00:00"
+    "quizNumber": 1263,
+    "dailyId": "1306",
+    "retrievedAt": "2026-12-13T07:21:10.681702+00:00"
   }
 }
