@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5549,
-      "category": "Social Sciences",
-      "answer": "Russia",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "What's the only country that shares land borders with both Finland and Estonia?"
-        },
-        {
-          "points": 2,
-          "question": "What's the only country that shares land borders with both Estonia and Poland?"
-        },
-        {
-          "points": 1,
-          "question": "What's the only country with land borders on both Poland and Mongolia?"
-        }
-      ]
-    },
-    {
-      "id": 5550,
-      "category": "Consumer Stuff",
-      "answer": "American Eagle",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "\"Syd for Short\" was a less-controversial Sydney Sweeney ad campaign for what mall mainstay?"
-        },
-        {
-          "points": 2,
-          "question": "Aerie is an offshoot brand made of what clothing chain that Abercrombie's sued at least thrice?"
-        },
-        {
-          "points": 1,
-          "question": "A screaming-ass bird adorns a lot of the polos of what flag-waving mall clothing chain?"
-        }
-      ]
-    },
-    {
-      "id": 5541,
-      "category": "Arts & Culture",
-      "answer": "Night",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Elie Wiesel describes his experiences in the Sighet ghetto and liberation at Buchenwald in a 1956 memoir with what one-word title?"
-        },
-        {
-          "points": 2,
-          "question": "Facing away from \"Day,\" what lounging Medici Chapel sculpture did Michelangelo depict with an owl under her knee?"
-        },
-        {
-          "points": 1,
-          "question": "Frédéric Chopin wrote 21 nocturnes, a piece of music meant to evoke or at least be played at what time of day?"
-        }
-      ]
-    },
-    {
-      "id": 5551,
+      "id": 5561,
       "category": "Science & Nature",
-      "answer": "Vas deferens",
+      "answer": "Concrete",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Connected to the end of the epididymis, what duct gets its name from the Latin for \"carrying-away vessel\"?"
+          "question": "M10, M15, and M20 are ratios for the compressive strength of what building material that got a whole John Wilson documentary this year?"
         },
         {
           "points": 2,
-          "question": "Inguinal hernia repairs can damage what two-word reproductive duct, stopping fertility cold?"
+          "question": "Gypsum prevents flash setting in what composite material that's basically cement and aggregate cured together?"
         },
         {
           "points": 1,
-          "question": "If you wanted induced male infertility, a vasectomy ties off what duct that gives the procedure its name?"
+          "question": "China's Three Gorges Dam holds the world record for largest pour of what mixed-up sturdy construction slurry?"
         }
       ]
     },
     {
-      "id": 5546,
-      "category": "Entertainment",
-      "answer": "SZA",
+      "id": 5554,
+      "category": "Consumer Stuff",
+      "answer": "Elf on the Shelf",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The Kendrick Lamar collab \"Luther\" is the longest-running US number one single for what mononymous R&B singer?"
+          "question": "In 2012, what creation of mother-daughter team Carol Aebersold and Chanda Bell was added to the Macy's Thanksgiving Day Parade?"
         },
         {
           "points": 2,
-          "question": "What three-letter singer dropped her album \"Ctrl\" shortly before snapping up an Oscar nod for \"All the Stars\"?"
+          "question": "Purported to lose its magic if a child touches it, what North American toy has been criticized for normalizing the surveillance state?"
         },
         {
           "points": 1,
-          "question": "Wu-Tang members RZA and GZA helped inspire the stage name of what sharp \"Kill Bill\" singer?"
+          "question": "Per the lore, what tiny red and white fae is sent as a scout by Santa Claus to linger on bookcases and make sure kids are behaving well?"
+        }
+      ]
+    },
+    {
+      "id": 5557,
+      "category": "Social Sciences",
+      "answer": "Cold War",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Though popularized by Bernard Baruch and Walter Lippmann, what two-word term originated in George Orwell's \"You and the Atom Bomb\"?"
+        },
+        {
+          "points": 2,
+          "question": "The Non-Aligned Movement emerged during what multi-decade-spanning arms race that tried to divide the globe into the first, second, and third world?"
+        },
+        {
+          "points": 1,
+          "question": "Post-WWII the US and USSR were stuck in what indirect conflict that admittedly got pretty \"hot\" during the Cuban Missile Crisis?"
+        }
+      ]
+    },
+    {
+      "id": 5552,
+      "category": "Arts & Culture",
+      "answer": "Washington Crossing the Delaware",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The freedman Prince Whipple and eventual president James Monroe are thought to be two of the figures depicted in what 1851 painting?"
+        },
+        {
+          "points": 2,
+          "question": "One of the largest paintings on display at the Met is what Emanuel Leutze work depicting the watery prelude to the Battle of Trenton?"
+        },
+        {
+          "points": 1,
+          "question": "Off to interrupt a Christmas party, America's first president is shown standing up in a boat in what famous painting?"
+        }
+      ]
+    },
+    {
+      "id": 5556,
+      "category": "Entertainment",
+      "answer": "Home Alone",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "John Candy cameos as Gus Polinski, the \"Polka King of the Midwest,\" in 1990 film?"
+        },
+        {
+          "points": 2,
+          "question": "Daniel Stern and Joe Pesci play robbers who get spooked by \"Angels with Filthy Souls,\" a fake gangster movie within the world of what holiday film?"
+        },
+        {
+          "points": 1,
+          "question": "A believable internet theory maintains that Jigsaw from \"Saw\" is actually the kid played by Macaulay Culkin in what movie about booby-trapping a house?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1263,
-    "dailyId": "1306",
-    "retrievedAt": "2026-12-13T07:21:10.681702+00:00"
+    "quizNumber": 1264,
+    "dailyId": "1307",
+    "retrievedAt": "2026-12-14T07:24:45.010148+00:00"
   }
 }

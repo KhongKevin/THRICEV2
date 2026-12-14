@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-14",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5561,
+      "category": "Science & Nature",
+      "answer": "Concrete",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "M10, M15, and M20 are ratios for the compressive strength of what building material that got a whole John Wilson documentary this year?"
+        },
+        {
+          "points": 2,
+          "question": "Gypsum prevents flash setting in what composite material that's basically cement and aggregate cured together?"
+        },
+        {
+          "points": 1,
+          "question": "China's Three Gorges Dam holds the world record for largest pour of what mixed-up sturdy construction slurry?"
+        }
+      ]
+    },
+    {
+      "id": 5554,
+      "category": "Consumer Stuff",
+      "answer": "Elf on the Shelf",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In 2012, what creation of mother-daughter team Carol Aebersold and Chanda Bell was added to the Macy's Thanksgiving Day Parade?"
+        },
+        {
+          "points": 2,
+          "question": "Purported to lose its magic if a child touches it, what North American toy has been criticized for normalizing the surveillance state?"
+        },
+        {
+          "points": 1,
+          "question": "Per the lore, what tiny red and white fae is sent as a scout by Santa Claus to linger on bookcases and make sure kids are behaving well?"
+        }
+      ]
+    },
+    {
+      "id": 5557,
+      "category": "Social Sciences",
+      "answer": "Cold War",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Though popularized by Bernard Baruch and Walter Lippmann, what two-word term originated in George Orwell's \"You and the Atom Bomb\"?"
+        },
+        {
+          "points": 2,
+          "question": "The Non-Aligned Movement emerged during what multi-decade-spanning arms race that tried to divide the globe into the first, second, and third world?"
+        },
+        {
+          "points": 1,
+          "question": "Post-WWII the US and USSR were stuck in what indirect conflict that admittedly got pretty \"hot\" during the Cuban Missile Crisis?"
+        }
+      ]
+    },
+    {
+      "id": 5552,
+      "category": "Arts & Culture",
+      "answer": "Washington Crossing the Delaware",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The freedman Prince Whipple and eventual president James Monroe are thought to be two of the figures depicted in what 1851 painting?"
+        },
+        {
+          "points": 2,
+          "question": "One of the largest paintings on display at the Met is what Emanuel Leutze work depicting the watery prelude to the Battle of Trenton?"
+        },
+        {
+          "points": 1,
+          "question": "Off to interrupt a Christmas party, America's first president is shown standing up in a boat in what famous painting?"
+        }
+      ]
+    },
+    {
+      "id": 5556,
+      "category": "Entertainment",
+      "answer": "Home Alone",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "John Candy cameos as Gus Polinski, the \"Polka King of the Midwest,\" in 1990 film?"
+        },
+        {
+          "points": 2,
+          "question": "Daniel Stern and Joe Pesci play robbers who get spooked by \"Angels with Filthy Souls,\" a fake gangster movie within the world of what holiday film?"
+        },
+        {
+          "points": 1,
+          "question": "A believable internet theory maintains that Jigsaw from \"Saw\" is actually the kid played by Macaulay Culkin in what movie about booby-trapping a house?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1264,
+    "dailyId": "1307",
+    "retrievedAt": "2026-12-14T07:24:45.010148+00:00"
+  }
+}
