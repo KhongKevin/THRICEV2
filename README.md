@@ -1,6 +1,6 @@
 # Third Time — daily games
 
-A complete, static React + Vite site with two daily games: five-round Third Time trivia and an alphabetical Middle Word puzzle. The shared design uses a navy background, warm paper cards, green feedback, and self-hosted typography. A scheduled GitHub Actions job imports both daily games and deploys the site automatically. No gameplay backend, database, accounts, or API keys are required.
+A static React + Vite site with three daily games: Trivia, Middle Word, and Five Letters. GitHub Actions imports daily Trivia and Middle Word data and deploys the site automatically. Five Letters selects a daily answer in the browser from a curated rotation. All three games run without a gameplay backend, database, account, or API key.
 
 ## Local development
 
@@ -71,6 +71,12 @@ Each daily puzzle ships a strictly sorted 20,001-word window: the target at inde
 ### Answer matching
 
 `src/utils/answerMatcher.js` lowercases, strips punctuation and diacritics, and collapses whitespace. It checks the canonical answer and aliases, then accepts meaningful whole-word subsets of multi-word answers in any order. For `Patrick Star Jane`, `Patrick`, `Star Jane`, and `Patrick Jane` all work. At least one guessed word must have three characters; filler-only guesses such as `the` do not count, unrelated extra words are rejected, and arbitrary character substrings do not match. Typo tolerance uses normalized Levenshtein similarity with adjustable `SIMILARITY_THRESHOLD = 0.72`; fuzzy token matching requires five-character words. Very short answers and numeric differences remain conservative. This intentionally generous matching may accept more answers than Thrice itself.
+
+## Five Letters
+
+Open `#/five-letters` to guess the daily five-letter word in six tries. Each letter is marked as correct in its spot, present in a different spot, or absent. Progress saves in the browser and a new answer becomes available at midnight Central. The browser gets the answer rotation as part of the static site, so it can be inspected in the JavaScript bundle.
+
+The shipped `public/data/five-letter-words.txt` uses the same pinned MIT-licensed Wordnik source as Middle Word. Run `node ingestion/build-five-letter-list.js` to regenerate it. Regular site builds use the checked-in list.
 
 ## Automatic daily updates
 
@@ -155,7 +161,7 @@ The [official Pages workflow](https://docs.github.com/en/pages/getting-started-w
 
 ### Project URL support
 
-Vite's `base: './'` keeps generated JS, CSS, icons, fonts, and both JSON files relative to the page, so they resolve beneath `/REPOSITORY_NAME/` without repository-name configuration. The navigation uses `#/trivia` and `#/middle-word`; hash routing supports bookmarks and browser back/forward without asking GitHub Pages to resolve a nested path or requiring React Router. Use the Pages directory URL with its trailing slash.
+Vite's `base: './'` keeps assets and game data relative to the page, so they resolve beneath `/REPOSITORY_NAME/` without repository-name configuration. The navigation uses `#/trivia`, `#/middle-word`, and `#/five-letters`. Hash routing supports bookmarks and browser back/forward on GitHub Pages. Use the Pages directory URL with its trailing slash.
 
 ## Project structure
 

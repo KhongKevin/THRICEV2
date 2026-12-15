@@ -1,0 +1,176 @@
+import { useEffect, useRef, useState } from 'react';
+import { dailyPuzzle, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess, WORD_LENGTH } from '../utils/fiveLetters.js';
+import './fiveLetters.css';
+
+const markLabels = { exact: 'right spot', present: 'different spot', absent: 'absent' };
+const markPriority = { absent: 1, present: 2, exact: 3 };
+
+export function FiveLettersRules() {
+  return (
+    <>
+      <p>Find the daily five-letter word in six guesses. Every guess must be in the dictionary.</p>
+      <ul className="five-legend" aria-label="Letter feedback">
+        {Object.entries(markLabels).map(([mark, label]) => (
+          <li key={mark}><span data-mark={mark} aria-hidden="true" />{label}</li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+function readGuesses(puzzle, dictionary) {
+  try {
+    return restoreGuesses(JSON.parse(localStorage.getItem(SAVE_KEY)), puzzle, dictionary);
+  } catch {
+    return [];
+  }
+}
+
+function FiveLettersGame({ puzzle, dictionary }) {
+  const [guesses, setGuesses] = useState(() => readGuesses(puzzle, dictionary));
+  const [draft, setDraft] = useState('');
+  const [error, setError] = useState('');
+  const inputRef = useRef(null);
+  const resultRef = useRef(null);
+  const won = guesses.at(-1) === puzzle.answer;
+  const finished = won || guesses.length === GUESS_LIMIT;
+  const keyboardMarks = {};
+  const rows = guesses.map((word) => {
+    const marks = scoreGuess(word, puzzle.answer);
+    [...word].forEach((letter, index) => {
+      const mark = marks[index];
+      if (markPriority[mark] > (markPriority[keyboardMarks[letter]] ?? 0)) keyboardMarks[letter] = mark;
+    });
+    return { word, marks };
+  });
+
+  useEffect(() => {
+    if (!guesses.length) return;
+    try {
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ date: puzzle.date, guesses }));
+    } catch {
+      // The game remains usable when local storage is unavailable.
+    }
+  }, [guesses, puzzle.date]);
+
+  useEffect(() => {
+    if (finished) resultRef.current?.focus();
+  }, [finished]);
+
+  function submit(event) {
+    event.preventDefault();
+    if (finished) return;
+    if (draft.length !== WORD_LENGTH) setError('Enter five letters.');
+    else if (!dictionary.has(draft)) setError('This word is outside the game dictionary.');
+    else if (guesses.includes(draft)) setError('You already tried that word.');
+    else {
+      setGuesses([...guesses, draft]);
+      setDraft('');
+      setError('');
+    }
+    inputRef.current?.focus();
+  }
+
+  function pressKey(key) {
+    setDraft((previous) => key === 'backspace' ? previous.slice(0, -1) : `${previous}${key}`.slice(0, WORD_LENGTH));
+    setError('');
+  }
+
+  return (
+    <section className="paper five-card" aria-labelledby="five-title">
+      <header className="five-heading">
+        <h1 id="five-title">Five Letters</h1>
+        <time dateTime={puzzle.date}>{new Date(`${puzzle.date}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time>
+      </header>
+      <FiveLettersRules />
+
+      <ol className="five-grid" aria-label="Guesses">
+        {Array.from({ length: GUESS_LIMIT }, (_, rowIndex) => {
+          const row = rows[rowIndex];
+          const active = rowIndex === rows.length && !finished;
+          return (
+            <li className="five-grid-row" key={rowIndex} aria-hidden={!row}>
+              {Array.from({ length: WORD_LENGTH }, (_, column) => {
+                const letter = row?.word[column] ?? (active ? draft[column] : undefined);
+                const mark = row?.marks[column];
+                return <span className="five-tile" data-mark={mark} data-active={active || undefined} key={column}>
+                  <span aria-hidden="true">{letter}</span>
+                  {row && <span className="sr-only">{letter.toUpperCase()}, {markLabels[mark]}. </span>}
+                </span>;
+              })}
+            </li>
+          );
+        })}
+      </ol>
+      <p className="five-status" role="status">
+        {rows.length} of {GUESS_LIMIT} guesses used
+        {rows.length > 0 && <span className="sr-only">. Latest guess: {[...rows.at(-1).word].map((letter, index) => `${letter.toUpperCase()}, ${markLabels[rows.at(-1).marks[index]]}`).join('; ')}.</span>}
+      </p>
+
+      {finished ? (
+        <div className="five-result" tabIndex={-1} ref={resultRef}>
+          <h2>{won ? `Solved in ${guesses.length} ${guesses.length === 1 ? 'guess' : 'guesses'}!` : 'All six guesses used'}</h2>
+          <p>The word was <strong>{puzzle.answer.toUpperCase()}</strong>. A new puzzle opens at midnight Central.</p>
+        </div>
+      ) : (
+        <>
+          <form className="five-form" onSubmit={submit}>
+            <label className="sr-only" htmlFor="five-guess">Five-letter guess</label>
+            <input id="five-guess" ref={inputRef} type="text" inputMode="text" autoComplete="off" autoCapitalize="off" spellCheck={false}
+              placeholder="Enter a guess" value={draft} aria-describedby="five-error" aria-invalid={Boolean(error)}
+              onChange={(event) => {
+                setDraft(event.target.value.toLowerCase().replace(/[^a-z]/g, '').slice(0, WORD_LENGTH));
+                setError('');
+              }} />
+            <button type="submit" className="button button-primary">Guess</button>
+          </form>
+          <p className="five-error" id="five-error" role="status">{error}</p>
+          <div className="five-keyboard" role="group" aria-label="On-screen keyboard">
+            {['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].map((keyboardRow, index) => (
+              <div key={keyboardRow}>
+                {[...keyboardRow].map((letter) => {
+                  const mark = keyboardMarks[letter];
+                  const label = mark ? `${letter.toUpperCase()}, ${markLabels[mark]}` : letter.toUpperCase();
+                  return <button key={letter} type="button" data-mark={mark} aria-label={label} onClick={() => pressKey(letter)}>{letter}</button>;
+                })}
+                {index === 2 && <button type="button" className="five-backspace" aria-label="Delete last letter" onClick={() => pressKey('backspace')}>Delete</button>}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </section>
+  );
+}
+
+export default function FiveLettersPage() {
+  const [puzzle] = useState(() => dailyPuzzle());
+  const [dictionary, setDictionary] = useState(null);
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    async function loadDictionary() {
+      try {
+        const response = await fetch(`${import.meta.env.BASE_URL}data/five-letter-words.txt`, { signal: controller.signal });
+        if (!response.ok) throw new Error('Dictionary request failed.');
+        const words = new Set((await response.text()).trim().split(/\s+/));
+        if (!words.has(puzzle.answer)) throw new Error('Dictionary is incomplete.');
+        if (!controller.signal.aborted) setDictionary(words);
+      } catch {
+        if (!controller.signal.aborted) setFailed(true);
+      }
+    }
+    loadDictionary();
+    return () => controller.abort();
+  }, [attempt, puzzle.answer]);
+
+  if (failed) {
+    return <section className="paper error-card"><h1>Five Letters</h1><p role="status">The dictionary couldn’t load.</p>
+      <button className="button button-primary" onClick={() => { setFailed(false); setAttempt(attempt + 1); }}>Try again</button>
+    </section>;
+  }
+  if (!dictionary) return <section className="paper loading-card"><h1>Five Letters</h1><p role="status">Loading the dictionary…</p></section>;
+  return <FiveLettersGame puzzle={puzzle} dictionary={dictionary} />;
+}

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import FiveLettersPage, { FiveLettersRules } from './components/FiveLettersPage.jsx';
 import Header from './components/Header.jsx';
 import Icon from './components/Icon.jsx';
 import MiddleWordPage from './components/MiddleWordPage.jsx';
@@ -28,6 +29,22 @@ function MiddleWordHelp({ onClose }) {
   );
 }
 
+function FiveLettersHelp({ onClose }) {
+  return (
+    <Modal title="How to play Five Letters" onClose={onClose}>
+      <FiveLettersRules />
+      <p>A repeated letter only lights up as many times as it appears in the answer. A fresh puzzle opens at midnight Central.</p>
+      <button className="button button-primary" onClick={onClose}>Got it<Icon name="check" /></button>
+    </Modal>
+  );
+}
+
+const games = {
+  trivia: { Page: TriviaPage, Help: TriviaHelp },
+  'middle-word': { Page: MiddleWordPage, Help: MiddleWordHelp },
+  'five-letters': { Page: FiveLettersPage, Help: FiveLettersHelp },
+};
+
 export default function App() {
   const [route, setRoute] = useState(() => routeFromHash(window.location.hash));
   const [showHelp, setShowHelp] = useState(false);
@@ -44,6 +61,7 @@ export default function App() {
   }, [route]);
 
   const isMiddleWord = route === 'middle-word';
+  const { Page, Help } = games[route];
   function skipToMain(event) {
     event.preventDefault();
     const main = document.getElementById('main-content');
@@ -55,10 +73,10 @@ export default function App() {
       <a className="skip-link" href="#main-content" onClick={skipToMain}>Skip to game</a>
       <Header activeGame={route} onHelp={() => setShowHelp(true)} />
       <main id="main-content" tabIndex={-1}>
-        {isMiddleWord ? <MiddleWordPage /> : <TriviaPage />}
+        <Page />
       </main>
-      <footer className="site-footer">{isMiddleWord ? <><span>TEN GUESSES. CLOSE THE GAP.</span><span>Alphabetical order is the only clue.</span></> : <><span>FIVE ROUNDS. A LITTLE WISER.</span><span>Take your time. There’s no timer.</span></>}</footer>
-      {showHelp && (isMiddleWord ? <MiddleWordHelp onClose={() => setShowHelp(false)} /> : <TriviaHelp onClose={() => setShowHelp(false)} />)}
+      {route !== 'five-letters' && <footer className="site-footer">{isMiddleWord ? <><span>TEN GUESSES. CLOSE THE GAP.</span><span>Alphabetical order is the only clue.</span></> : <><span>FIVE ROUNDS. A LITTLE WISER.</span><span>Take your time. There’s no timer.</span></>}</footer>}
+      {showHelp && <Help onClose={() => setShowHelp(false)} />}
     </div>
   );
 }

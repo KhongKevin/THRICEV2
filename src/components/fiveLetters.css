@@ -1,0 +1,32 @@
+.five-card {
+  width: min(100%, 545px);
+  margin: clamp(12px, 3vw, 30px) auto;
+  padding: clamp(16px, 4vw, 28px);
+}
+
+.five-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px 12px; margin-bottom: 8px; }
+.five-heading h1 { margin: 0; font: 400 clamp(40px, 8vw, 60px)/1 'Libre Caslon Display', Georgia, serif; letter-spacing: -0.035em; }
+.five-heading time { font-size: 0.875rem; color: var(--muted); }
+.five-card > p { margin: 0 0 12px; }
+.five-legend { display: flex; flex-wrap: wrap; gap: 6px 15px; margin: 0 0 14px; padding: 0; list-style: none; }
+.five-legend li { display: flex; align-items: center; gap: 5px; font-size: 0.875rem; }
+.five-legend li span { width: 12px; height: 12px; border-radius: 3px; outline: 1px solid #142b3633; }
+.five-grid { display: grid; gap: 5px; width: min(100%, 295px); margin: 0 auto; padding: 0; list-style: none; }
+.five-grid-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+.five-tile { display: grid; height: clamp(32px, 10vw, 45px); place-items: center; border: 1px solid #dacfc0; border-radius: 5px; background: #fffefb; font-size: 1.25rem; font-weight: 650; text-transform: uppercase; }
+.five-tile[data-active] { border-color: #91839c; }
+.five-card [data-mark="exact"], .modal .five-legend [data-mark="exact"] { background: #414071; color: white; }
+.five-card [data-mark="present"], .modal .five-legend [data-mark="present"] { background: #eac482; color: #352817; }
+.five-card [data-mark="absent"], .modal .five-legend [data-mark="absent"] { background: #dbe2e5; color: #263945; }
+.five-card > .five-status { margin: 7px 0 10px; text-align: center; color: var(--muted); font-size: 0.875rem; }
+.five-form { display: flex; gap: 8px; }
+.five-form input { flex: 1; min-width: 0; min-height: 44px; padding: 6px 10px; border: 1px solid #a59dae; border-radius: 6px; background: #fffefb; color: var(--ink); font: inherit; }
+.five-form button { min-height: 44px; }
+.five-card > .five-error { min-height: 1.35em; margin: 3px 0 5px; color: #8b3231; font-size: 0.875rem; }
+.five-keyboard { display: grid; gap: 5px; }
+.five-keyboard > div { display: flex; justify-content: center; gap: 4px; }
+.five-keyboard button { flex: 1 1 0; min-width: 0; max-width: 43px; height: 38px; padding: 0; border: 1px solid #cdc5d2; border-radius: 5px; background: #f1eaf3; color: #2c2434; font: inherit; font-weight: 600; text-transform: uppercase; }
+.five-keyboard .five-backspace { flex-grow: 1.8; max-width: 75px; font-size: 0.875rem; text-transform: none; }
+.five-result { padding: 12px 14px; border-radius: 8px; background: #efedf7; color: #27263e; }
+.five-result h2 { margin: 0 0 4px; font-size: 1.125rem; }
+.five-result p { margin: 0; }
