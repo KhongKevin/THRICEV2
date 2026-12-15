@@ -1,6 +1,6 @@
-# Automatic daily Thrice ingestion
+# Automatic daily game ingestion
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` collects the current [Thrice by Geeks Who Drink](https://thrice.geekswhodrink.com/) quiz, validates it, commits the JSON and archives, builds the frontend, and deploys GitHub Pages. This runs on GitHub's servers, so your PC may be off, asleep, disconnected, or restarting. There is no daily manual input and no personal access token stored in the repository.
+The GitHub Actions workflow in `.github/workflows/deploy.yml` collects the current [Thrice by Geeks Who Drink](https://thrice.geekswhodrink.com/) quiz and one [Middle Word by PZL Games](https://pzlgames.com/games/middleword/) target, validates the generated JSON, commits `public/data`, builds the frontend, and deploys GitHub Pages. This runs on GitHub's servers, so your PC may be off, asleep, disconnected, or restarting. There is no daily manual input and no personal access token stored in the repository.
 
 ## Schedule
 
@@ -16,7 +16,7 @@ All times use `America/Chicago`, including daylight-saving changes:
 
 An additional UTC schedule checks hourly at **11:37–20:37 UTC**, or **6:37 a.m.–3:37 p.m. CDT / 5:37 a.m.–2:37 p.m. CST**. This adds recovery opportunities after missed primary triggers, but shares GitHub's scheduler and its availability limits. Stats collection still waits until noon Central.
 
-The workflow also runs on pushes to `main`; `workflow_dispatch` is available for optional maintenance. Once today's validated quiz is saved, recovery runs do not contact Thrice again. They still rebuild and deploy, allowing recovery from a previous deployment failure. The workflow name is **Update daily quiz and deploy**.
+The workflow also runs on pushes to `main`; `workflow_dispatch` is available for optional maintenance. Once today's validated game files are saved, recovery runs skip their corresponding source requests. They still rebuild and deploy, allowing recovery from a previous deployment failure. The workflow name is **Update daily games and deploy**.
 
 Thrice's countdown uses `America/New_York`. The collector uses that timezone for the quiz date, checks HTTP response dates throughout collection, and aborts if the source day changes midway. The schedule uses Central time; these are deliberately separate.
 
@@ -34,6 +34,14 @@ GitHub documents that [scheduled runs can be delayed or dropped under heavy load
 A full run uses one robots request and 21 gameplay requests, spaced at least one second apart. No browser installation, keyboard automation, JavaScript execution, login, CAPTCHA solving, proxy rotation, access-control bypass, or extraction of hidden future quizzes is used. Anonymous skip submissions may be counted in the source's gameplay statistics.
 
 Public answer reveals do not expose accepted-answer aliases, so imported rounds use empty alias arrays and the frontend's existing normalization/fuzzy matcher. The collector preserves source text rather than inferring alternate answers or generating replacement questions. JSON includes source attribution, daily identifiers, and retrieval time. The original sample remains in `example_quiz.json` for stable frontend tests.
+
+## Middle Word collection
+
+`python -m ingestion.update_middle_word` uses the current `America/Chicago` date and the source game's 2026-06-15 launch calendar. It reads and respects `robots.txt`, loads the public game page, discovers the single versioned `daily-words.js` module, validates its entry shape and order, and retains only the target selected for that date. The publisher currently serves all 365 entries in that small module; the generated site does not retain the other entries or the source bounds.
+
+Dictionary ranks come from Wordnik's MIT-licensed `wordlist-20210729.txt`, pinned to commit `46e6215d0f90356afe9c8ba4be347e7e98cb425c`. Each line is JSON-decoded, non-lowercase-ASCII values are filtered, and the remainder must be strictly sorted and unique. The target must occur at least 10,000 positions from both edges. The output `public/data/middle-word.json` contains the target centered in exactly 20,001 entries plus source, dictionary, license, and commit metadata. The MIT notice is preserved in `public/data/WORDNIK-WORDLIST-LICENSE.txt`.
+
+The updater uses HTTPS-only host/path allowlists, response-size caps, transient-only retry with `Retry-After`, full schema validation, and atomic replacement. A valid same-day file makes no network requests. The workflow marks this collector `continue-on-error`; a changed source, unavailable upstream, missing target, or unsafe response preserves the last good word file without blocking a fresh trivia deployment. Unlike trivia, daily word windows are not archived because 20,001 entries per day would grow the repository unnecessarily.
 
 ## Reliability and failure behavior
 
@@ -75,6 +83,7 @@ GitHub installs everything automatically. React still consumes only static JSON 
 python -m pip install -r ingestion/requirements.txt
 python -m unittest discover -s ingestion/tests -v
 python -m ingestion.update_quiz
+python -m ingestion.update_middle_word
 ```
 
 On Windows, use `py` in place of `python` if that is your launcher. To check live collection without changing the site's data:
@@ -92,7 +101,9 @@ These offline commands do not collect anything:
 ```sh
 npm run validate
 node ingestion/validate-quiz.js ingestion/example_quiz.json
+node ingestion/validate-middle-word.js public/data/middle-word.json
 python ingestion/validate_quiz.py public/data/today.json
+python ingestion/validate_middle_word.py public/data/middle-word.json
 ```
 
-Both validators require a real ISO date, a title, five rounds with unique ids, categories, canonical answers, alias arrays, and three questions worth `3, 2, 1` points. They exit nonzero on invalid input.
+The trivia validators require a real ISO date, title, five unique rounds, categories, answers, alias arrays, and three questions worth `3, 2, 1`. The Middle Word validators require a centered, strictly sorted and unique word window plus pinned source/dictionary provenance. All exit nonzero on invalid input.

@@ -1,41 +1,64 @@
 import { useEffect, useState } from 'react';
-import { loadTodayQuiz } from './services/quizService.js';
 import Header from './components/Header.jsx';
-import Game from './components/Game.jsx';
-import Modal from './components/Modal.jsx';
 import Icon from './components/Icon.jsx';
+import MiddleWordPage from './components/MiddleWordPage.jsx';
+import Modal from './components/Modal.jsx';
+import TriviaPage from './components/TriviaPage.jsx';
+import { routeFromHash, titleForRoute } from './utils/routes.js';
 
-function formatDate(date) {
-  return new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${date}T12:00:00Z`));
+function TriviaHelp({ onClose }) {
+  return (
+    <Modal title="Three clues. One answer." onClose={onClose}>
+      <p>Each day has 5 rounds. In every round, all three clues point to the same answer.</p>
+      <ol className="rules-list"><li><strong>Start with the tricky one.</strong> A correct answer on clue 1 earns 3 points, clue 2 earns 2, and clue 3 earns 1.</li><li><strong>Keep moving.</strong> A wrong answer or “I don’t know” reveals the next clue. Miss all three and the answer is revealed for 0 points.</li><li><strong>Make your fifteen.</strong> Finish all five rounds to see your score out of 15.</li></ol>
+      <p>Capitalization and punctuation don’t matter, and small typos are usually fine. Progress saves in this browser.</p>
+      <button className="button button-primary" onClick={onClose}>Got it<Icon name="check" /></button>
+    </Modal>
+  );
+}
+
+function MiddleWordHelp({ onClose }) {
+  return (
+    <Modal title="Find the word in between." onClose={onClose}>
+      <p>Today’s answer sits somewhere between two words in alphabetical order. You have 10 accepted guesses to find it.</p>
+      <ol className="rules-list"><li><strong>Stay inside the window.</strong> Your guess must be a listed word after the Earlier bound and before the Later bound.</li><li><strong>Move one wall.</strong> A miss tells you whether your word comes before or after the answer and replaces that side’s bound.</li><li><strong>Use the distance.</strong> The number is the exact count of positions between your guess and the answer in this game’s pinned dictionary list.</li></ol>
+      <p>Repeated, out-of-range, and unlisted words do not use a turn. Progress saves in this browser.</p>
+      <button className="button button-primary" onClick={onClose}>Let’s play<Icon name="check" /></button>
+    </Modal>
+  );
 }
 
 export default function App() {
-  const [quiz, setQuiz] = useState(null);
-  const [error, setError] = useState('');
-  const [attempt, setAttempt] = useState(0);
+  const [route, setRoute] = useState(() => routeFromHash(window.location.hash));
   const [showHelp, setShowHelp] = useState(false);
 
   useEffect(() => {
-    const controller = new AbortController();
-    setError('');
-    loadTodayQuiz({ signal: controller.signal }).then((data) => {
-      if (!controller.signal.aborted) setQuiz(data);
-    }).catch((reason) => {
-      if (!controller.signal.aborted) setError(reason.message);
-    });
-    return () => controller.abort();
-  }, [attempt]);
+    const updateRoute = () => setRoute(routeFromHash(window.location.hash));
+    window.addEventListener('hashchange', updateRoute);
+    return () => window.removeEventListener('hashchange', updateRoute);
+  }, []);
 
+  useEffect(() => {
+    document.title = titleForRoute(route);
+    setShowHelp(false);
+  }, [route]);
+
+  const isMiddleWord = route === 'middle-word';
+  function skipToMain(event) {
+    event.preventDefault();
+    const main = document.getElementById('main-content');
+    main?.focus();
+    main?.scrollIntoView({ block: 'start' });
+  }
   return (
-    <div className="app-shell">
-      <a className="skip-link" href="#main-content">Skip to game</a>
-      <Header onHelp={() => setShowHelp(true)} />
+    <div className={`app-shell ${isMiddleWord ? 'middle-word-shell' : ''}`}>
+      <a className="skip-link" href="#main-content" onClick={skipToMain}>Skip to game</a>
+      <Header activeGame={route} onHelp={() => setShowHelp(true)} />
       <main id="main-content" tabIndex={-1}>
-        <div className="edition-line"><span>DAILY TRIVIA</span><span className="edition-rule" />{quiz ? <time dateTime={quiz.date}>{formatDate(quiz.date)}</time> : <span>FIVE ROUNDS. THREE CHANCES.</span>}</div>
-        {error ? <section className="paper error-card" role="alert"><span className="eyebrow">A SMALL HICCUP</span><h1>Unable to load today’s quiz.</h1><p>{error}</p><button className="button button-primary" onClick={() => setAttempt((value) => value + 1)}>Retry<Icon name="restart" /></button></section> : quiz ? <Game key={quiz.date} quiz={quiz} /> : <section className="paper loading-card" role="status"><span className="loading-dots" aria-hidden="true"><i /><i /><i /></span><p>Getting your daily five ready…</p></section>}
+        {isMiddleWord ? <MiddleWordPage /> : <TriviaPage />}
       </main>
-      <footer className="site-footer"><span>FIVE ROUNDS. A LITTLE WISER.</span><span>Take your time. There’s no timer.</span></footer>
-      {showHelp && <Modal title="Three clues. One answer." onClose={() => setShowHelp(false)}><p>Each day has 5 rounds. In every round, all three clues point to the same answer.</p><ol className="rules-list"><li><strong>Start with the tricky one.</strong> A correct answer on clue 1 earns 3 points, clue 2 earns 2, and clue 3 earns 1.</li><li><strong>Keep moving.</strong> A wrong answer or “I don’t know” reveals the next clue. Miss all three and the answer is revealed for 0 points.</li><li><strong>Make your fifteen.</strong> Finish all five rounds to see your score out of 15.</li></ol><p>Capitalization and punctuation don’t matter, and small typos are usually fine. Progress saves in this browser.</p><button className="button button-primary" onClick={() => setShowHelp(false)}>Got it<Icon name="check" /></button></Modal>}
+      <footer className="site-footer">{isMiddleWord ? <><span>TEN GUESSES. CLOSE THE GAP.</span><span>Alphabetical order is the only clue.</span></> : <><span>FIVE ROUNDS. A LITTLE WISER.</span><span>Take your time. There’s no timer.</span></>}</footer>
+      {showHelp && (isMiddleWord ? <MiddleWordHelp onClose={() => setShowHelp(false)} /> : <TriviaHelp onClose={() => setShowHelp(false)} />)}
     </div>
   );
 }

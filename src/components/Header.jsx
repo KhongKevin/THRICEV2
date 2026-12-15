@@ -1,13 +1,19 @@
 import Icon from './Icon.jsx';
 
-export default function Header({ onHelp }) {
+export default function Header({ activeGame, onHelp }) {
   return (
     <header className="site-header">
       <div className="brand" aria-label="Third Time">
         <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
         <span>third time<span className="brand-dot">.</span></span>
       </div>
-      <button className="help-button" onClick={onHelp}><Icon name="help" /><span>How to play</span></button>
+      <div className="header-actions">
+        <nav className="game-nav" aria-label="Games">
+          <a href="#/trivia" aria-current={activeGame === 'trivia' ? 'page' : undefined}>Trivia</a>
+          <a href="#/middle-word" aria-current={activeGame === 'middle-word' ? 'page' : undefined}>Middle Word</a>
+        </nav>
+        <button className="help-button" onClick={onHelp}><Icon name="help" /><span>How to play</span></button>
+      </div>
     </header>
   );
 }

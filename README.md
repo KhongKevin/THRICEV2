@@ -1,6 +1,6 @@
-# Third Time — daily trivia
+# Third Time — daily games
 
-A complete, static React + Vite trivia game. Five rounds, three clues per round, and up to 15 points. The original design uses a navy background, warm paper cards, green feedback, and self-hosted typography. A scheduled GitHub Actions job imports the daily Thrice quiz and deploys the site automatically. No gameplay backend, database, accounts, or API keys are required.
+A complete, static React + Vite site with two daily games: five-round Third Time trivia and an alphabetical Middle Word puzzle. The shared design uses a navy background, warm paper cards, green feedback, and self-hosted typography. A scheduled GitHub Actions job imports both daily games and deploys the site automatically. No gameplay backend, database, accounts, or API keys are required.
 
 ## Local development
 
@@ -21,9 +21,9 @@ npm run build
 npm run preview
 ```
 
-Preview normally runs at `http://localhost:4173/`. The production output is entirely contained in `dist/`. The build validates the current quiz before compiling. There are only four direct dependencies: React, React DOM, Vite, and Vite's React plugin. Node is a development/build tool, not a gameplay server.
+Preview normally runs at `http://localhost:4173/`. The production output is entirely contained in `dist/`. The build validates the current trivia and Middle Word JSON before compiling. There are only four direct dependencies: React, React DOM, Vite, and Vite's React plugin. Node is a development/build tool, not a gameplay server.
 
-`npm test` uses Node's built-in test runner. It checks answer normalization and matching, invalid quizzes, save recovery, restart, history, duplicate actions, and all 1,024 possible five-round score combinations.
+`npm test` uses Node's built-in test runner. It checks trivia answer matching and all 1,024 score combinations, plus Middle Word routing, dictionary validation, narrowing, rejected guesses, ten-guess loss, and save recovery.
 
 ## How the game works
 
@@ -38,7 +38,7 @@ Preview normally runs at `http://localhost:4173/`. The production output is enti
 
 ## Quiz data
 
-`public/data/today.json` is the only frontend content contract. It is updated automatically from the public Thrice game. The original sample dated **2026-09-30** remains in `ingestion/example_quiz.json` for testing. The date in the published JSON is authoritative: the app shows that quiz even if the computer's current date is different. Source metadata records attribution, quiz identifiers, and retrieval time.
+`public/data/today.json` is the trivia frontend content contract. It is updated automatically from the public Thrice game. The original sample dated **2026-09-30** remains in `ingestion/example_quiz.json` for testing. The date in the published JSON is authoritative: the app shows that quiz even if the computer's current date is different. Source metadata records attribution, quiz identifiers, and retrieval time.
 
 Each quiz is an object with a real `YYYY-MM-DD` date, a title, and exactly five rounds. Each round has a unique positive integer or nonempty string `id`, a nonempty `category`, a canonical `answer`, an `aliases` array (which may be empty), and exactly three clues ordered by point values **3, 2, 1**. Every clue has nonempty `question` text.
 
@@ -60,17 +60,27 @@ Example of one round (the full quiz must have five):
 
 See `ingestion/example_quiz.json` for a complete example.
 
+## Middle Word
+
+Open `#/middle-word` or use the shared navigation bar. The browser title changes to **Middle Word — Third Time**, while the site brand remains **third time.** Hash routes keep both pages bookmarkable and compatible with project-hosted GitHub Pages.
+
+Each daily puzzle ships a strictly sorted 20,001-word window: the target at index 10,000 and exactly 10,000 dictionary entries on each side. A listed guess strictly inside the active bounds uses one of ten turns. A miss reports whether it sorts before or after the target, shows the exact list distance, and replaces that boundary. Missing, repeated, and out-of-window words do not use a turn. Progress is stored under `thirdTimeMiddleWordState:v1` and is reconstructed from accepted words rather than trusting saved indexes.
+
+`public/data/middle-word.json` is generated from one daily target published by [Middle Word by PZL Games](https://pzlgames.com/games/middleword/) and a pinned [Wordnik open word list](https://github.com/wordnik/wordlist). This is an independent implementation with its own dictionary ranks and starting bounds; it does not reproduce PZL Games' private/full lexicon. Wordnik's MIT notice is deployed at `public/data/WORDNIK-WORDLIST-LICENSE.txt`.
+
 ### Answer matching
 
 `src/utils/answerMatcher.js` lowercases, strips punctuation and diacritics, and collapses whitespace. It checks the canonical answer and aliases, then accepts meaningful whole-word subsets of multi-word answers in any order. For `Patrick Star Jane`, `Patrick`, `Star Jane`, and `Patrick Jane` all work. At least one guessed word must have three characters; filler-only guesses such as `the` do not count, unrelated extra words are rejected, and arbitrary character substrings do not match. Typo tolerance uses normalized Levenshtein similarity with adjustable `SIMILARITY_THRESHOLD = 0.72`; fuzzy token matching requires five-character words. Very short answers and numeric differences remain conservative. This intentionally generous matching may accept more answers than Thrice itself.
 
 ## Automatic daily updates
 
-The **Update daily quiz and deploy** GitHub Actions workflow collects the daily quiz at **6:17 a.m. America/Chicago**, with recovery runs at **6:47, 7:17, 8:17, 9:17 a.m., and 12:17 p.m.** Times follow Central daylight saving changes. Your computer does not need to be on.
+The **Update daily games and deploy** GitHub Actions workflow collects both daily games at **6:17 a.m. America/Chicago**, with recovery runs at **6:47, 7:17, 8:17, 9:17 a.m., and 12:17 p.m.** Times follow Central daylight saving changes. Your computer does not need to be on.
 
 Additional hourly recovery checks run at **:37 from 11:00 through 20:00 UTC** (6:37 a.m.–3:37 p.m. CDT / 5:37 a.m.–2:37 p.m. CST). These provide more opportunities to recover when GitHub misses a primary trigger; they use the same GitHub scheduler and cannot guarantee an on-time run.
 
 The collector follows the normal skip/reveal forms, captures all five categories, 15 clues, and five answers, checks the final recap, and validates the complete quiz. It then archives prior content, replaces `today.json`, runs a production build, commits the data, and deploys Pages. Once a day's quiz is saved, recovery runs skip collection and retry deployment. A failed scrape leaves the last published quiz available.
+
+The Middle Word collector separately reads the public daily-word module, retains only the target selected for the Central date, downloads the pinned Wordnik list, and emits the centered window. It is optional in the shared workflow: a failure preserves the last validated `middle-word.json` and does not block trivia collection or deployment. Same-day recovery runs skip both source requests. See [the static-game feasibility note](docs/static-game-feasibility.md) for data size, answer visibility, upstream, licensing, scheduling, and Krillion constraints.
 
 ### Noon average-score snapshot
 
@@ -90,27 +100,30 @@ The workflow imports the current source quiz before deploying; manual replacemen
 
 There is no archive UI yet. Date-based archive files and the history store are ready for that future feature. The ingestion process is documented separately in [ingestion/README.md](ingestion/README.md).
 
-## Validate quiz
+## Validate game data
 
 The JavaScript validator shares the browser's schema checks and runs automatically during `npm run build`:
 
 ```sh
 npm run validate
 node ingestion/validate-quiz.js ingestion/example_quiz.json
+node ingestion/validate-middle-word.js public/data/middle-word.json
 ```
 
 An optional Python 3 validator uses only the standard library and reads local files:
 
 ```sh
 python ingestion/validate_quiz.py public/data/today.json
+python ingestion/validate_middle_word.py public/data/middle-word.json
 ```
 
-On Windows, `py ingestion/validate_quiz.py public/data/today.json` also works when the Python launcher is installed. Python is never required to develop, build, deploy, or play the frontend. Both validators return a nonzero exit code for invalid content.
+On Windows, use `py` in place of `python` when that is your launcher. Python is not required to develop, build, or play the frontend; GitHub installs it for scheduled ingestion. All validators return a nonzero exit code for invalid content.
 
 ## Persistence and future history
 
 - `thriceTriviaState:v1`: the active quiz date, round/clue indexes, score, round results, guess/pass records, completion flags, feedback, and completion timestamp. Older saves are migrated without changing scores or inventing past guesses.
 - `thriceTriviaHistory:v1`: results indexed by quiz date, each containing `score`, `maxScore`, and `completedAt`.
+- `thirdTimeMiddleWordState:v1`: the active word-puzzle date, accepted guess words, and completion time. Bounds, directions, distances, and outcome are rebuilt from the validated daily dictionary window.
 
 Saved state is validated before restoration. Incorrect dates, impossible indexes/scores, and malformed saves are discarded. Browser storage failures are nonfatal and display an in-game notice. Replaying removes today's history entry after confirmation; completing the replay writes the replacement. History is local to the browser/origin, does not synchronize between devices, and can be lost when browser data is cleared.
 
@@ -131,18 +144,18 @@ Saved state is validated before restoration. Incorrect dates, impossible indexes
 
 3. In the GitHub repository, open **Settings → Pages**.
 4. Under **Build and deployment → Source**, choose **GitHub Actions**.
-5. Go to **Actions → Update daily quiz and deploy → Run workflow**, select `main`, and run it. Future pushes and the daily schedule update/deploy automatically. If the first push failed because Pages was not enabled yet, rerun the workflow after selecting the source.
+5. Go to **Actions → Update daily games and deploy → Run workflow**, select `main`, and run it. Future pushes and the daily schedule update/deploy automatically. If the first push failed because Pages was not enabled yet, rerun the workflow after selecting the source.
 6. The deployment job links to:
 
    ```text
    https://USERNAME.github.io/REPOSITORY_NAME/
    ```
 
-The [official Pages workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) approach uses checkout, setup-node, configure-pages, upload-pages-artifact, and deploy-pages. This project's workflow uses stable majors **v7, v7, v6, v5, v5**, respectively, and **setup-python v7** for ingestion. It installs with `npm ci`, tests the frontend and collector, imports/validates/builds, commits quiz updates, uploads `dist`, and deploys the artifact. Build permissions are `contents: write` (quiz commits) and `pages: read`; the deployment job has `pages: write` and `id-token: write`. GitHub supplies `GITHUB_TOKEN` automatically; no personal access token or added repository secrets are needed.
+The [official Pages workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) approach uses checkout, setup-node, configure-pages, upload-pages-artifact, and deploy-pages. This project's workflow uses stable majors **v7, v7, v6, v5, v5**, respectively, and **setup-python v7** for ingestion. It installs with `npm ci`, tests both games and both collectors, imports/validates/builds, commits generated game data, uploads `dist`, and deploys the artifact. Build permissions are `contents: write` (data commits) and `pages: read`; the deployment job has `pages: write` and `id-token: write`. GitHub supplies `GITHUB_TOKEN` automatically; no personal access token or added repository secrets are needed.
 
 ### Project URL support
 
-Vite's `base: './'` keeps generated JS, CSS, icons, and fonts relative to the page. `loadTodayQuiz()` fetches `${import.meta.env.BASE_URL}data/today.json`, so it resolves to `/REPOSITORY_NAME/data/today.json` under a project site. No repository-name configuration is needed. The app deliberately has no client-side routes or React Router; use the Pages directory URL with its trailing slash. If routes are added later, revisit this strategy.
+Vite's `base: './'` keeps generated JS, CSS, icons, fonts, and both JSON files relative to the page, so they resolve beneath `/REPOSITORY_NAME/` without repository-name configuration. The navigation uses `#/trivia` and `#/middle-word`; hash routing supports bookmarks and browser back/forward without asking GitHub Pages to resolve a nested path or requiring React Router. Use the Pages directory URL with its trailing slash.
 
 ## Project structure
 
@@ -208,6 +221,8 @@ ThriceV2/
     └── storage.test.js
 ```
 
+The second game adds `src/components/MiddleWordPage.jsx`, `MiddleWordGame.jsx`, `src/services/middleWordService.js`, the `middleWord` utility/storage modules, `src/middle-word.css`, `public/data/middle-word.json`, and matching JavaScript/Python validators and tests. The feasibility record is in `docs/static-game-feasibility.md`.
+
 ## Accessibility and manual checks
 
 The app includes labeled inputs, native buttons, Enter submission, visible keyboard focus, a skip link, live clue feedback, focus on new clues and round results, native modal dialogs, reduced-motion support, and text accompanying success/miss colors. The centered layout is capped at 760px and adapts to narrow screens.
@@ -220,11 +235,13 @@ For a release, use the production preview to check:
 - Refresh during a round and on the results screen restores the attempt. A new quiz date starts fresh.
 - Restart can be canceled; confirmation returns to the start and clears today's score.
 - All five rounds finish at a score between 0 and 15.
+- The nav, browser back/forward, and direct `#/middle-word` URL switch games without losing either saved attempt; the document title follows the active game.
+- Middle Word accepts only listed, in-window words; invalid and repeated entries do not consume a guess, each miss moves the correct bound, and the tenth miss reveals the answer.
 - The production site loads at its repository path, with no missing assets or runtime errors.
 - At 320–390px widths and at 200% zoom, clues, controls, results, and dialogs remain usable. Check keyboard-only navigation and the system's reduced-motion setting.
 
 ## Static-site security and design notes
 
-Answers are delivered in public JSON and can be inspected using developer tools or by opening the JSON URL. This is acceptable for a casual trivia game. There is no fake encryption or claim of secure answer hiding. Local scores are also client-controlled and are not suitable for competitive leaderboards.
+Trivia answers and the Middle Word target are delivered in public JSON and can be inspected using developer tools or by opening the JSON URLs. This is acceptable for casual games. There is no fake encryption or claim of secure answer hiding. Local scores are also client-controlled and are not suitable for competitive leaderboards.
 
-The font files are DM Sans and Libre Caslon Display, distributed under their included SIL Open Font Licenses. All game assets are self-hosted; frontend gameplay makes no third-party requests. Interface branding is original. Daily imported questions and answers come from Thrice by Geeks Who Drink, as recorded in source metadata; the bundled example questions are original sample content.
+The font files are DM Sans and Libre Caslon Display, distributed under their included SIL Open Font Licenses. The generated word window is derived from Wordnik's MIT-licensed open list, whose notice is shipped with the site. All game assets are self-hosted; frontend gameplay makes no third-party requests. Interface branding is original. Daily imported questions and answers come from Thrice by Geeks Who Drink, and the Middle Word target is attributed to PZL Games in the interface and source metadata; this implementation is not affiliated with either publisher.
