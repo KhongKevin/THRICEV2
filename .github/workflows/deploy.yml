@@ -69,6 +69,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 5
         run: python -m ingestion.update_stats
+      - name: Collect today's Daily Tens
+        id: daily_tens
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python -m ingestion.update_daily_tens
+      - name: Note Daily Tens fallback
+        if: steps.daily_tens.outcome == 'failure'
+        shell: bash
+        run: echo "Daily Tens collection failed. Deploying the last validated Daily Tens puzzle." >> "$GITHUB_STEP_SUMMARY"
       - name: Build static site and validate game data
         run: npm run build
       - name: Save validated game data

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import DailyTensPage, { DailyTensRules } from './components/DailyTensPage.jsx';
 import FiveLettersPage, { FiveLettersRules } from './components/FiveLettersPage.jsx';
 import Header from './components/Header.jsx';
 import Icon from './components/Icon.jsx';
@@ -39,10 +40,20 @@ function FiveLettersHelp({ onClose }) {
   );
 }
 
+function DailyTensHelp({ onClose }) {
+  return (
+    <Modal title="How to play Daily Tens" onClose={onClose}>
+      <DailyTensRules />
+      <button className="button button-primary" onClick={onClose}>Got it<Icon name="check" /></button>
+    </Modal>
+  );
+}
+
 const games = {
   trivia: { Page: TriviaPage, Help: TriviaHelp },
   'middle-word': { Page: MiddleWordPage, Help: MiddleWordHelp },
   'five-letters': { Page: FiveLettersPage, Help: FiveLettersHelp },
+  'daily-tens': { Page: DailyTensPage, Help: DailyTensHelp },
 };
 
 export default function App() {
@@ -75,7 +86,7 @@ export default function App() {
       <main id="main-content" tabIndex={-1}>
         <Page />
       </main>
-      {route !== 'five-letters' && <footer className="site-footer">{isMiddleWord ? <><span>TEN GUESSES. CLOSE THE GAP.</span><span>Alphabetical order is the only clue.</span></> : <><span>FIVE ROUNDS. A LITTLE WISER.</span><span>Take your time. There’s no timer.</span></>}</footer>}
+      {(route === 'trivia' || isMiddleWord) && <footer className="site-footer">{isMiddleWord ? <><span>TEN GUESSES. CLOSE THE GAP.</span><span>Alphabetical order is the only clue.</span></> : <><span>FIVE ROUNDS. A LITTLE WISER.</span><span>Take your time. There’s no timer.</span></>}</footer>}
       {showHelp && <Help onClose={() => setShowHelp(false)} />}
     </div>
   );
