@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-15",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5563,
+      "category": "Consumer Stuff",
+      "answer": "Clothing",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Nuuly is an online retailer for renting what way general category of stuff?"
+        },
+        {
+          "points": 2,
+          "question": "Urbanebox links shoppers up with a specialist to help purchase what goods?"
+        },
+        {
+          "points": 1,
+          "question": "Hence the name, stitch Fix helps you find what daily use items?"
+        }
+      ]
+    },
+    {
+      "id": 5544,
+      "category": "Entertainment",
+      "answer": "Figure skating",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "D.B. Sweeney and Moira Kelly go for gold in \"The Cutting Edge,\" a 1992 romcom about what Olympic sport?"
+        },
+        {
+          "points": 2,
+          "question": "Will Ferrell and Jon Heder go for gold in \"Blades of Glory,\" a 2007 comedy focused on what Olympic sport?"
+        },
+        {
+          "points": 1,
+          "question": "Margot Robbie schemes in \"I, Tonya,\" a skullduggery biopic about what Olympic sport?"
+        }
+      ]
+    },
+    {
+      "id": 5560,
+      "category": "Arts & Culture",
+      "answer": "Gingerbread",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Centered around a mysterious family recipe for a certain baked good, what 2019 Helen Oyeyemi novel was loosely inspired by \"Hansel and Gretel\"?"
+        },
+        {
+          "points": 2,
+          "question": "Part of the same universe as his Oz books, L. Frank Baum wrote \"John Dough and Cherub\" about a man made of what substance?"
+        },
+        {
+          "points": 1,
+          "question": "Sometimes a boy and sometimes caught and eaten by a fox, that American fairy tale about a sentient cookie is called \"The WHAT Man\"?"
+        }
+      ]
+    },
+    {
+      "id": 5555,
+      "category": "Social Sciences",
+      "answer": "Wenceslas",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "By luring him to a church, Boleslav the Cruel managed to assassinate what older brother and most famous ruler of the Přemyslid Dynasty?"
+        },
+        {
+          "points": 2,
+          "question": "Outside of Old Town, Prague has a historic town square complete with a horse statue of what saintly Duke of Bohemia?"
+        },
+        {
+          "points": 1,
+          "question": "Describing him looking out \"On the Feast of Stephen,\" an obscure Czech saint was immortalized via the Christmas carol \"Good King WHO\"?"
+        }
+      ]
+    },
+    {
+      "id": 5562,
+      "category": "Science & Nature",
+      "answer": "SCUBA",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Known as the \"father of the Frogmen\" by a certain U.S. military branch, Christian Lambertsen patented what acronym in 1952?"
+        },
+        {
+          "points": 2,
+          "question": "Jacques Costeau gets a lot of credit for popularizing what five-letter acronym for a certain device?"
+        },
+        {
+          "points": 1,
+          "question": "Before 1952, Lambertsen used LARU, or Lambertsen Amphibious Respiratory Unit, instead of what undersea breathing machine acronym?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1265,
+    "dailyId": "1308",
+    "retrievedAt": "2026-12-15T05:47:56.589134+00:00"
+  }
+}

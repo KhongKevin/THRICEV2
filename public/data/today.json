@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5561,
-      "category": "Science & Nature",
-      "answer": "Concrete",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "M10, M15, and M20 are ratios for the compressive strength of what building material that got a whole John Wilson documentary this year?"
-        },
-        {
-          "points": 2,
-          "question": "Gypsum prevents flash setting in what composite material that's basically cement and aggregate cured together?"
-        },
-        {
-          "points": 1,
-          "question": "China's Three Gorges Dam holds the world record for largest pour of what mixed-up sturdy construction slurry?"
-        }
-      ]
-    },
-    {
-      "id": 5554,
+      "id": 5563,
       "category": "Consumer Stuff",
-      "answer": "Elf on the Shelf",
+      "answer": "Clothing",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "In 2012, what creation of mother-daughter team Carol Aebersold and Chanda Bell was added to the Macy's Thanksgiving Day Parade?"
+          "question": "Nuuly is an online retailer for renting what way general category of stuff?"
         },
         {
           "points": 2,
-          "question": "Purported to lose its magic if a child touches it, what North American toy has been criticized for normalizing the surveillance state?"
+          "question": "Urbanebox links shoppers up with a specialist to help purchase what goods?"
         },
         {
           "points": 1,
-          "question": "Per the lore, what tiny red and white fae is sent as a scout by Santa Claus to linger on bookcases and make sure kids are behaving well?"
+          "question": "Hence the name, stitch Fix helps you find what daily use items?"
         }
       ]
     },
     {
-      "id": 5557,
-      "category": "Social Sciences",
-      "answer": "Cold War",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Though popularized by Bernard Baruch and Walter Lippmann, what two-word term originated in George Orwell's \"You and the Atom Bomb\"?"
-        },
-        {
-          "points": 2,
-          "question": "The Non-Aligned Movement emerged during what multi-decade-spanning arms race that tried to divide the globe into the first, second, and third world?"
-        },
-        {
-          "points": 1,
-          "question": "Post-WWII the US and USSR were stuck in what indirect conflict that admittedly got pretty \"hot\" during the Cuban Missile Crisis?"
-        }
-      ]
-    },
-    {
-      "id": 5552,
-      "category": "Arts & Culture",
-      "answer": "Washington Crossing the Delaware",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "The freedman Prince Whipple and eventual president James Monroe are thought to be two of the figures depicted in what 1851 painting?"
-        },
-        {
-          "points": 2,
-          "question": "One of the largest paintings on display at the Met is what Emanuel Leutze work depicting the watery prelude to the Battle of Trenton?"
-        },
-        {
-          "points": 1,
-          "question": "Off to interrupt a Christmas party, America's first president is shown standing up in a boat in what famous painting?"
-        }
-      ]
-    },
-    {
-      "id": 5556,
+      "id": 5544,
       "category": "Entertainment",
-      "answer": "Home Alone",
+      "answer": "Figure skating",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "John Candy cameos as Gus Polinski, the \"Polka King of the Midwest,\" in 1990 film?"
+          "question": "D.B. Sweeney and Moira Kelly go for gold in \"The Cutting Edge,\" a 1992 romcom about what Olympic sport?"
         },
         {
           "points": 2,
-          "question": "Daniel Stern and Joe Pesci play robbers who get spooked by \"Angels with Filthy Souls,\" a fake gangster movie within the world of what holiday film?"
+          "question": "Will Ferrell and Jon Heder go for gold in \"Blades of Glory,\" a 2007 comedy focused on what Olympic sport?"
         },
         {
           "points": 1,
-          "question": "A believable internet theory maintains that Jigsaw from \"Saw\" is actually the kid played by Macaulay Culkin in what movie about booby-trapping a house?"
+          "question": "Margot Robbie schemes in \"I, Tonya,\" a skullduggery biopic about what Olympic sport?"
+        }
+      ]
+    },
+    {
+      "id": 5560,
+      "category": "Arts & Culture",
+      "answer": "Gingerbread",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Centered around a mysterious family recipe for a certain baked good, what 2019 Helen Oyeyemi novel was loosely inspired by \"Hansel and Gretel\"?"
+        },
+        {
+          "points": 2,
+          "question": "Part of the same universe as his Oz books, L. Frank Baum wrote \"John Dough and Cherub\" about a man made of what substance?"
+        },
+        {
+          "points": 1,
+          "question": "Sometimes a boy and sometimes caught and eaten by a fox, that American fairy tale about a sentient cookie is called \"The WHAT Man\"?"
+        }
+      ]
+    },
+    {
+      "id": 5555,
+      "category": "Social Sciences",
+      "answer": "Wenceslas",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "By luring him to a church, Boleslav the Cruel managed to assassinate what older brother and most famous ruler of the Přemyslid Dynasty?"
+        },
+        {
+          "points": 2,
+          "question": "Outside of Old Town, Prague has a historic town square complete with a horse statue of what saintly Duke of Bohemia?"
+        },
+        {
+          "points": 1,
+          "question": "Describing him looking out \"On the Feast of Stephen,\" an obscure Czech saint was immortalized via the Christmas carol \"Good King WHO\"?"
+        }
+      ]
+    },
+    {
+      "id": 5562,
+      "category": "Science & Nature",
+      "answer": "SCUBA",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Known as the \"father of the Frogmen\" by a certain U.S. military branch, Christian Lambertsen patented what acronym in 1952?"
+        },
+        {
+          "points": 2,
+          "question": "Jacques Costeau gets a lot of credit for popularizing what five-letter acronym for a certain device?"
+        },
+        {
+          "points": 1,
+          "question": "Before 1952, Lambertsen used LARU, or Lambertsen Amphibious Respiratory Unit, instead of what undersea breathing machine acronym?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1264,
-    "dailyId": "1307",
-    "retrievedAt": "2026-12-14T07:24:45.010148+00:00"
+    "quizNumber": 1265,
+    "dailyId": "1308",
+    "retrievedAt": "2026-12-15T05:47:56.589134+00:00"
   }
 }
