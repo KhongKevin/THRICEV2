@@ -8,7 +8,9 @@
     "build": "npm run validate && vite build",
     "preview": "vite preview",
     "test": "node --test",
-    "validate": "node ingestion/validate-quiz.js public/data/today.json"
+    "validate": "npm run validate:trivia && npm run validate:middle-word",
+    "validate:trivia": "node ingestion/validate-quiz.js public/data/today.json",
+    "validate:middle-word": "node ingestion/validate-middle-word.js public/data/middle-word.json"
   },
   "engines": { "node": ">=22.12.0" },
   "dependencies": { "react": "^19.3.0", "react-dom": "^19.3.0" },

@@ -1,4 +1,4 @@
-name: Update daily quiz and deploy
+name: Update daily games and deploy
 
 on:
   push:
@@ -56,25 +56,34 @@ jobs:
         run: python -m unittest discover -s ingestion/tests -v
       - name: Collect and validate today's quiz
         run: python -m ingestion.update_quiz
+      - name: Collect today's Middle Word
+        id: middle_word
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python -m ingestion.update_middle_word
+      - name: Note Middle Word fallback
+        if: steps.middle_word.outcome == 'failure'
+        shell: bash
+        run: echo "Middle Word collection failed; deploying the last validated word puzzle." >> "$GITHUB_STEP_SUMMARY"
       - name: Collect optional noon Thrice stats
         continue-on-error: true
         timeout-minutes: 5
         run: python -m ingestion.update_stats
-      - name: Build static site and validate quiz
+      - name: Build static site and validate game data
         run: npm run build
-      - name: Save validated quiz and archives
+      - name: Save validated game data
         shell: bash
         run: |
           set -euo pipefail
           git add -- public/data
           if git diff --cached --quiet; then
-            echo "Today's quiz is already saved. Continuing to deploy for recovery."
+            echo "Today's game data is already saved. Continuing to deploy for recovery."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           quiz_date=$(node -p "JSON.parse(require('fs').readFileSync('public/data/today.json', 'utf8')).date")
-          git commit -m "Update daily quiz for ${quiz_date}"
+          git commit -m "Update daily game data for ${quiz_date}"
           # Never force-push. A concurrent human push is safely retried on the next run.
           git push origin HEAD:main
       - name: Configure GitHub Pages
