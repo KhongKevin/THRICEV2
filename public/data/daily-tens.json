@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "id": 953,
+  "title": "Asian Countries by GDP",
+  "metric": "Gross Domestic Product (GDP) Measures the Economic Value of a Country",
+  "answers": [
+    ["China"],
+    ["Japan"],
+    ["India"],
+    ["South Korea"],
+    ["Turkey"],
+    ["Indonesia"],
+    ["Saudi Arabia"],
+    ["Israel"],
+    ["Singapore"],
+    ["United Arab Emirates"]
+  ],
+  "source": {
+    "name": "Daily Tens",
+    "url": "https://dailytens.com/",
+    "rankingName": "WIKI (2026)",
+    "rankingUrl": "https://en.wikipedia.org/wiki/List_of_Asian_countries_by_GDP",
+    "answerType": "asianCountries",
+    "retrievedAt": "2026-12-15T06:14:00+00:00"
+  }
+}
