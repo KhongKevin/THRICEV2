@@ -270,7 +270,6 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual(read_puzzle(self.path), future)
 
     def test_corrupt_file_is_recovered_and_temp_files_are_cleaned(self):
-        self.path.parent.mkdir(parents=True)
         self.path.write_text("{ broken", encoding="utf-8")
         puzzle, changed = update_middle_word(
             self.path, self.collect, self.lexicon, date=DATE, range_size=2,
