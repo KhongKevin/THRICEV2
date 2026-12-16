@@ -1,26 +1,46 @@
 {
-  "date": "2026-12-15",
-  "id": 953,
-  "title": "Asian Countries by GDP",
-  "metric": "Gross Domestic Product (GDP) Measures the Economic Value of a Country",
+  "date": "2026-12-16",
+  "id": 954,
+  "title": "Countries With The Most High-Speed Rail",
+  "metric": "Total length of railway networks that operate at least 250 km/hr",
   "answers": [
-    ["China"],
-    ["Japan"],
-    ["India"],
-    ["South Korea"],
-    ["Turkey"],
-    ["Indonesia"],
-    ["Saudi Arabia"],
-    ["Israel"],
-    ["Singapore"],
-    ["United Arab Emirates"]
+    [
+      "China"
+    ],
+    [
+      "Spain"
+    ],
+    [
+      "Japan"
+    ],
+    [
+      "France"
+    ],
+    [
+      "Germany"
+    ],
+    [
+      "Turkey"
+    ],
+    [
+      "Finland"
+    ],
+    [
+      "Italy"
+    ],
+    [
+      "Sweden"
+    ],
+    [
+      "South Korea"
+    ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "WIKI (2026)",
-    "rankingUrl": "https://en.wikipedia.org/wiki/List_of_Asian_countries_by_GDP",
-    "answerType": "asianCountries",
-    "retrievedAt": "2026-12-15T06:14:00+00:00"
+    "rankingName": "Visual Capitalist",
+    "rankingUrl": "https://www.visualcapitalist.com/ranked-countries-with-the-most-high-speed-rail/",
+    "answerType": "un_nations",
+    "retrievedAt": "2026-12-16T06:08:18.802581+00:00"
   }
 }
