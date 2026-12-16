@@ -2,6 +2,7 @@ import { beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   clearDailyTensGame,
+  filterDailyTensChoices,
   newDailyTensGame,
   restoreDailyTensGame,
   saveDailyTensGame,
@@ -19,6 +20,11 @@ const puzzle = {
   answers: [
     ['China'], ['Japan'], ['India'], ['South Korea'], ['Turkey'], ['Indonesia'],
     ['Saudi Arabia'], ['Israel'], ['Singapore'], ['United Arab Emirates'],
+  ],
+  possibleAnswers: [
+    'Brazil', 'China', 'France', 'Germany', 'India', 'Indonesia', 'Israel', 'Italy',
+    'Japan', 'North Korea', 'Saudi Arabia', 'Singapore', 'South Korea', 'Spain', 'Turkey',
+    'United Arab Emirates',
   ],
   source: {
     name: 'Daily Tens',
@@ -53,6 +59,8 @@ test('puzzle validation enforces the dated imported data contract', () => {
     (value) => { value.source.url = 'https://example.com/'; },
     (value) => { value.source.rankingUrl = 'http://example.com/'; },
     (value) => { value.date = '2026-02-30'; },
+    (value) => { value.possibleAnswers.splice(1, 1); },
+    (value) => { value.possibleAnswers.push('CHINA'); },
   ]) {
     const invalid = structuredClone(puzzle);
     change(invalid);
@@ -81,6 +89,40 @@ test('saved progress is reconstructed from guesses and rejects tampering', () =>
   assert.deepEqual(restoreDailyTensGame({ id: 953, date: puzzle.date, guesses: state.guesses }, puzzle), state);
   assert.deepEqual(restoreDailyTensGame({ id: 952, date: puzzle.date, guesses: state.guesses }, puzzle), newDailyTensGame());
   assert.deepEqual(restoreDailyTensGame({ id: 953, date: puzzle.date, guesses: ['Japan', 'Japan'] }, puzzle), newDailyTensGame());
+});
+
+test('Daily Tens corrects unique eligible typos and leaves invalid guesses free', () => {
+  const empty = newDailyTensGame();
+  const hit = submitDailyTensGuess(empty, puzzle, 'Soth Korea');
+  assert.equal(hit.status, 'hit');
+  assert.equal(hit.corrected, true);
+  assert.deepEqual(hit.state.guesses, ['South Korea']);
+  assert.equal(submitDailyTensGuess(hit.state, puzzle, 'South Korea').status, 'repeat');
+  assert.equal(submitDailyTensGuess(empty, puzzle, 'North Korea').status, 'miss');
+  const validMiss = submitDailyTensGuess(empty, puzzle, 'Brzail');
+  assert.equal(validMiss.status, 'miss');
+  assert.equal(validMiss.name, 'Brazil');
+  for (const guess of ['Puerto Rico', 'Korea', '.*']) {
+    const result = submitDailyTensGuess(empty, puzzle, guess);
+    assert.strictEqual(result.state, empty);
+  }
+});
+
+test('equally close names are free and category search includes unranked entries', () => {
+  const empty = newDailyTensGame();
+  const withSimilarNames = { ...puzzle, possibleAnswers: [...puzzle.possibleAnswers, 'Mali', 'Bali'] };
+  assert.equal(submitDailyTensGuess(empty, withSimilarNames, 'Tali').status, 'unlisted');
+  assert.deepEqual(filterDailyTensChoices(puzzle.possibleAnswers, 'korea'), ['North Korea', 'South Korea']);
+  assert.deepEqual(filterDailyTensChoices(puzzle.possibleAnswers, 'tur-KÉY'), ['Turkey']);
+});
+
+test('old saves keep ranked hits and valid misses without autocorrecting old invalid guesses', () => {
+  const saved = { id: puzzle.id, date: puzzle.date, guesses: ['Japan', 'Brzail', 'France', 'Puerto Rico'] };
+  const restored = restoreDailyTensGame(saved, puzzle);
+  assert.deepEqual(restored.guesses, ['Japan', 'France']);
+  assert.deepEqual(restored.found, [1]);
+  assert.equal(restored.misses, 1);
+  assert.deepEqual(restoreDailyTensGame({ ...saved, version: 2 }, puzzle), newDailyTensGame());
 });
 
 test('share text reports found ranks without exposing missing answers', () => {

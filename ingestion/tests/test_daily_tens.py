@@ -17,8 +17,10 @@ from ingestion.daily_tens_client import (
     allowed_url,
     collect_puzzle,
     endpoint_for,
+    list_endpoint_for,
     parse_puzzle,
     source_date,
+    with_possible_answers,
 )
 from ingestion.update_daily_tens import atomic_write, read_puzzle, update_daily_tens
 from ingestion.validate_daily_tens import validate
@@ -38,11 +40,13 @@ RAW_ITEM = {
          "Saudi Arabia", "Israel", "Singapore", "United Arab Emirates"], start=1)},
 }
 RAW = json.dumps([RAW_ITEM])
+BANK = json.dumps([*(RAW_ITEM[f"ans{rank}"].upper() for rank in range(1, 11)), "NEPAL"])
 
 
 def fixture(date=DATE, puzzle_id=953):
     item = {**RAW_ITEM, "day": date, "id": puzzle_id}
-    return parse_puzzle(json.dumps([item]), date, f"{date}T12:00:00+00:00")
+    puzzle = parse_puzzle(json.dumps([item]), date, f"{date}T12:00:00+00:00")
+    return with_possible_answers(puzzle, BANK)
 
 
 class FakeSession:
@@ -55,7 +59,7 @@ class FakeSession:
 
     def request(self, url):
         self.requests.append(url)
-        return RAW
+        return BANK if url == list_endpoint_for(RAW_ITEM["type"]) else RAW
 
 
 class ClientTests(unittest.TestCase):
@@ -68,11 +72,14 @@ class ClientTests(unittest.TestCase):
         self.assertEqual(allowed_url(SOURCE_URL), SOURCE_URL)
         self.assertEqual(allowed_url(ROBOTS_URL), ROBOTS_URL)
         self.assertEqual(allowed_url(endpoint_for(DATE)), f"{API_ORIGIN}/question/{DATE}")
+        self.assertEqual(allowed_url(list_endpoint_for("un_nations")), f"{API_ORIGIN}/list/un_nations")
         for url in (
             "http://dailytens.com/",
             "https://dailytens.com/admin",
             f"{API_ORIGIN}/users",
             f"{API_ORIGIN}/question/{DATE}?extra=1",
+            f"{API_ORIGIN}/list/../users",
+            f"{API_ORIGIN}/list/un_nations?extra=1",
             "https://example.com/question/2026-12-15",
         ):
             with self.assertRaises((CollectionError, ValueError)):
@@ -98,12 +105,22 @@ class ClientTests(unittest.TestCase):
             with self.assertRaises(CollectionError):
                 parse_puzzle(payload, DATE)
 
-    def test_collection_checks_policy_then_requests_only_the_dated_endpoint(self):
+    def test_collection_fetches_only_the_current_questions_category_list(self):
         session = FakeSession()
         puzzle = collect_puzzle(DATE, session=session)
         self.assertTrue(session.checked)
-        self.assertEqual(session.requests, [endpoint_for(DATE)])
+        self.assertEqual(session.requests, [endpoint_for(DATE), list_endpoint_for(RAW_ITEM["type"])])
         self.assertEqual(puzzle["id"], 953)
+        self.assertIn("NEPAL", puzzle["possibleAnswers"])
+        self.assertEqual(puzzle["possibleAnswers"], sorted(puzzle["possibleAnswers"]))
+
+    def test_category_list_rejects_missing_ranked_answers_and_bad_shape(self):
+        puzzle = parse_puzzle(RAW, DATE)
+        for payload in ("{}", json.dumps([None] * 12), BANK.replace('"CHINA"', '"TIBET"')):
+            with self.assertRaises(CollectionError):
+                with_possible_answers(puzzle, payload)
+        with self.assertRaises(CollectionError):
+            list_endpoint_for("../users")
 
     def test_request_retries_only_temporary_failures(self):
         waits = []
@@ -177,6 +194,12 @@ class UpdateTests(unittest.TestCase):
         with self.assertRaises(CollectionError):
             update_daily_tens(self.path, lambda date: fixture(date, 952), date=DATE)
         self.assertEqual(self.path.read_bytes(), original)
+
+    def test_same_day_file_without_category_is_refreshed(self):
+        atomic_write(self.path, parse_puzzle(RAW, DATE))
+        puzzle, changed = update_daily_tens(self.path, self.collect, date=DATE)
+        self.assertTrue(changed)
+        self.assertIn("NEPAL", puzzle["possibleAnswers"])
 
     def test_wrong_date_newer_file_and_corrupt_file_are_handled(self):
         with self.assertRaises(CollectionError):

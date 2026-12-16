@@ -12,7 +12,7 @@ import urllib.request
 import urllib.robotparser
 from zoneinfo import ZoneInfo
 
-from .validate_daily_tens import validate
+from .validate_daily_tens import ANSWER_LIMIT, LIST_LIMIT, guess_key, validate
 
 
 SOURCE_URL = "https://dailytens.com/"
@@ -22,6 +22,7 @@ SOURCE_ZONE = ZoneInfo("America/Chicago")
 SOURCE_NAME = "Daily Tens"
 USER_AGENT = "ThirdTimeDailyTensImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
 MAX_RESPONSE_BYTES = 64_000
+MAX_LIST_BYTES = 1_000_000
 
 
 class CollectionError(Exception):
@@ -51,6 +52,12 @@ def endpoint_for(date):
     return f"{API_ORIGIN}/question/{date}"
 
 
+def list_endpoint_for(answer_type):
+    if not isinstance(answer_type, str) or not re.fullmatch(r"[A-Za-z0-9_]{1,80}", answer_type):
+        raise CollectionError("Daily Tens answer type is not a safe category identifier.")
+    return f"{API_ORIGIN}/list/{answer_type}"
+
+
 def allowed_url(value):
     parsed = urllib.parse.urlsplit(value)
     if parsed.scheme != "https" or parsed.username or parsed.password or parsed.port not in (None, 443):
@@ -62,6 +69,9 @@ def allowed_url(value):
     if parsed.hostname == "dt-api-a2d3dugtg8d6b5cu.centralus-01.azurewebsites.net":
         match = re.fullmatch(r"/question/(\d{4}-\d{2}-\d{2})", parsed.path)
         if match and endpoint_for(match.group(1)) == urllib.parse.urlunsplit(parsed):
+            return urllib.parse.urlunsplit(parsed)
+        match = re.fullmatch(r"/list/([A-Za-z0-9_]{1,80})", parsed.path)
+        if match and list_endpoint_for(match.group(1)) == urllib.parse.urlunsplit(parsed):
             return urllib.parse.urlunsplit(parsed)
     raise CollectionError("Daily Tens collector refused an unexpected URL.")
 
@@ -98,8 +108,9 @@ class Session:
         try:
             with self.opener.open(request, timeout=30) as response:
                 allowed_url(response.url)
-                body = response.read(MAX_RESPONSE_BYTES + 1)
-                if len(body) > MAX_RESPONSE_BYTES:
+                limit = MAX_LIST_BYTES if urllib.parse.urlsplit(url).path.startswith("/list/") else MAX_RESPONSE_BYTES
+                body = response.read(limit + 1)
+                if len(body) > limit:
                     raise CollectionError("Daily Tens response exceeded its size limit.")
                 return body.decode("utf-8-sig")
         except urllib.error.HTTPError as error:
@@ -169,8 +180,27 @@ def parse_puzzle(text, requested_date, retrieved_at=None):
         raise CollectionError(str(error)) from error
 
 
+def with_possible_answers(puzzle, text):
+    try:
+        candidates = json.loads(text)
+    except (json.JSONDecodeError, TypeError) as error:
+        raise CollectionError("Daily Tens category response was not valid JSON.") from error
+    if not isinstance(candidates, list) or not 10 <= len(candidates) <= LIST_LIMIT:
+        raise CollectionError("Daily Tens category response must be a list of eligible names.")
+    names = {}
+    for candidate in candidates:
+        if not isinstance(candidate, str) or len(candidate) > ANSWER_LIMIT or not guess_key(candidate):
+            raise CollectionError("Daily Tens category response contained an invalid name.")
+        names.setdefault(guess_key(candidate), candidate.strip())
+    try:
+        return validate({**puzzle, "possibleAnswers": sorted(names.values(), key=guess_key)})
+    except ValueError as error:
+        raise CollectionError(str(error)) from error
+
+
 def collect_puzzle(date=None, session=None):
     date = date or source_date()
     session = session or Session()
     session.check_source_robots()
-    return parse_puzzle(session.request(endpoint_for(date)), date)
+    puzzle = parse_puzzle(session.request(endpoint_for(date)), date)
+    return with_possible_answers(puzzle, session.request(list_endpoint_for(puzzle["source"]["answerType"])))

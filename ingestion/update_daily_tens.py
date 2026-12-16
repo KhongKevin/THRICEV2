@@ -26,6 +26,7 @@ def fresh(puzzle, date):
         and isinstance(source, dict)
         and source.get("url") == SOURCE_URL
         and bool(source.get("retrievedAt"))
+        and bool(puzzle.get("possibleAnswers"))
     )
 
 
@@ -64,7 +65,7 @@ def update_daily_tens(path, collector=collect_puzzle, date=None):
     if previous and previous["date"] < date and puzzle["id"] <= previous["id"]:
         raise CollectionError("Daily Tens is still serving an older puzzle; keeping the last good file.")
     atomic_write(path, puzzle)
-    print(f"Updated Daily Tens {date}: puzzle #{puzzle['id']} with ten ranked answers.", flush=True)
+    print(f"Updated Daily Tens {date}: puzzle #{puzzle['id']} with {len(puzzle['possibleAnswers'])} eligible guesses.", flush=True)
     return puzzle, True
 
 

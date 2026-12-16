@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { loadDailyTensPuzzle } from '../services/dailyTensService.js';
 import {
   ANSWER_COUNT, MAX_GUESS_LENGTH, MISS_LIMIT, clearDailyTensGame, loadDailyTensGame,
-  newDailyTensGame, saveDailyTensGame, shareDailyTensResult, submitDailyTensGuess,
+  filterDailyTensChoices, newDailyTensGame, saveDailyTensGame, shareDailyTensResult, submitDailyTensGuess,
 } from '../utils/dailyTens.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
@@ -15,8 +15,24 @@ const dateFormat = new Intl.DateTimeFormat('en-US', {
 export function DailyTensRules() {
   return <>
     <p>Find the ten entries in today’s Daily Tens list. Guess in any order. Each hit fills its ranked spot.</p>
-    <p>You have five misses. Repeated guesses are free. A new imported list opens each day.</p>
+    <p>Only eligible guesses outside the top ten use a miss. You have five misses. Browse the possible answers to see which guesses qualify.</p>
   </>;
+}
+
+function PossibleAnswers({ choices, onClose }) {
+  const [query, setQuery] = useState('');
+  const matches = filterDailyTensChoices(choices, query);
+  return <Modal title="Possible answers" onClose={onClose}>
+    <p>Browse eligible guesses for today’s category.</p>
+    <label className="sr-only" htmlFor="tens-answer-search">Filter possible answers</label>
+    <input className="tens-answer-search" id="tens-answer-search" type="search"
+      placeholder="Filter possible answers" value={query} maxLength={MAX_GUESS_LENGTH}
+      onChange={(event) => setQuery(event.target.value)} />
+    <p className="tens-answer-count" role="status">{matches.length} of {choices.length} possible answers</p>
+    <ul className="tens-answer-list" aria-label="Eligible guesses" tabIndex={0}>
+      {matches.map((name) => <li key={name}>{name}</li>)}
+    </ul>
+  </Modal>;
 }
 
 function DailyTensGame({ puzzle }) {
@@ -31,6 +47,7 @@ function DailyTensGame({ puzzle }) {
   const resultRef = useRef(null);
   const foundCount = game.found.length;
   const missesLeft = MISS_LIMIT - game.misses;
+  const choices = puzzle.possibleAnswers ?? [];
 
   useEffect(() => {
     if (game.finished) resultRef.current?.focus();
@@ -40,15 +57,16 @@ function DailyTensGame({ puzzle }) {
     event.preventDefault();
     const result = submitDailyTensGuess(game, puzzle, draft);
     if (result.status === 'invalid') setFeedback({ message: 'Enter a guess.' });
-    else if (result.status === 'repeat') setFeedback({ message: 'You already tried that. No miss used.' });
+    else if (result.status === 'unlisted') setFeedback({ message: 'That doesn’t match an eligible entry. No miss used.' });
+    else if (result.status === 'repeat') setFeedback({ message: `You already tried ${result.name}. No miss used.` });
     else {
       setGame(result.state);
       setSaved(saveDailyTensGame(puzzle, result.state));
       setDraft('');
-      const name = draft.trim();
+      const correction = result.corrected ? `Matched “${draft.trim()}” to ${result.name}. ` : '';
       setFeedback(result.status === 'hit'
-        ? { message: `${puzzle.answers[result.index][0]} is #${result.index + 1}.`, tone: 'hit' }
-        : { message: `“${name}” is outside this list.`, tone: 'miss' });
+        ? { message: `${correction}${puzzle.answers[result.index][0]} is #${result.index + 1}.`, tone: 'hit' }
+        : { message: `${correction}${result.name} is outside the top ten.`, tone: 'miss' });
     }
     inputRef.current?.focus();
   }
@@ -99,13 +117,13 @@ function DailyTensGame({ puzzle }) {
             <label htmlFor="tens-guess">Your guess</label>
             <div className="tens-input-row">
               <input id="tens-guess" ref={inputRef} type="text" autoComplete="off" enterKeyHint="go"
-                placeholder="Name an entry" maxLength={MAX_GUESS_LENGTH} value={draft}
+                placeholder="Name an entry" maxLength={MAX_GUESS_LENGTH} value={draft} disabled={!choices.length}
                 aria-describedby="tens-feedback" onChange={(event) => setDraft(event.target.value)} />
-              <button type="submit" className="button button-primary">Guess<Icon name="arrow" /></button>
+              <button type="submit" className="button button-primary" disabled={!choices.length}>Guess<Icon name="arrow" /></button>
             </div>
           </form>
           <p className="tens-feedback" id="tens-feedback" data-tone={feedback?.tone} role="status">
-            {feedback?.message ?? 'Guess in any order.'}
+            {feedback?.message ?? (choices.length ? 'Guess in any order.' : 'The eligible answer list is unavailable. Try again after the next update.')}
           </p>
         </>
       )}
@@ -125,7 +143,7 @@ function DailyTensGame({ puzzle }) {
       </ol>
 
       <div className="tens-tools">
-        <button className="button button-outline" type="button" onClick={() => setShowAnswers(true)}><Icon name="book" /> View answer list</button>
+        <button className="button button-outline" type="button" disabled={!choices.length} onClick={() => setShowAnswers(true)}><Icon name="book" /> View possible answers</button>
         <button className="text-button" type="button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button>
       </div>
 
@@ -142,11 +160,7 @@ function DailyTensGame({ puzzle }) {
       <p className="tens-credit">Today’s list comes from <a href={puzzle.source.url} target="_blank" rel="noreferrer">Daily Tens</a>. Independent implementation; not affiliated with Daily Tens.</p>
       {!saved && <p className="tens-save-note" role="status">This browser couldn’t save your progress.</p>}
     </section>
-    {showAnswers && <Modal title="Today’s Daily Tens answers" onClose={() => setShowAnswers(false)}>
-      <p className="tens-spoiler-note">This list reveals every accepted ranked answer.</p>
-      <ol className="tens-answer-list">{puzzle.answers.map(([answer, ...aliases], index) => <li key={answer}><strong>{index + 1}. {answer}</strong>{aliases.length > 0 && <span>Also accepted: {aliases.join(', ')}</span>}</li>)}</ol>
-      <button className="button button-primary" onClick={() => setShowAnswers(false)}>Close</button>
-    </Modal>}
+    {showAnswers && <PossibleAnswers choices={choices} onClose={() => setShowAnswers(false)} />}
     {confirmRestart && <Modal title="Start Daily Tens again?" onClose={() => setConfirmRestart(false)}>
       <p>This clears today’s guesses, finds, and misses.</p>
       <div className="modal-actions"><button className="button button-outline" autoFocus onClick={() => setConfirmRestart(false)}>Keep playing</button><button className="button button-primary" onClick={restart}>Erase & restart</button></div>

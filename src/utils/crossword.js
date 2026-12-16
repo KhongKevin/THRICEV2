@@ -65,8 +65,12 @@ export function emptyCrosswordValues(puzzle) {
   return puzzle.grid.map((row) => [...row].map((cell) => cell === '#' ? '#' : ''));
 }
 
-export function restoreCrosswordGame(saved, puzzle) {
-  const empty = emptyCrosswordValues(puzzle);
+export function newCrosswordGame(puzzle) {
+  return { values: emptyCrosswordValues(puzzle), startedAt: null, completedAt: null };
+}
+
+export function restoreCrosswordGame(saved, puzzle, now = Date.now()) {
+  const empty = newCrosswordGame(puzzle);
   if (saved?.date !== puzzle.date || !Array.isArray(saved.values)
       || saved.values.length !== puzzle.height) return empty;
   const values = saved.values.map((row, rowIndex) => {
@@ -76,7 +80,13 @@ export function restoreCrosswordGame(saved, puzzle) {
       return typeof value === 'string' && /^[A-Z0-9]?$/.test(value) ? value : null;
     });
   });
-  return values.some((row) => !row || row.includes(null)) ? empty : values;
+  if (values.some((row) => !row || row.includes(null))) return empty;
+  const startedAt = Number.isSafeInteger(saved.startedAt) && saved.startedAt > 0 && saved.startedAt <= now
+    ? saved.startedAt : null;
+  const solved = crosswordProgress(puzzle, values).solved;
+  const completedAt = solved && startedAt !== null && Number.isSafeInteger(saved.completedAt)
+    && saved.completedAt >= startedAt && saved.completedAt <= now ? saved.completedAt : null;
+  return { values, startedAt, completedAt };
 }
 
 function saveKey(date) {
@@ -87,13 +97,13 @@ export function loadCrosswordGame(puzzle) {
   try {
     return restoreCrosswordGame(JSON.parse(localStorage.getItem(saveKey(puzzle.date))), puzzle);
   } catch {
-    return emptyCrosswordValues(puzzle);
+    return newCrosswordGame(puzzle);
   }
 }
 
-export function saveCrosswordGame(puzzle, values) {
+export function saveCrosswordGame(puzzle, attempt) {
   try {
-    localStorage.setItem(saveKey(puzzle.date), JSON.stringify({ date: puzzle.date, values }));
+    localStorage.setItem(saveKey(puzzle.date), JSON.stringify({ date: puzzle.date, ...attempt }));
     return true;
   } catch {
     return false;
@@ -121,4 +131,18 @@ export function crosswordProgress(puzzle, values) {
     if (value && value !== answer) incorrect += 1;
   }));
   return { filled, total, incorrect, solved: filled === total && incorrect === 0 };
+}
+
+export function setCrosswordLetter(puzzle, attempt, row, column, letter, now = Date.now()) {
+  if (attempt.startedAt === null || attempt.completedAt !== null
+      || !/^[A-Z0-9]?$/.test(letter) || !/[A-Z0-9]/.test(puzzle.grid[row]?.[column] ?? '')) return attempt;
+  const values = attempt.values.map((line, rowIndex) => rowIndex === row
+    ? line.map((value, columnIndex) => columnIndex === column ? letter : value) : line);
+  const completedAt = crosswordProgress(puzzle, values).solved ? Math.max(attempt.startedAt, now) : null;
+  return { ...attempt, values, completedAt };
+}
+
+export function formatCrosswordTime(startedAt, end) {
+  const seconds = Math.max(0, Math.floor((end - startedAt) / 1000));
+  return [Math.floor(seconds / 60), seconds % 60].map((part) => String(part).padStart(2, '0')).join(':');
 }

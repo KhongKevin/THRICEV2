@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { loadCrosswordPuzzle } from '../services/crosswordService.js';
 import {
-  clearCrosswordGame, crosswordProgress, emptyCrosswordValues, entryCells,
-  loadCrosswordGame, saveCrosswordGame,
+  clearCrosswordGame, crosswordProgress, entryCells, formatCrosswordTime,
+  loadCrosswordGame, newCrosswordGame, saveCrosswordGame, setCrosswordLetter,
 } from '../utils/crossword.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
@@ -15,13 +15,26 @@ const dateFormat = new Intl.DateTimeFormat('en-US', {
 export function CrosswordRules() {
   return <>
     <p>Fill every white square from the Across and Down clues. Intersecting answers share their letters.</p>
-    <p>Select a square or clue to change direction. Arrow keys move around the grid; Backspace clears a letter.</p>
-    <p>Use <strong>Check puzzle</strong> when the grid is full. Progress saves in this browser.</p>
+    <p>Select a clue to change direction. Arrow keys move around the grid. Type over a letter to replace it, or press Backspace to clear it.</p>
+    <p>The stopwatch starts when you press Start Game and stops when you solve the puzzle. Your grid and time save in this browser.</p>
   </>;
 }
 
 function keyFor(row, column) {
   return `${row}:${column}`;
+}
+
+function CrosswordTimer({ startedAt, completedAt }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    if (completedAt !== null) return;
+    const tick = () => setNow(Date.now());
+    const timer = setInterval(tick, 250);
+    return () => clearInterval(timer);
+  }, [completedAt]);
+  return <span className="crossword-timer" role="timer">
+    {completedAt === null ? 'Time ' : 'Solved in '}{formatCrosswordTime(startedAt, completedAt ?? now)}
+  </span>;
 }
 
 function CrosswordGame({ puzzle }) {
@@ -37,17 +50,29 @@ function CrosswordGame({ puzzle }) {
   const numbers = useMemo(() => new Map(allEntries.map((entry) => [
     keyFor(entry.row, entry.column), entry.number,
   ])), [allEntries]);
-  const [values, setValues] = useState(() => loadCrosswordGame(puzzle));
+  const [attempt, setAttempt] = useState(() => loadCrosswordGame(puzzle));
   const [selected, setSelected] = useState(() => ({ row: puzzle.across[0].row, column: puzzle.across[0].column }));
   const [active, setActive] = useState(puzzle.across[0]);
   const [checked, setChecked] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
   const [saved, setSaved] = useState(true);
   const inputRefs = useRef(new Map());
+  const focusDirection = useRef(null);
+  const focusOnStart = useRef(false);
   const pointerWasSelected = useRef(false);
+  const { values, startedAt, completedAt } = attempt;
   const progress = crosswordProgress(puzzle, values);
+  const waitingToStart = startedAt === null && !progress.solved;
 
-  useEffect(() => setSaved(saveCrosswordGame(puzzle, values)), [puzzle, values]);
+  useEffect(() => {
+    if (attempt.startedAt !== null) setSaved(saveCrosswordGame(puzzle, attempt));
+  }, [puzzle, attempt]);
+
+  useEffect(() => {
+    if (waitingToStart || !focusOnStart.current) return;
+    focusOnStart.current = false;
+    inputRefs.current.get(keyFor(selected.row, selected.column))?.focus();
+  }, [waitingToStart, selected]);
 
   function focusCell(row, column, preferredDirection = active.direction) {
     if (puzzle.grid[row]?.[column] === undefined || puzzle.grid[row][column] === '#') return;
@@ -55,7 +80,9 @@ function CrosswordGame({ puzzle }) {
     const entry = entries.find((candidate) => candidate.direction === preferredDirection) ?? entries[0];
     if (entry) setActive(entry);
     setSelected({ row, column });
-    queueMicrotask(() => inputRefs.current.get(keyFor(row, column))?.focus());
+    focusDirection.current = preferredDirection;
+    inputRefs.current.get(keyFor(row, column))?.focus();
+    focusDirection.current = null;
   }
 
   function selectCell(row, column) {
@@ -68,11 +95,11 @@ function CrosswordGame({ puzzle }) {
     setSelected({ row, column });
   }
 
-  function enterLetter(row, column, rawValue) {
-    const letter = rawValue.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(-1);
+  function enterLetter(row, column, letter) {
+    if (waitingToStart || progress.solved) return;
     setChecked(false);
-    setValues((previous) => previous.map((line, rowIndex) => rowIndex === row
-      ? line.map((value, columnIndex) => columnIndex === column ? letter : value) : line));
+    const now = Date.now();
+    setAttempt((previous) => setCrosswordLetter(puzzle, previous, row, column, letter, now));
     if (!letter) return;
     const cells = entryCells(active);
     const index = cells.findIndex((cell) => cell.row === row && cell.column === column);
@@ -84,7 +111,11 @@ function CrosswordGame({ puzzle }) {
       ArrowLeft: [0, -1, 'across'], ArrowRight: [0, 1, 'across'],
       ArrowUp: [-1, 0, 'down'], ArrowDown: [1, 0, 'down'],
     };
-    if (moves[event.key]) {
+    if (event.nativeEvent.isComposing || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (/^[a-z0-9]$/i.test(event.key)) {
+      event.preventDefault();
+      enterLetter(row, column, event.key.toUpperCase());
+    } else if (moves[event.key]) {
       event.preventDefault();
       const [rowChange, columnChange, direction] = moves[event.key];
       let nextRow = row + rowChange;
@@ -114,11 +145,17 @@ function CrosswordGame({ puzzle }) {
 
   function restart() {
     setSaved(clearCrosswordGame(puzzle));
-    setValues(emptyCrosswordValues(puzzle));
+    setAttempt(newCrosswordGame(puzzle));
     setChecked(false);
     setActive(puzzle.across[0]);
     setSelected({ row: puzzle.across[0].row, column: puzzle.across[0].column });
     setConfirmRestart(false);
+  }
+
+  function startGame() {
+    focusOnStart.current = true;
+    const now = Date.now();
+    setAttempt((previous) => ({ ...previous, startedAt: previous.startedAt ?? now }));
   }
 
   const activeKey = `${active.direction}:${active.number}`;
@@ -126,9 +163,15 @@ function CrosswordGame({ puzzle }) {
     <section className="paper crossword-card" aria-labelledby="crossword-title">
       <header className="crossword-heading">
         <div><span className="eyebrow">DAILY CROSSWORD</span><h1 id="crossword-title">{puzzle.title}</h1></div>
-        <time dateTime={puzzle.date}>{dateFormat.format(new Date(`${puzzle.date}T12:00:00Z`))}</time>
+        <div className="crossword-meta">
+          <time dateTime={puzzle.date}>{dateFormat.format(new Date(`${puzzle.date}T12:00:00Z`))}</time>
+          {startedAt !== null && (!progress.solved || completedAt !== null)
+            && <CrosswordTimer startedAt={startedAt} completedAt={completedAt} />}
+        </div>
       </header>
-      <div className="crossword-layout">
+      <div className="crossword-play-area" data-waiting={waitingToStart || undefined}>
+      <div className="crossword-layout" inert={waitingToStart} aria-hidden={waitingToStart || undefined}
+        data-obscured={waitingToStart || undefined}>
         <div>
           <div className="crossword-grid" style={{ '--crossword-width': puzzle.width }} role="group" aria-label={`${puzzle.width} by ${puzzle.height} crossword grid`}>
             {puzzle.grid.flatMap((line, row) => [...line].map((answer, column) => {
@@ -142,20 +185,27 @@ function CrosswordGame({ puzzle }) {
                 {numbers.has(cellKey) && <span aria-hidden="true">{numbers.get(cellKey)}</span>}
                 <span className="sr-only">{numbers.has(cellKey) ? `Square ${numbers.get(cellKey)}, ` : ''}row ${row + 1}, column ${column + 1}</span>
                 <input ref={(node) => node ? inputRefs.current.set(cellKey, node) : inputRefs.current.delete(cellKey)}
-                  value={values[row][column]} maxLength={1} autoComplete="off" inputMode="text"
+                  value={values[row][column]} autoComplete="off" inputMode="text"
+                  autoCapitalize="characters" spellCheck={false} readOnly={progress.solved}
                   aria-label={`Row ${row + 1}, column ${column + 1}`}
                   onPointerDown={() => { pointerWasSelected.current = isSelected; }}
-                  onFocus={() => {
-                    if (pointerWasSelected.current) return;
+                  onFocus={(event) => {
                     const entries = memberships.get(cellKey) ?? [];
-                    setActive(entries.find((entry) => entry.direction === active.direction) ?? entries[0]);
+                    const direction = focusDirection.current ?? active.direction;
+                    setActive(entries.find((entry) => entry.direction === direction) ?? entries[0]);
                     setSelected({ row, column });
+                    event.currentTarget.select();
                   }}
-                  onClick={() => {
+                  onClick={(event) => {
                     if (pointerWasSelected.current) selectCell(row, column);
                     pointerWasSelected.current = false;
+                    event.currentTarget.select();
                   }}
-                  onChange={(event) => enterLetter(row, column, event.target.value)}
+                  onChange={(event) => {
+                    const text = event.nativeEvent.data ?? event.currentTarget.value;
+                    const letter = text.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(-1);
+                    if (letter || !text) enterLetter(row, column, letter);
+                  }}
                   onKeyDown={(event) => keyDown(event, row, column)} />
               </label>;
             }))}
@@ -166,7 +216,7 @@ function CrosswordGame({ puzzle }) {
               : `${progress.filled} of ${progress.total} squares filled.`}
           </p>
           <div className="crossword-actions">
-            <button className="button button-primary" type="button" disabled={progress.filled !== progress.total} onClick={() => setChecked(true)}>Check puzzle</button>
+            <button className="button button-primary" type="button" disabled={progress.solved || progress.filled !== progress.total} onClick={() => setChecked(true)}>Check puzzle</button>
             <button className="text-button" type="button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button>
           </div>
         </div>
@@ -184,11 +234,19 @@ function CrosswordGame({ puzzle }) {
           </section>)}
         </div>
       </div>
+      {waitingToStart && <section className="crossword-start" aria-labelledby="crossword-start-title">
+        <h2 id="crossword-start-title">Ready to solve?</h2>
+        <p>The stopwatch starts when you open the puzzle.</p>
+        <button className="button button-primary" type="button" onClick={startGame}>
+          {progress.filled ? 'Resume Game' : 'Start Game'} <Icon name="arrow" />
+        </button>
+      </section>}
+      </div>
       <p className="crossword-credit">Clues and answers via <a href={puzzle.source.url} target="_blank" rel="noreferrer">WordFinder</a> for The New York Times Mini. Independent reconstruction; not affiliated with either publisher.</p>
       {!saved && <p className="storage-warning" role="status">This browser couldn’t save your progress.</p>}
     </section>
     {confirmRestart && <Modal title="Start this crossword again?" onClose={() => setConfirmRestart(false)}>
-      <p>This clears every letter entered in today’s grid.</p>
+      <p>This clears today’s grid and resets the stopwatch.</p>
       <div className="modal-actions"><button className="button button-outline" autoFocus onClick={() => setConfirmRestart(false)}>Keep playing</button><button className="button button-primary" onClick={restart}>Erase & restart</button></div>
     </Modal>}
   </>;

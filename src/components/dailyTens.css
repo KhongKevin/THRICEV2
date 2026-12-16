@@ -1,5 +1,5 @@
 .tens-card { padding: 32px 38px; margin-bottom: 32px; }
-.tens-heading h1 { font: 700 clamp(32px, 6vw, 48px)/1.02 'DM Sans', sans-serif; letter-spacing: -.04em; margin: 0; }
+.tens-heading h1 { font: 700 clamp(32px, 6vw, 48px)/1.08 var(--heading-font); letter-spacing: -.035em; margin: 0; }
 .tens-heading p { color: var(--muted); line-height: 1.45; margin: 8px 0 0; font-size: 14px; }
 .tens-progress { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 21px; font-size: 13px; color: var(--muted); }
 .tens-progress strong { color: var(--ink); }
@@ -18,7 +18,7 @@
 .tens-blank { width: 24px; height: 1px; background: #acb9aa; }
 .tens-board .icon { flex: 0 0 16px; width: 16px; height: 16px; }
 .tens-result { margin: 18px 0 14px; }
-.tens-result h2 { font: 400 32px/1.05 'Libre Caslon Display', Georgia, serif; margin: 0; }
+.tens-result h2 { font: 700 32px/1.05 var(--heading-font); margin: 0; }
 .tens-result p, .tens-result-footer p, .tens-save-note, .tens-credit { font-size: 13px; color: var(--muted); margin: 5px 0 0; }
 .tens-result-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 16px; padding-top: 12px; }
 .tens-result-footer .tens-streak { font-weight: 700; color: var(--ink); }
@@ -31,10 +31,10 @@
 .tens-tools .button { min-height: 40px; padding: 8px 12px; }
 .tens-tools .text-button { color: #526b60; }
 .tens-tools .text-button:hover { color: #275541; }
-.tens-answer-list { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 22px; margin: 0 0 18px; padding-left: 24px; }
-.tens-answer-list li { padding: 3px 0; }
-.tens-answer-list strong, .tens-answer-list span { display: block; }
-.tens-answer-list span, .tens-spoiler-note { color: var(--muted); font-size: 12px; }
+.tens-answer-search { width: 100%; padding: 9px 12px; border: 1px solid #929e90; border-radius: 6px; background: #fffefb; }
+.modal .tens-answer-count { margin: 8px 0; font-size: 13px; }
+.tens-answer-list { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 16px; max-height: 42vh; min-height: 1px; overflow: auto; margin: 0; padding: 8px; list-style: none; }
+.tens-answer-list li { padding: 5px; border-bottom: 1px solid var(--line); font-size: 13px; overflow-wrap: anywhere; }
 
 @media (max-width: 640px) {
   .tens-card { padding: 21px 18px; }

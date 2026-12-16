@@ -5,7 +5,7 @@
 }
 
 .five-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px 12px; margin-bottom: 8px; }
-.five-heading h1 { margin: 0; font: 700 clamp(38px, 8vw, 56px)/1 'DM Sans', sans-serif; letter-spacing: -0.045em; }
+.five-heading h1 { margin: 0; font: 700 clamp(36px, 8vw, 56px)/1.08 var(--heading-font); letter-spacing: -.035em; }
 .five-heading time { font-size: 0.875rem; color: var(--muted); }
 .five-card > p { margin: 0 0 12px; }
 .five-legend { display: flex; flex-wrap: wrap; gap: 6px 15px; margin: 0 0 14px; padding: 0; list-style: none; }
@@ -28,7 +28,7 @@
 .five-keyboard button { flex: 1 1 0; min-width: 0; max-width: 43px; height: 38px; padding: 0; border: 1px solid #cdc5d2; border-radius: 5px; background: #f1eaf3; color: #2c2434; font: inherit; font-weight: 600; text-transform: uppercase; }
 .five-keyboard .five-backspace { flex-grow: 1.8; max-width: 75px; font-size: 0.875rem; text-transform: none; }
 .five-result { padding: 12px 14px; border-radius: 8px; background: #efedf7; color: #27263e; }
-.five-result h2 { margin: 0 0 4px; font-size: 1.125rem; }
+.five-result h2 { margin: 0 0 4px; font: 700 1.125rem/1.2 var(--heading-font); }
 .five-result p { margin: 0; }
 .five-tools { display: flex; justify-content: flex-end; border-top: 1px solid var(--line); margin-top: 15px; padding-top: 10px; }
 .five-tools .text-button { color: #526b60; }

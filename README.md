@@ -78,17 +78,17 @@ Open `#/five-letters` to guess the daily five-letter word in six tries. Each let
 
 The shipped `public/data/five-letter-words.txt` uses the same pinned MIT-licensed Wordnik source as Middle Word. Run `node ingestion/build-five-letter-list.js` to regenerate it. Regular site builds use the checked-in list.
 
-Five Letters now uses the same confirmed **Restart Game** pattern as Trivia and the other saved games. Its title and the Daily Tens title use the heavier DM Sans face so they remain legible at smaller sizes.
+Five Letters uses the same confirmed **Restart Game** pattern as Trivia and the other saved games. All five games use bold Georgia for their headings.
 
 ## Daily Tens
 
-Open `#/daily-tens` to find the ten ranked answers with at most five misses. `public/data/daily-tens.json` is collected from Daily Tens' dated public endpoint and validated before deployment. **View answer list** opens all canonical answers and any accepted aliases; it is intentionally a spoiler. **Restart Game** clears only today's Daily Tens attempt after confirmation.
+Open `#/daily-tens` to find the ten ranked answers with at most five misses. The daily importer saves the ranked answers and the source's category-wide list in `public/data/daily-tens.json`. **View possible answers** opens a searchable alphabetical list of eligible guesses. The game ignores case, punctuation, spacing and accents. It corrects small typos when there is a unique closest eligible match. Ambiguous, unlisted, and repeated guesses are free. An eligible guess outside the top ten uses a miss. **Restart Game** clears today's attempt after confirmation.
 
 ## Crossword
 
 Open `#/crossword` to play the reconstructed daily grid. The scheduled collector reads the ordered Across and Down clue/answer lists from [WordFinder's NYT Mini answers page](https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/), verifies the published date, reconstructs the rectangle, assigns normal crossword numbers, validates every run against the grid, and writes `public/data/crossword.json`. The browser never scrapes the third-party page; gameplay only reads the checked-in static JSON.
 
-The UI supports a rectangular grid of 5x5 or larger, Across/Down clue selection, click or Space to switch direction at an intersection, arrow-key movement, Backspace, completion checking, dated local save recovery, and confirmed restart. Answers necessarily exist in the static JSON, just as the other casual games' answers exist in their shipped data.
+The grid and clues stay obscured until you press **Start Game**. The stopwatch measures elapsed time from that click through the final correct letter, including time away from the page. The grid and timestamps save together in this browser. Typing over an existing letter replaces it. Click a clue or press Space at an intersection to change direction, use arrow keys to move, and press Backspace to clear a square. **Restart Game** clears the grid and returns to the start screen with the stopwatch reset. The grid supports rectangular puzzles of 5x5 or larger.
 
 ### How grid reconstruction works
 
@@ -167,7 +167,7 @@ On Windows, use `py` in place of `python` when that is your launcher. Python is 
 - `thriceTriviaHistory:v1`: results indexed by quiz date, each containing `score`, `maxScore`, and `completedAt`.
 - `thirdTimeMiddleWordState:v1`: the active word-puzzle date, accepted guess words, and completion time. Bounds, directions, distances, and outcome are rebuilt from the validated daily dictionary window.
 - `third-time:daily-tens:v1:YYYY-MM-DD`: the dated Daily Tens guesses; found ranks and misses are reconstructed from validated answers.
-- `third-time:crossword:v1:YYYY-MM-DD`: the dated crossword letter matrix. Grid blocks and dimensions must match the validated puzzle before restoration.
+- `third-time:crossword:v1:YYYY-MM-DD` stores the dated letter matrix and stopwatch timestamps. Older saves retain their letters and can start the timer when resumed.
 
 Saved state is validated before restoration. Incorrect dates, impossible indexes/scores, and malformed saves are discarded. Browser storage failures are nonfatal and display an in-game notice. Replaying removes today's history entry after confirmation; completing the replay writes the replacement. History is local to the browser/origin, does not synchronize between devices, and can be lost when browser data is cleared.
 

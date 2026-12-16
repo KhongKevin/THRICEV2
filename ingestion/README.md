@@ -42,6 +42,10 @@ Dictionary ranks come from Wordnik's MIT-licensed `wordlist-20210729.txt`, pinne
 
 The updater uses HTTPS-only host/path allowlists, response-size caps, transient-only retry with `Retry-After`, full schema validation, and atomic replacement. A valid same-day file makes no network requests. The workflow marks this collector `continue-on-error`; a changed source, unavailable upstream, missing target, or unsafe response preserves the last good word file without blocking a fresh trivia deployment. Unlike trivia, daily word windows are not archived because 20,001 entries per day would grow the repository unnecessarily.
 
+## Daily Tens collection
+
+`python -m ingestion.update_daily_tens` checks the dated question and fetches the public category list identified by its answer type. It validates the names and confirms the list covers all ten ranked entries before replacing the published JSON. A failed or incomplete list fetch preserves the previous validated file. Same-day files from before the category list was added are refreshed on the next run.
+
 ## Crossword collection and reconstruction
 
 `python -m ingestion.update_crossword` uses the current `America/Chicago` date, checks WordFinder's `robots.txt`, and requests only the allowlisted NYT Mini answer page. Beautiful Soup extracts the ordered `.crossword-clue-entry` elements beneath the Across and Down headings. The title date must exactly match the requested date.

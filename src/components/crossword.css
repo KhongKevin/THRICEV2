@@ -1,7 +1,15 @@
 .crossword-card { padding: clamp(18px, 4vw, 34px); margin-bottom: 32px; overflow: visible; }
 .crossword-heading { display: flex; align-items: end; justify-content: space-between; gap: 8px 20px; margin-bottom: 22px; }
-.crossword-heading h1 { margin: 7px 0 0; font: 700 clamp(31px, 6vw, 48px)/1.02 'DM Sans', sans-serif; letter-spacing: -.045em; }
+.crossword-heading h1 { margin: 7px 0 0; font: 700 clamp(31px, 6vw, 48px)/1.08 var(--heading-font); letter-spacing: -.035em; }
 .crossword-heading time { flex: 0 0 auto; color: var(--muted); font-size: 13px; }
+.crossword-meta { display: grid; justify-items: end; gap: 5px; }
+.crossword-timer { color: var(--green); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.crossword-play-area { position: relative; border-radius: 10px; }
+.crossword-play-area[data-waiting] { max-height: 440px; min-height: 290px; overflow: hidden; background: #e2e8df; }
+.crossword-layout[data-obscured] { filter: blur(12px); opacity: .38; pointer-events: none; user-select: none; }
+.crossword-start { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 14px; background: #fbfaf5b0; text-align: center; }
+.crossword-start h2 { margin: 0 0 9px; font: 700 clamp(28px, 5vw, 40px)/1.1 var(--heading-font); }
+.crossword-start p { margin: 0 0 18px; color: var(--ink); }
 .crossword-layout { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(230px, .82fr); gap: clamp(22px, 5vw, 40px); align-items: start; }
 .crossword-grid { display: grid; grid-template-columns: repeat(var(--crossword-width), minmax(0, 1fr)); width: 100%; border: 2px solid #142b36; background: #142b36; gap: 1px; touch-action: manipulation; }
 .crossword-block, .crossword-cell { position: relative; aspect-ratio: 1; min-width: 0; background: #142b36; }
@@ -29,6 +37,7 @@
 
 @media (max-width: 680px) {
   .crossword-heading { align-items: start; flex-direction: column; }
+  .crossword-meta { width: 100%; display: flex; justify-content: space-between; align-items: center; }
   .crossword-layout { grid-template-columns: 1fr; }
   .crossword-grid { max-width: 520px; margin-inline: auto; }
   .crossword-clues { grid-template-columns: 1fr 1fr; max-height: none; overflow: visible; }
