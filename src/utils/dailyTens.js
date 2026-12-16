@@ -102,6 +102,15 @@ export function saveDailyTensGame(puzzle, state) {
   }
 }
 
+export function clearDailyTensGame(puzzle) {
+  try {
+    localStorage.removeItem(saveKey(puzzle.date));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function shareDailyTensResult(puzzle, state, url) {
   const tiles = puzzle.answers.map((_, index) => state.found.includes(index) ? '🟩' : '⬜');
   return [

@@ -78,6 +78,15 @@ jobs:
         if: steps.daily_tens.outcome == 'failure'
         shell: bash
         run: echo "Daily Tens collection failed. Deploying the last validated Daily Tens puzzle." >> "$GITHUB_STEP_SUMMARY"
+      - name: Collect and reconstruct today's crossword
+        id: crossword
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python -m ingestion.update_crossword
+      - name: Note crossword fallback
+        if: steps.crossword.outcome == 'failure'
+        shell: bash
+        run: echo "Crossword collection or reconstruction failed. Deploying the last validated crossword." >> "$GITHUB_STEP_SUMMARY"
       - name: Build static site and validate game data
         run: npm run build
       - name: Save validated game data

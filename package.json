@@ -8,10 +8,11 @@
     "build": "npm run validate && vite build",
     "preview": "vite preview",
     "test": "node --test",
-    "validate": "npm run validate:trivia && npm run validate:middle-word && npm run validate:daily-tens",
+    "validate": "npm run validate:trivia && npm run validate:middle-word && npm run validate:daily-tens && npm run validate:crossword",
     "validate:trivia": "node ingestion/validate-quiz.js public/data/today.json",
     "validate:middle-word": "node ingestion/validate-middle-word.js public/data/middle-word.json",
-    "validate:daily-tens": "node ingestion/validate-daily-tens.js public/data/daily-tens.json"
+    "validate:daily-tens": "node ingestion/validate-daily-tens.js public/data/daily-tens.json",
+    "validate:crossword": "node ingestion/validate-crossword.js public/data/crossword.json"
   },
   "engines": { "node": ">=22.12.0" },
   "dependencies": { "react": "^19.3.0", "react-dom": "^19.3.0" },

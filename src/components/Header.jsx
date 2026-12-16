@@ -13,6 +13,7 @@ export default function Header({ activeGame, onHelp }) {
           <a href="#/middle-word" aria-current={activeGame === 'middle-word' ? 'page' : undefined}>Middle Word</a>
           <a href="#/five-letters" aria-current={activeGame === 'five-letters' ? 'page' : undefined}>Five Letters</a>
           <a href="#/daily-tens" aria-current={activeGame === 'daily-tens' ? 'page' : undefined}>Daily Tens</a>
+          <a href="#/crossword" aria-current={activeGame === 'crossword' ? 'page' : undefined}>Crossword</a>
         </nav>
         <button className="help-button" onClick={onHelp}><Icon name="help" /><span>How to play</span></button>
       </div>

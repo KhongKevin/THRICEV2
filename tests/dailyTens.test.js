@@ -1,8 +1,10 @@
 import { beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  clearDailyTensGame,
   newDailyTensGame,
   restoreDailyTensGame,
+  saveDailyTensGame,
   shareDailyTensResult,
   submitDailyTensGuess,
   validateDailyTensPuzzle,
@@ -87,4 +89,13 @@ test('share text reports found ranks without exposing missing answers', () => {
   assert.match(text, /Daily Tens · 2026-12-15 · 1\/10/);
   assert.match(text, /⬜⬜🟩⬜⬜/);
   assert.doesNotMatch(text, /India/);
+});
+
+test('Daily Tens reset removes only the dated saved attempt', () => {
+  const state = submitDailyTensGuess(newDailyTensGame(), puzzle, 'Japan').state;
+  assert.equal(saveDailyTensGame(puzzle, state), true);
+  localStorage.setItem('unrelated', 'keep');
+  assert.equal(clearDailyTensGame(puzzle), true);
+  assert.equal(localStorage.getItem('unrelated'), 'keep');
+  assert.equal(localStorage.getItem(`third-time:daily-tens:v1:${puzzle.date}`), null);
 });

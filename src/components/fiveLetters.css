@@ -5,7 +5,7 @@
 }
 
 .five-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px 12px; margin-bottom: 8px; }
-.five-heading h1 { margin: 0; font: 400 clamp(40px, 8vw, 60px)/1 'Libre Caslon Display', Georgia, serif; letter-spacing: -0.035em; }
+.five-heading h1 { margin: 0; font: 700 clamp(38px, 8vw, 56px)/1 'DM Sans', sans-serif; letter-spacing: -0.045em; }
 .five-heading time { font-size: 0.875rem; color: var(--muted); }
 .five-card > p { margin: 0 0 12px; }
 .five-legend { display: flex; flex-wrap: wrap; gap: 6px 15px; margin: 0 0 14px; padding: 0; list-style: none; }
@@ -30,3 +30,6 @@
 .five-result { padding: 12px 14px; border-radius: 8px; background: #efedf7; color: #27263e; }
 .five-result h2 { margin: 0 0 4px; font-size: 1.125rem; }
 .five-result p { margin: 0; }
+.five-tools { display: flex; justify-content: flex-end; border-top: 1px solid var(--line); margin-top: 15px; padding-top: 10px; }
+.five-tools .text-button { color: #526b60; }
+.five-tools .text-button:hover { color: #275541; }

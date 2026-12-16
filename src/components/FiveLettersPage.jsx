@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { dailyPuzzle, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess, WORD_LENGTH } from '../utils/fiveLetters.js';
+import { clearFiveLettersGame, dailyPuzzle, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess, WORD_LENGTH } from '../utils/fiveLetters.js';
+import Icon from './Icon.jsx';
+import Modal from './Modal.jsx';
 import './fiveLetters.css';
 
 const markLabels = { exact: 'right spot', present: 'different spot', absent: 'absent' };
@@ -30,6 +32,7 @@ function FiveLettersGame({ puzzle, dictionary }) {
   const [guesses, setGuesses] = useState(() => readGuesses(puzzle, dictionary));
   const [draft, setDraft] = useState('');
   const [error, setError] = useState('');
+  const [confirmRestart, setConfirmRestart] = useState(false);
   const inputRef = useRef(null);
   const resultRef = useRef(null);
   const won = guesses.at(-1) === puzzle.answer;
@@ -76,8 +79,16 @@ function FiveLettersGame({ puzzle, dictionary }) {
     setError('');
   }
 
+  function restart() {
+    clearFiveLettersGame();
+    setGuesses([]);
+    setDraft('');
+    setError('');
+    setConfirmRestart(false);
+  }
+
   return (
-    <section className="paper five-card" aria-labelledby="five-title">
+    <><section className="paper five-card" aria-labelledby="five-title">
       <header className="five-heading">
         <h1 id="five-title">Five Letters</h1>
         <time dateTime={puzzle.date}>{new Date(`${puzzle.date}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time>
@@ -139,7 +150,12 @@ function FiveLettersGame({ puzzle, dictionary }) {
           </div>
         </>
       )}
+      <div className="five-tools"><button className="text-button" type="button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button></div>
     </section>
+    {confirmRestart && <Modal title="Start Five Letters again?" onClose={() => setConfirmRestart(false)}>
+      <p>This clears today’s guesses and returns an empty board.</p>
+      <div className="modal-actions"><button className="button button-outline" autoFocus onClick={() => setConfirmRestart(false)}>Keep playing</button><button className="button button-primary" onClick={restart}>Erase & restart</button></div>
+    </Modal>}</>
   );
 }
 

@@ -3,11 +3,13 @@ export function routeFromHash(hash) {
   if (value === 'middle-word') return 'middle-word';
   if (value === 'five-letters') return 'five-letters';
   if (value === 'daily-tens') return 'daily-tens';
+  if (value === 'crossword') return 'crossword';
   return 'trivia';
 }
 
 export function titleForRoute(route) {
   if (route === 'daily-tens') return 'Daily Tens — Third Time';
   if (route === 'five-letters') return 'Five Letters — Third Time';
+  if (route === 'crossword') return 'Crossword — Third Time';
   return route === 'middle-word' ? 'Middle Word — Third Time' : 'Third Time — Daily Trivia';
 }

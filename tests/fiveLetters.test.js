@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { ANSWERS, dailyPuzzle, GUESS_LIMIT, restoreGuesses, scoreGuess } from '../src/utils/fiveLetters.js';
+import { ANSWERS, clearFiveLettersGame, dailyPuzzle, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess } from '../src/utils/fiveLetters.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
 
 test('duplicate letters consume only the answer occurrences left after exact matches', () => {
@@ -45,4 +45,14 @@ test('saved progress restores for the same date and filters impossible games', (
 test('Five Letters has a shareable route and its own browser title', () => {
   assert.equal(routeFromHash('#/five-letters'), 'five-letters');
   assert.equal(titleForRoute('five-letters'), 'Five Letters — Third Time');
+});
+
+test('Five Letters reset clears its saved attempt', () => {
+  const data = new Map([[SAVE_KEY, '{"guesses":["apple"]}'], ['unrelated', 'keep']]);
+  globalThis.localStorage = {
+    removeItem: (key) => data.delete(key),
+  };
+  assert.equal(clearFiveLettersGame(), true);
+  assert.equal(data.has(SAVE_KEY), false);
+  assert.equal(data.get('unrelated'), 'keep');
 });

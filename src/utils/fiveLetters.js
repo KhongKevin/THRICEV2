@@ -73,3 +73,12 @@ export function restoreGuesses(saved, puzzle, dictionary) {
   }
   return guesses;
 }
+
+export function clearFiveLettersGame() {
+  try {
+    localStorage.removeItem(SAVE_KEY);
+    return true;
+  } catch {
+    return false;
+  }
+}

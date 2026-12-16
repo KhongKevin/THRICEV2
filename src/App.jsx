@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import DailyTensPage, { DailyTensRules } from './components/DailyTensPage.jsx';
+import CrosswordPage, { CrosswordRules } from './components/CrosswordPage.jsx';
 import FiveLettersPage, { FiveLettersRules } from './components/FiveLettersPage.jsx';
 import Header from './components/Header.jsx';
 import Icon from './components/Icon.jsx';
@@ -49,11 +50,21 @@ function DailyTensHelp({ onClose }) {
   );
 }
 
+function CrosswordHelp({ onClose }) {
+  return (
+    <Modal title="How to play the Crossword" onClose={onClose}>
+      <CrosswordRules />
+      <button className="button button-primary" onClick={onClose}>Got it<Icon name="check" /></button>
+    </Modal>
+  );
+}
+
 const games = {
   trivia: { Page: TriviaPage, Help: TriviaHelp },
   'middle-word': { Page: MiddleWordPage, Help: MiddleWordHelp },
   'five-letters': { Page: FiveLettersPage, Help: FiveLettersHelp },
   'daily-tens': { Page: DailyTensPage, Help: DailyTensHelp },
+  crossword: { Page: CrosswordPage, Help: CrosswordHelp },
 };
 
 export default function App() {

@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { loadDailyTensPuzzle } from '../services/dailyTensService.js';
 import {
-  ANSWER_COUNT, MAX_GUESS_LENGTH, MISS_LIMIT, loadDailyTensGame,
-  saveDailyTensGame, shareDailyTensResult, submitDailyTensGuess,
+  ANSWER_COUNT, MAX_GUESS_LENGTH, MISS_LIMIT, clearDailyTensGame, loadDailyTensGame,
+  newDailyTensGame, saveDailyTensGame, shareDailyTensResult, submitDailyTensGuess,
 } from '../utils/dailyTens.js';
 import Icon from './Icon.jsx';
+import Modal from './Modal.jsx';
 import './dailyTens.css';
 
 const dateFormat = new Intl.DateTimeFormat('en-US', {
@@ -24,6 +25,8 @@ function DailyTensGame({ puzzle }) {
   const [feedback, setFeedback] = useState(null);
   const [saved, setSaved] = useState(true);
   const [copyStatus, setCopyStatus] = useState('');
+  const [showAnswers, setShowAnswers] = useState(false);
+  const [confirmRestart, setConfirmRestart] = useState(false);
   const inputRef = useRef(null);
   const resultRef = useRef(null);
   const foundCount = game.found.length;
@@ -65,8 +68,17 @@ function DailyTensGame({ puzzle }) {
     }
   }
 
+  function restart() {
+    setSaved(clearDailyTensGame(puzzle));
+    setGame(newDailyTensGame());
+    setDraft('');
+    setFeedback(null);
+    setCopyStatus('');
+    setConfirmRestart(false);
+  }
+
   return (
-    <section className="paper tens-card" aria-labelledby="tens-title">
+    <><section className="paper tens-card" aria-labelledby="tens-title">
       <header className="tens-heading">
         <h1 id="tens-title">{puzzle.title}</h1>
         <p>{puzzle.metric}</p>
@@ -112,6 +124,11 @@ function DailyTensGame({ puzzle }) {
         })}
       </ol>
 
+      <div className="tens-tools">
+        <button className="button button-outline" type="button" onClick={() => setShowAnswers(true)}><Icon name="book" /> View answer list</button>
+        <button className="text-button" type="button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button>
+      </div>
+
       {game.finished && (
         <footer className="tens-result-footer">
           <div>
@@ -125,6 +142,15 @@ function DailyTensGame({ puzzle }) {
       <p className="tens-credit">Today’s list comes from <a href={puzzle.source.url} target="_blank" rel="noreferrer">Daily Tens</a>. Independent implementation; not affiliated with Daily Tens.</p>
       {!saved && <p className="tens-save-note" role="status">This browser couldn’t save your progress.</p>}
     </section>
+    {showAnswers && <Modal title="Today’s Daily Tens answers" onClose={() => setShowAnswers(false)}>
+      <p className="tens-spoiler-note">This list reveals every accepted ranked answer.</p>
+      <ol className="tens-answer-list">{puzzle.answers.map(([answer, ...aliases], index) => <li key={answer}><strong>{index + 1}. {answer}</strong>{aliases.length > 0 && <span>Also accepted: {aliases.join(', ')}</span>}</li>)}</ol>
+      <button className="button button-primary" onClick={() => setShowAnswers(false)}>Close</button>
+    </Modal>}
+    {confirmRestart && <Modal title="Start Daily Tens again?" onClose={() => setConfirmRestart(false)}>
+      <p>This clears today’s guesses, finds, and misses.</p>
+      <div className="modal-actions"><button className="button button-outline" autoFocus onClick={() => setConfirmRestart(false)}>Keep playing</button><button className="button button-primary" onClick={restart}>Erase & restart</button></div>
+    </Modal>}</>
   );
 }
 

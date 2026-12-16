@@ -1,6 +1,6 @@
 # Third Time — daily games
 
-A static React + Vite site with three daily games: Trivia, Middle Word, and Five Letters. GitHub Actions imports daily Trivia and Middle Word data and deploys the site automatically. Five Letters selects a daily answer in the browser from a curated rotation. All three games run without a gameplay backend, database, account, or API key.
+A static React + Vite site with five daily games: Trivia, Middle Word, Five Letters, Daily Tens, and Crossword. GitHub Actions imports the source-backed games and deploys the site automatically. Five Letters selects a daily answer in the browser from a curated rotation. Every game runs without a gameplay backend, database, account, or API key.
 
 ## Local development
 
@@ -21,9 +21,9 @@ npm run build
 npm run preview
 ```
 
-Preview normally runs at `http://localhost:4173/`. The production output is entirely contained in `dist/`. The build validates the current trivia and Middle Word JSON before compiling. There are only four direct dependencies: React, React DOM, Vite, and Vite's React plugin. Node is a development/build tool, not a gameplay server.
+Preview normally runs at `http://localhost:4173/`. The production output is entirely contained in `dist/`. The build validates every imported game file before compiling. There are only four direct dependencies: React, React DOM, Vite, and Vite's React plugin. Node is a development/build tool, not a gameplay server.
 
-`npm test` uses Node's built-in test runner. It checks trivia answer matching and all 1,024 score combinations, plus Middle Word routing, dictionary validation, narrowing, rejected guesses, ten-guess loss, and save recovery.
+`npm test` uses Node's built-in test runner. It checks trivia answer matching and all 1,024 score combinations, Middle Word behavior, Five Letters scoring, Daily Tens matching, crossword geometry/progress, routing, reset behavior, and save recovery. Python's test suite covers each source parser and updater, including 5x5 and larger crossword reconstruction.
 
 ## How the game works
 
@@ -78,15 +78,47 @@ Open `#/five-letters` to guess the daily five-letter word in six tries. Each let
 
 The shipped `public/data/five-letter-words.txt` uses the same pinned MIT-licensed Wordnik source as Middle Word. Run `node ingestion/build-five-letter-list.js` to regenerate it. Regular site builds use the checked-in list.
 
+Five Letters now uses the same confirmed **Restart Game** pattern as Trivia and the other saved games. Its title and the Daily Tens title use the heavier DM Sans face so they remain legible at smaller sizes.
+
+## Daily Tens
+
+Open `#/daily-tens` to find the ten ranked answers with at most five misses. `public/data/daily-tens.json` is collected from Daily Tens' dated public endpoint and validated before deployment. **View answer list** opens all canonical answers and any accepted aliases; it is intentionally a spoiler. **Restart Game** clears only today's Daily Tens attempt after confirmation.
+
+## Crossword
+
+Open `#/crossword` to play the reconstructed daily grid. The scheduled collector reads the ordered Across and Down clue/answer lists from [WordFinder's NYT Mini answers page](https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/), verifies the published date, reconstructs the rectangle, assigns normal crossword numbers, validates every run against the grid, and writes `public/data/crossword.json`. The browser never scrapes the third-party page; gameplay only reads the checked-in static JSON.
+
+The UI supports a rectangular grid of 5x5 or larger, Across/Down clue selection, click or Space to switch direction at an intersection, arrow-key movement, Backspace, completion checking, dated local save recovery, and confirmed restart. Answers necessarily exist in the static JSON, just as the other casual games' answers exist in their shipped data.
+
+### How grid reconstruction works
+
+The source supplies the answer lists in crossword order but no dimensions, blocks, coordinates, or clue numbers. Reconstruction treats a possible grid as a constraint tree rather than freely placing words:
+
+1. The total number of Across letters must equal the total number of Down letters. Candidate rectangle dimensions start at 5, must fit the longest answer, and cannot have more rows than Across entries or more columns than Down entries.
+2. For one candidate width, the solver generates a row by placing the next one or more Across answers from left to right. Consecutive answers are separated by at least one block; unused leading and trailing cells are blocks. It never reorders answers.
+3. After adding a row, each white cell must either continue the active Down answer in that column or start the next Down answer in row-major order. The crossing letter must match immediately. A block may close a Down answer only after its exact final letter.
+4. A partial state is abandoned as soon as a crossing, boundary, answer count, or remaining-row bound fails. Failed states are memoized, so the solver does not revisit the same row/Across-index/Down-index/active-column state.
+5. At the bottom, every Across and Down answer must be consumed exactly once and all white cells must be connected. The successful grid is then scanned in row-major order to assign standard clue numbers.
+
+This is exhaustive backtracking over legal row runs, with column state providing aggressive pruning. It works for larger rectangles without hard-coding Mini dimensions. The theoretical worst case is exponential because block placement is combinatorial, but real checked crosswords prune early: the first few rows must simultaneously match several ordered Down prefixes. Rotational block symmetry, squareness, and smaller area are used only to rank multiple mathematically valid rectangles; they do not replace crossing validation. If equally ranked layouts remain, ingestion reports ambiguity instead of silently publishing an arbitrary grid.
+
+### Crossword pipeline limits
+
+- The page markup and availability are upstream dependencies. The collector uses an HTTPS host/path allowlist, checks `robots.txt`, caps response size, retries transient connection/429/server failures with bounded backoff, verifies the page date, validates all generated coordinates, and atomically replaces the last file.
+- Crossword collection is optional in the shared deployment job. An unavailable page, changed selectors, incomplete clue list, or reconstruction failure leaves the previous validated crossword in place while the other games still build and deploy. The Actions summary names this fallback explicitly.
+- Same-day runs are idempotent and make no source request after a valid file has been saved. Scheduled recovery runs provide another attempt after a transient outage.
+- The reconstruction search is CPU-only and tiny for normal Mini grids. A substantially larger or unusually underconstrained answer set is the only likely computational bottleneck; the job has a five-minute timeout and preserves the last good file if exceeded.
+- Source answers and clues belong to their respective publishers. The interface includes attribution and describes this as an independent reconstruction, not an affiliated NYT or WordFinder product.
+
 ## Automatic daily updates
 
-The **Update daily games and deploy** GitHub Actions workflow collects both daily games at **6:17 a.m. America/Chicago**, with recovery runs at **6:47, 7:17, 8:17, 9:17 a.m., and 12:17 p.m.** Times follow Central daylight saving changes. Your computer does not need to be on.
+The **Update daily games and deploy** GitHub Actions workflow runs several Central-time update/recovery slots: **5:49, 6:49, 6:53, 7:49, 10:49 a.m.; noon; and 12:49, 12:53, and 1:49 p.m.** Times follow Central daylight saving changes. Your computer does not need to be on.
 
 Additional hourly recovery checks run at **:37 from 11:00 through 20:00 UTC** (6:37 a.m.–3:37 p.m. CDT / 5:37 a.m.–2:37 p.m. CST). These provide more opportunities to recover when GitHub misses a primary trigger; they use the same GitHub scheduler and cannot guarantee an on-time run.
 
-The collector follows the normal skip/reveal forms, captures all five categories, 15 clues, and five answers, checks the final recap, and validates the complete quiz. It then archives prior content, replaces `today.json`, runs a production build, commits the data, and deploys Pages. Once a day's quiz is saved, recovery runs skip collection and retry deployment. A failed scrape leaves the last published quiz available.
+The Trivia collector follows the normal skip/reveal forms, captures all five categories, 15 clues, and five answers, checks the final recap, and validates the complete quiz. It then archives prior content, replaces `today.json`, runs a production build, commits the data, and deploys Pages. Once a day's data is saved, recovery runs skip collection and retry deployment. A failed scrape leaves the last published data available.
 
-The Middle Word collector separately reads the public daily-word module, retains only the target selected for the Central date, downloads the pinned Wordnik list, and emits the centered window. It is optional in the shared workflow: a failure preserves the last validated `middle-word.json` and does not block trivia collection or deployment. Same-day recovery runs skip both source requests. See [the static-game feasibility note](docs/static-game-feasibility.md) for data size, answer visibility, upstream, licensing, scheduling, and Krillion constraints.
+The Middle Word, Daily Tens, and Crossword collectors are separate optional steps. A failure preserves that game's last validated JSON and does not block fresh Trivia data or deployment. Same-day recovery runs skip already-current source requests. See [the ingestion notes](ingestion/README.md) and [static-game feasibility note](docs/static-game-feasibility.md) for reliability, data size, answer visibility, upstream, licensing, and scheduling details.
 
 ### Noon average-score snapshot
 
@@ -114,6 +146,8 @@ The JavaScript validator shares the browser's schema checks and runs automatical
 npm run validate
 node ingestion/validate-quiz.js ingestion/example_quiz.json
 node ingestion/validate-middle-word.js public/data/middle-word.json
+node ingestion/validate-daily-tens.js public/data/daily-tens.json
+node ingestion/validate-crossword.js public/data/crossword.json
 ```
 
 An optional Python 3 validator uses only the standard library and reads local files:
@@ -121,6 +155,8 @@ An optional Python 3 validator uses only the standard library and reads local fi
 ```sh
 python ingestion/validate_quiz.py public/data/today.json
 python ingestion/validate_middle_word.py public/data/middle-word.json
+python ingestion/validate_daily_tens.py public/data/daily-tens.json
+python ingestion/validate_crossword.py public/data/crossword.json
 ```
 
 On Windows, use `py` in place of `python` when that is your launcher. Python is not required to develop, build, or play the frontend; GitHub installs it for scheduled ingestion. All validators return a nonzero exit code for invalid content.
@@ -130,6 +166,8 @@ On Windows, use `py` in place of `python` when that is your launcher. Python is 
 - `thriceTriviaState:v1`: the active quiz date, round/clue indexes, score, round results, guess/pass records, completion flags, feedback, and completion timestamp. Older saves are migrated without changing scores or inventing past guesses.
 - `thriceTriviaHistory:v1`: results indexed by quiz date, each containing `score`, `maxScore`, and `completedAt`.
 - `thirdTimeMiddleWordState:v1`: the active word-puzzle date, accepted guess words, and completion time. Bounds, directions, distances, and outcome are rebuilt from the validated daily dictionary window.
+- `third-time:daily-tens:v1:YYYY-MM-DD`: the dated Daily Tens guesses; found ranks and misses are reconstructed from validated answers.
+- `third-time:crossword:v1:YYYY-MM-DD`: the dated crossword letter matrix. Grid blocks and dimensions must match the validated puzzle before restoration.
 
 Saved state is validated before restoration. Incorrect dates, impossible indexes/scores, and malformed saves are discarded. Browser storage failures are nonfatal and display an in-game notice. Replaying removes today's history entry after confirmation; completing the replay writes the replacement. History is local to the browser/origin, does not synchronize between devices, and can be lost when browser data is cleared.
 

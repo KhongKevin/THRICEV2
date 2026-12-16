@@ -1,5 +1,5 @@
 .tens-card { padding: 32px 38px; margin-bottom: 32px; }
-.tens-heading h1 { font: 400 clamp(32px, 6vw, 52px)/1.02 'Libre Caslon Display', Georgia, serif; margin: 0; }
+.tens-heading h1 { font: 700 clamp(32px, 6vw, 48px)/1.02 'DM Sans', sans-serif; letter-spacing: -.04em; margin: 0; }
 .tens-heading p { color: var(--muted); line-height: 1.45; margin: 8px 0 0; font-size: 14px; }
 .tens-progress { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 21px; font-size: 13px; color: var(--muted); }
 .tens-progress strong { color: var(--ink); }
@@ -27,9 +27,18 @@
 .tens-credit a { color: #375d39; text-underline-offset: .16em; }
 .tens-copy-note { flex-basis: 100%; }
 .tens-share-text { width: 100%; min-height: 100px; padding: 6px; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+.tens-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+.tens-tools .button { min-height: 40px; padding: 8px 12px; }
+.tens-tools .text-button { color: #526b60; }
+.tens-tools .text-button:hover { color: #275541; }
+.tens-answer-list { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 22px; margin: 0 0 18px; padding-left: 24px; }
+.tens-answer-list li { padding: 3px 0; }
+.tens-answer-list strong, .tens-answer-list span { display: block; }
+.tens-answer-list span, .tens-spoiler-note { color: var(--muted); font-size: 12px; }
 
 @media (max-width: 640px) {
   .tens-card { padding: 21px 18px; }
   .tens-board li { gap: 5px; padding-inline: 5px; }
   .tens-answer { font-size: 13px; }
+  .tens-answer-list { grid-template-columns: 1fr; }
 }
