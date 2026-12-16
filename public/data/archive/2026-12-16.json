@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-16",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5564,
+      "category": "Social Sciences",
+      "answer": "Greece",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What European country is known in Kurdish as \"Yunanistan\" or \"Yunan\"?"
+        },
+        {
+          "points": 2,
+          "question": "In Estonian, what country is known as \"Kreeka\"?"
+        },
+        {
+          "points": 1,
+          "question": "In Greek, what country is called \"Ellada\" or \"Hellas\"?"
+        }
+      ]
+    },
+    {
+      "id": 5566,
+      "category": "Arts & Culture",
+      "answer": "Magi",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Balthasar keeps popping up in Lew Wallace's \"Ben Hur,\" sometimes breaking away from what trio?"
+        },
+        {
+          "points": 2,
+          "question": "A couple give up their prized possessions to get each other Christmas gifts, in O. Henry's oh-so-ironic story whose title name-drops what trio?"
+        },
+        {
+          "points": 1,
+          "question": "Bosch and Giotto are among the many artists who've painted an \"Adoration\" painting about what gift-giving trio?"
+        }
+      ]
+    },
+    {
+      "id": 5559,
+      "category": "Science & Nature",
+      "answer": "Narwhal",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Creating a hybrid with grey skin as opposed to white, DNA analysis has revealed beluga whales can have offspring with what closely-related species?"
+        },
+        {
+          "points": 2,
+          "question": "The Old Norse word for \"corpse whale\" gave us the name of what Arctic mammals that are born with exactly two teeth regardless of gender?"
+        },
+        {
+          "points": 1,
+          "question": "In Medieval times, the large pointy tusks of what male whales were often confused for the severed horns of unicorns?"
+        }
+      ]
+    },
+    {
+      "id": 5568,
+      "category": "Entertainment",
+      "answer": "SubwayTakes",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Host Kareem Rahma worked with Google on a branded \"Android users are better lovers\" episode of what chatty YouTube show?"
+        },
+        {
+          "points": 2,
+          "question": "Folks talk smack into a microphone clipped to a MetroCard on what hot opinion internet talk show?"
+        },
+        {
+          "points": 1,
+          "question": "Kareem's visited Chicago for \"L Takes\" and London for \"TubeTakes,\" as part of what commuting chat show?"
+        }
+      ]
+    },
+    {
+      "id": 5565,
+      "category": "Consumer Stuff",
+      "answer": "Ear",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Named after the villain of the Purim story, hamentaschen are supposed to rep what body part?"
+        },
+        {
+          "points": 2,
+          "question": "\"Palmiers\" is a fancy name for the fairground treat known as an elephant WHAT?"
+        },
+        {
+          "points": 1,
+          "question": "Escucha me! The kerneled, seed-bearing part of corn is known by what body part name?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1266,
+    "dailyId": "1309",
+    "retrievedAt": "2026-12-16T05:11:54.459989+00:00"
+  }
+}
