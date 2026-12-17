@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#SHAM",
-    "FLAKE",
-    "LUPIN",
-    "ESPN#",
-    "WHY##"
+    "#PACK",
+    "SLICE",
+    "TASTY",
+    "UNLV#",
+    "BEE##"
   ],
   "across": [
     {
-      "clue": "Fake",
-      "answer": "SHAM",
+      "clue": "Get ready to travel",
+      "answer": "PACK",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -21,8 +21,8 @@
       "direction": "across"
     },
     {
-      "clue": "Something in a flurry that starts with the same two letters as \"flurry\"",
-      "answer": "FLAKE",
+      "clue": "Grab-and-go pizza selection",
+      "answer": "SLICE",
       "number": 5,
       "row": 1,
       "column": 0,
@@ -30,8 +30,8 @@
       "direction": "across"
     },
     {
-      "clue": "Harry Potter's werewolf professor",
-      "answer": "LUPIN",
+      "clue": "\"Yum!\"",
+      "answer": "TASTY",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,8 +39,8 @@
       "direction": "across"
     },
     {
-      "clue": "\"Monday Night Football\" channel",
-      "answer": "ESPN",
+      "clue": "The Runnin' Rebels of the N.C.A.A",
+      "answer": "UNLV",
       "number": 7,
       "row": 3,
       "column": 0,
@@ -48,8 +48,8 @@
       "direction": "across"
     },
     {
-      "clue": "\"How come?\"",
-      "answer": "WHY",
+      "clue": "Queen ___",
+      "answer": "BEE",
       "number": 8,
       "row": 4,
       "column": 0,
@@ -59,8 +59,8 @@
   ],
   "down": [
     {
-      "clue": "Something made by sleet that starts with the same two letters as \"sleet\"",
-      "answer": "SLUSH",
+      "clue": "Where one might experience cabin fever?",
+      "answer": "PLANE",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -68,8 +68,8 @@
       "direction": "down"
     },
     {
-      "clue": "First word of a birthday song",
-      "answer": "HAPPY",
+      "clue": "Seating option on a 1-Down",
+      "answer": "AISLE",
       "number": 2,
       "row": 0,
       "column": 2,
@@ -77,8 +77,8 @@
       "direction": "down"
     },
     {
-      "clue": "Comparable",
-      "answer": "AKIN",
+      "clue": "Video surveillance system, for short",
+      "answer": "CCTV",
       "number": 3,
       "row": 0,
       "column": 3,
@@ -86,8 +86,8 @@
       "direction": "down"
     },
     {
-      "clue": "Half of the contestants on \"Love Is Blind\"",
-      "answer": "MEN",
+      "clue": "Lock opener",
+      "answer": "KEY",
       "number": 4,
       "row": 0,
       "column": 4,
@@ -95,8 +95,8 @@
       "direction": "down"
     },
     {
-      "clue": "Went by airplane",
-      "answer": "FLEW",
+      "clue": "Bang, as one's toe",
+      "answer": "STUB",
       "number": 5,
       "row": 1,
       "column": 0,
@@ -113,6 +113,6 @@
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-16T16:56:56.389096+00:00"
+    "retrievedAt": "2026-12-17T18:04:44.835976+00:00"
   }
 }
