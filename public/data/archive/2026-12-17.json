@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-17",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5558,
+      "category": "Consumer Stuff",
+      "answer": "Blizzard",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Gaining IP like \"Diablo\" and \"StarCraft,\" in 2008 Activision merged with Vivendi Games to become \"Activision WHAT\"?"
+        },
+        {
+          "points": 2,
+          "question": "Thick and cold enough that it can be held upside-down without spilling, what soft-serve treat was brought back to Dairy Queen in 2018?"
+        },
+        {
+          "points": 1,
+          "question": "Wall Street was shut down for two days during an 1888 winter storm, that also popularized the meteorological use of what word?"
+        }
+      ]
+    },
+    {
+      "id": 5569,
+      "category": "Social Sciences",
+      "answer": "Chimney",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A landmark for pioneers on the Oregon Trail, that 300-foot spire on the Nebraskan state quarter is known as \"WHAT Rock\"?"
+        },
+        {
+          "points": 2,
+          "question": "Signaling whether they've elected a pope or are still deliberating, what temporary structure gets added to the Sistine Chapel during a papal conclave?"
+        },
+        {
+          "points": 1,
+          "question": "Author Washington Irving was one of the first to describe Santa dropping presents down what residential ventilation shafts?"
+        }
+      ]
+    },
+    {
+      "id": 5570,
+      "category": "Arts & Culture",
+      "answer": "The Snow Queen",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The young boy Kai loses the ability to see the good in others after getting shards from a magic mirror in his eyes and heart, in what 1844 short story?"
+        },
+        {
+          "points": 2,
+          "question": "Gerda travels by reindeer to the northern reaches of Finland and recites the Lords Prayer to repel the title character's guards, in what Danish fairy tale?"
+        },
+        {
+          "points": 1,
+          "question": "The movie \"Frozen\" is loosely based on what Hans Christian Andersen story about a cold and wintry monarch?"
+        }
+      ]
+    },
+    {
+      "id": 5553,
+      "category": "Science & Nature",
+      "answer": "Blubber",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Elephant seals can go without water for months at a time by breaking down what lipid-rich, collagen-infused tissue?"
+        },
+        {
+          "points": 2,
+          "question": "The primary source for Vitamin D among the Inuit is what buoyant stuff that wraps around the entire bodies of most whales—except for their flippers?"
+        },
+        {
+          "points": 1,
+          "question": "More insulating than just fur, marine animals living in the Arctic get by in the cold thanks to what useful layer of fat, that's spelled with three \"B's\"?"
+        }
+      ]
+    },
+    {
+      "id": 5567,
+      "category": "Entertainment",
+      "answer": "Home",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Michael Bublé teamed up with Cher and Blake Shelton for Christmas-ified versions of what four-letter song?"
+        },
+        {
+          "points": 2,
+          "question": "According to the title of Olivia Rodrigo's new hit song, where does she want to be taken for Christmas?"
+        },
+        {
+          "points": 1,
+          "question": "Bing Crosby requests snow, mistletoe, and presents in the lyrics of a 1943 classic promising to be where for Christmas?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1267,
+    "dailyId": "1310",
+    "retrievedAt": "2026-12-17T17:18:52.854014+00:00"
+  }
+}
