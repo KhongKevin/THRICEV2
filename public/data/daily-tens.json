@@ -1,98 +1,93 @@
 {
-  "date": "2026-12-17",
-  "id": 955,
-  "title": "World's Highest-Paid Athletes of 2026",
-  "metric": "Total Earnings = On-Field Earnings + Off-Field Earnings",
+  "date": "2026-12-18",
+  "id": 956,
+  "title": "Most Recent U.S. Presidents",
+  "metric": "Year of Most Recent Term",
   "answers": [
     [
-      "Cristiano Ronaldo"
+      "Donald Trump"
     ],
     [
-      "Canelo Alvarez"
+      "Joe Biden"
     ],
     [
-      "Lionel Messi"
+      "Barack Obama"
     ],
     [
-      "Lebron James"
+      "George W. Bush"
     ],
     [
-      "Shohei Ohtani"
+      "Bill Clinton"
     ],
     [
-      "Stephen Curry"
+      "George H. W. Bush"
     ],
     [
-      "Jon Rahm"
+      "Ronald Reagan"
     ],
     [
-      "Karim Benzema"
+      "Jimmy Carter"
     ],
     [
-      "Kevin Durant"
+      "Gerald Ford"
     ],
     [
-      "Lewis Hamilton"
+      "Richard Nixon"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "Forbes (2026)",
-    "rankingUrl": "https://www.forbes.com/lists/athletes/",
-    "answerType": "forbes_2026_athletes",
-    "retrievedAt": "2026-12-17T17:18:54.488713+00:00"
+    "rankingName": "The White House",
+    "rankingUrl": "https://obamawhitehouse.archives.gov/1600/Presidents",
+    "answerType": "presidents",
+    "retrievedAt": "2026-12-18T16:54:10.768543+00:00"
   },
   "possibleAnswers": [
-    "ANTHONY DAVIS",
-    "ANTHONY EDWARDS",
-    "BO BICHETTE",
-    "BROCK PURDY",
-    "BRYSON DECHAMBEAU",
-    "CADE CUNNINGHAM",
-    "CANELO ALVAREZ",
-    "CARLOS ALCARAZ",
-    "CRISTIANO RONALDO",
-    "DANIEL JONES",
-    "DEVIN BOOKER",
-    "DONOVAN MITCHELL",
-    "ERLING HAALAND",
-    "GIANNIS ANTETOKOUNMPO",
-    "JAKE PAUL",
-    "JALEN HURTS",
-    "JAMES HARDEN",
-    "JANNIK SINNER",
-    "JARED GOFF",
-    "JAYLEN BROWN",
-    "JAYSON TATUM",
-    "JIMMY BUTLER",
-    "JOEL EMBIID",
-    "JON RAHM",
-    "JORDAN LOVE",
-    "JOSH ALLEN",
-    "KARIM BENZEMA",
-    "KARL-ANTHONY TOWNS",
-    "KAWHI LEONARD",
-    "KEVIN DURANT",
-    "KYLE TUCKER",
-    "KYLIAN MBAPPE",
-    "LAMAR JACKSON",
-    "LANDO NORRIS",
-    "LEBRON JAMES",
-    "LEWIS HAMILTON",
-    "LIONEL MESSI",
-    "LUKA DONCIC",
-    "MAX VERSTAPPEN",
-    "MICAH PARSONS",
-    "MOHAMED SALAH",
-    "NIKOLA JOKIC",
-    "PATRICK MAHOMES",
-    "RORY MCILROY",
-    "SCOTTIE SCHEFFLER",
-    "SHAI GILGEOUS-ALEXANDER",
-    "SHOHEI OHTANI",
-    "STEPHEN CURRY",
-    "TYRESE HALIBURTON",
-    "VINICIUS JUNIOR"
+    "ABRAHAM LINCOLN",
+    "ANDREW JACKSON",
+    "ANDREW JOHNSON",
+    "BARACK OBAMA",
+    "BENJAMIN HARRISON",
+    "BILL CLINTON",
+    "CALVIN COOLIDGE",
+    "CHESTER A. ARTHUR",
+    "DONALD TRUMP",
+    "DWIGHT D. EISENHOWER",
+    "FRANKLIN D. ROOSEVELT",
+    "FRANKLIN PIERCE",
+    "GEORGE H. W. BUSH",
+    "GEORGE WASHINGTON",
+    "GEORGE W. BUSH",
+    "GERALD FORD",
+    "GROVER CLEVELAND",
+    "HARRY S. TRUMAN",
+    "HERBERT HOOVER",
+    "JAMES A. GARFIELD",
+    "JAMES BUCHANAN",
+    "JAMES K. POLK",
+    "JAMES MADISON",
+    "JAMES MONROE",
+    "JIMMY CARTER",
+    "JOE BIDEN",
+    "JOHN ADAMS",
+    "JOHN F. KENNEDY",
+    "JOHN QUINCY ADAMS",
+    "JOHN TYLER",
+    "LYNDON B. JOHNSON",
+    "MARTIN VAN BUREN",
+    "MILLARD FILLMORE",
+    "RICHARD NIXON",
+    "RONALD REAGAN",
+    "RUTHERFORD B. HAYES",
+    "THEODORE ROOSEVELT",
+    "THOMAS JEFFERSON",
+    "ULYSSES S. GRANT",
+    "WARREN G. HARDING",
+    "WILLIAM HENRY HARRISON",
+    "WILLIAM HOWARD TAFT",
+    "WILLIAM MCKINLEY",
+    "WOODROW WILSON",
+    "ZACHARY TAYLOR"
   ]
 }

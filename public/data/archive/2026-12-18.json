@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-18",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5571,
+      "category": "Consumer Stuff",
+      "answer": "Frosty",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "To promote \"Minions and Monsters,\" a certain fast food chain introduced a barfy-looking Banana Swirl version of what signature dessert?"
+        },
+        {
+          "points": 2,
+          "question": "Dave Thomas didn't want chocolate to overwhelm palates, so he melded vanilla into what shakelike dessert item?"
+        },
+        {
+          "points": 1,
+          "question": "The O.G. Wendy's menu included what spoonable dessert that shares a name with a snowman?"
+        }
+      ]
+    },
+    {
+      "id": 5576,
+      "category": "Entertainment",
+      "answer": "Young",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "It checks out, when you think about it: British actor William Franklyn-Miller plays the title character on the historical drama \"WHAT Washington\"?"
+        },
+        {
+          "points": 2,
+          "question": "Eva Longoria and Shemar Moore got their start on the soap opera \"The WHAT and the Restless\"?"
+        },
+        {
+          "points": 1,
+          "question": "CBS squeezed over 140 episodes out of the \"Big Bang Theory\" prequel show \"WHAT Sheldon\"?"
+        }
+      ]
+    },
+    {
+      "id": 5575,
+      "category": "Social Sciences",
+      "answer": "Christmas Island",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "There's not a single pine tree on the flag of what island with a capital at Flying Fish Cove?"
+        },
+        {
+          "points": 2,
+          "question": "Kind of like a white elephant swap, in 1958 the UK transferred sovereignty over what phosphate-rich island from Singapore to Australia?"
+        },
+        {
+          "points": 1,
+          "question": "What Australian territorial island in the Indian Ocean got its name from being sighted by Europeans on December 25, 1643?"
+        }
+      ]
+    },
+    {
+      "id": 5574,
+      "category": "Arts & Culture",
+      "answer": "East of Eden",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Trask and Hamilton family trees sit atop the \"Characters\" section of the Wikipedia for what 1952 novel?"
+        },
+        {
+          "points": 2,
+          "question": "\"My Valley\" was among the working titles John Steinbeck used for what novel-turned 1955 James Dean epic?"
+        },
+        {
+          "points": 1,
+          "question": "Florence Pugh plays the formidable Cathy in Zoe Kazan's Netflix adaptation of what Cain-and-Abel-inspired Steinbeck novel?"
+        }
+      ]
+    },
+    {
+      "id": 5572,
+      "category": "Science & Nature",
+      "answer": "Crater Lake",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "All that remains of the busted-out volcano Mount Mazama is the caldera of what western U.S. lake?"
+        },
+        {
+          "points": 2,
+          "question": "A volcanic cinder cone called Wizard Island keeps things weird in what Oregon lake?"
+        },
+        {
+          "points": 1,
+          "question": "Named for a big-ass hole, what Oregon lake is the namesake of the only national park in that state?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1268,
+    "dailyId": "1311",
+    "retrievedAt": "2026-12-18T16:54:08.164436+00:00"
+  }
+}
