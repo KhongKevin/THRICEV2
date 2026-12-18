@@ -100,13 +100,14 @@ The source supplies the answer lists in crossword order but no dimensions, block
 4. A partial state is abandoned as soon as a crossing, boundary, answer count, or remaining-row bound fails. Failed states are memoized, so the solver does not revisit the same row/Across-index/Down-index/active-column state.
 5. At the bottom, every Across and Down answer must be consumed exactly once and all white cells must be connected. The successful grid is then scanned in row-major order to assign standard clue numbers.
 
-This is exhaustive backtracking over legal row runs, with column state providing aggressive pruning. It works for larger rectangles without hard-coding Mini dimensions. The theoretical worst case is exponential because block placement is combinatorial, but real checked crosswords prune early: the first few rows must simultaneously match several ordered Down prefixes. Rotational block symmetry, squareness, and smaller area are used only to rank multiple mathematically valid rectangles; they do not replace crossing validation. If equally ranked layouts remain, ingestion reports ambiguity instead of silently publishing an arbitrary grid.
+The solver backtracks over legal row runs and checks the Down prefixes as it goes. Candidate dimensions are inferred from the input. Larger grids and repeated letters can make the search grow exponentially. The current solver keeps up to three layouts per dimension and ranks those candidates by rotational symmetry, squareness, and area. It reports a tie among the candidates it found. Ordered answers alone can admit more than one layout, and the three-layout cap means this search cannot prove uniqueness.
 
 ### Crossword pipeline limits
 
 - The page markup and availability are upstream dependencies. The collector uses an HTTPS host/path allowlist, checks `robots.txt`, caps response size, retries transient connection/429/server failures with bounded backoff, verifies the page date, validates all generated coordinates, and atomically replaces the last file.
 - Crossword collection is optional in the shared deployment job. An unavailable page, changed selectors, incomplete clue list, or reconstruction failure leaves the previous validated crossword in place while the other games still build and deploy. The Actions summary names this fallback explicitly.
 - Same-day runs are idempotent and make no source request after a valid file has been saved. Scheduled recovery runs provide another attempt after a transient outage.
+- Crossword behavior tests use a fixed synthetic 5×6 grid. A separate check validates the current published JSON without assuming yesterday’s block layout or square count.
 - The reconstruction search is CPU-only and tiny for normal Mini grids. A substantially larger or unusually underconstrained answer set is the only likely computational bottleneck; the job has a five-minute timeout and preserves the last good file if exceeded.
 - Source answers and clues belong to their respective publishers. The interface includes attribution and describes this as an independent reconstruction, not an affiliated NYT or WordFinder product.
 
