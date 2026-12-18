@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
-import { clearFiveLettersGame, dailyPuzzle, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess, WORD_LENGTH } from '../utils/fiveLetters.js';
+import { clearFiveLettersGame, dailyPuzzle, fiveLetterFeedback, GUESS_LIMIT, restoreGuesses, SAVE_KEY, WORD_LENGTH } from '../utils/fiveLetters.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
 import './fiveLetters.css';
 
 const markLabels = { exact: 'right spot', present: 'different spot', absent: 'absent' };
-const markPriority = { absent: 1, present: 2, exact: 3 };
+const markSymbols = { exact: '✓', present: '↔', absent: '−' };
 
 export function FiveLettersRules() {
   return (
@@ -13,7 +13,7 @@ export function FiveLettersRules() {
       <p>Find the daily five-letter word in six guesses. Every guess must be in the dictionary.</p>
       <ul className="five-legend" aria-label="Letter feedback">
         {Object.entries(markLabels).map(([mark, label]) => (
-          <li key={mark}><span data-mark={mark} aria-hidden="true" />{label}</li>
+          <li key={mark}><span data-mark={mark} aria-hidden="true">{markSymbols[mark]}</span>{label}</li>
         ))}
       </ul>
     </>
@@ -37,15 +37,7 @@ function FiveLettersGame({ puzzle, dictionary }) {
   const resultRef = useRef(null);
   const won = guesses.at(-1) === puzzle.answer;
   const finished = won || guesses.length === GUESS_LIMIT;
-  const keyboardMarks = {};
-  const rows = guesses.map((word) => {
-    const marks = scoreGuess(word, puzzle.answer);
-    [...word].forEach((letter, index) => {
-      const mark = marks[index];
-      if (markPriority[mark] > (markPriority[keyboardMarks[letter]] ?? 0)) keyboardMarks[letter] = mark;
-    });
-    return { word, marks };
-  });
+  const { rows, keyboardMarks } = fiveLetterFeedback(guesses, puzzle.answer);
 
   useEffect(() => {
     if (!guesses.length) return;
@@ -106,6 +98,7 @@ function FiveLettersGame({ puzzle, dictionary }) {
                 const mark = row?.marks[column];
                 return <span className="five-tile" data-mark={mark} data-active={active || undefined} key={column}>
                   <span aria-hidden="true">{letter}</span>
+                  {mark && <span className="five-mark-symbol" aria-hidden="true">{markSymbols[mark]}</span>}
                   {row && <span className="sr-only">{letter.toUpperCase()}, {markLabels[mark]}. </span>}
                 </span>;
               })}
@@ -142,7 +135,9 @@ function FiveLettersGame({ puzzle, dictionary }) {
                 {[...keyboardRow].map((letter) => {
                   const mark = keyboardMarks[letter];
                   const label = mark ? `${letter.toUpperCase()}, ${markLabels[mark]}` : letter.toUpperCase();
-                  return <button key={letter} type="button" data-mark={mark} aria-label={label} onClick={() => pressKey(letter)}>{letter}</button>;
+                  return <button key={letter} type="button" data-mark={mark} aria-label={label} onClick={() => pressKey(letter)}>
+                    {letter}{mark && <span className="five-mark-symbol" aria-hidden="true">{markSymbols[mark]}</span>}
+                  </button>;
                 })}
                 {index === 2 && <button type="button" className="five-backspace" aria-label="Delete last letter" onClick={() => pressKey('backspace')}>Delete</button>}
               </div>

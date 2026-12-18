@@ -26,12 +26,25 @@ export function saveGame(state) {
 
 export function saveHistory(state) {
   if (!state.gameComplete) return true;
+  return saveScoreHistory(HISTORY_KEY, state.quizDate, {
+    score: state.score, maxScore: 15, completedAt: state.completedAt,
+  });
+}
+
+export function readScoreHistory(key) {
   try {
-    let history;
-    try { history = JSON.parse(localStorage.getItem(HISTORY_KEY)); } catch { history = {}; }
-    if (!history || typeof history !== 'object' || Array.isArray(history)) history = {};
-    history[state.quizDate] = { score: state.score, maxScore: 15, completedAt: state.completedAt };
-    localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+    const history = JSON.parse(localStorage.getItem(key));
+    if (history && typeof history === 'object' && !Array.isArray(history)) return history;
+  } catch {
+    // Treat unreadable history as empty.
+  }
+  return {};
+}
+
+export function saveScoreHistory(key, date, result) {
+  try {
+    const history = { ...readScoreHistory(key), [date]: result };
+    localStorage.setItem(key, JSON.stringify(history));
     return true;
   } catch {
     return false;

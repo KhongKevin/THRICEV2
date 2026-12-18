@@ -10,14 +10,21 @@
 .five-card > p { margin: 0 0 12px; }
 .five-legend { display: flex; flex-wrap: wrap; gap: 6px 15px; margin: 0 0 14px; padding: 0; list-style: none; }
 .five-legend li { display: flex; align-items: center; gap: 5px; font-size: 0.875rem; }
-.five-legend li span { width: 12px; height: 12px; border-radius: 3px; outline: 1px solid #142b3633; }
+.five-legend li span { display: grid; place-items: center; width: 16px; height: 16px; border-radius: 3px; outline: 1px solid #142b3633; font-size: 11px; font-weight: 700; }
 .five-grid { display: grid; gap: 5px; width: min(100%, 295px); margin: 0 auto; padding: 0; list-style: none; }
 .five-grid-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
 .five-tile { display: grid; height: clamp(32px, 10vw, 45px); place-items: center; border: 1px solid #dacfc0; border-radius: 5px; background: #fffefb; font-size: 1.25rem; font-weight: 650; text-transform: uppercase; }
 .five-tile[data-active] { border-color: #91839c; }
-.five-card [data-mark="exact"], .modal .five-legend [data-mark="exact"] { background: #414071; color: white; }
-.five-card [data-mark="present"], .modal .five-legend [data-mark="present"] { background: #eac482; color: #352817; }
-.five-card [data-mark="absent"], .modal .five-legend [data-mark="absent"] { background: #dbe2e5; color: #263945; }
+.five-card [data-mark="exact"], .modal .five-legend [data-mark="exact"] { background: #196442; color: #fff; border-color: #124c32; }
+.five-card [data-mark="present"], .modal .five-legend [data-mark="present"] { background: #f4d155; color: #2b2203; border-color: #907006; }
+.five-card [data-mark="absent"], .modal .five-legend [data-mark="absent"] { background: #545b63; color: #fff; border-color: #40464d; }
+.five-tile, .five-keyboard button { position: relative; }
+.five-mark-symbol { position: absolute; inset: auto 2px 1px auto; font-size: 9px; font-weight: 700; line-height: 1; }
+@media (prefers-color-scheme: dark) {
+  .five-card [data-mark="exact"], .modal .five-legend [data-mark="exact"] { background: #19744b; border-color: #103b28; }
+  .five-card [data-mark="present"], .modal .five-legend [data-mark="present"] { background: #ffd764; border-color: #806007; }
+  .five-card [data-mark="absent"], .modal .five-legend [data-mark="absent"] { background: #4b525a; border-color: #30363c; }
+}
 .five-card > .five-status { margin: 7px 0 10px; text-align: center; color: var(--muted); font-size: 0.875rem; }
 .five-form { display: flex; gap: 8px; }
 .five-form input { flex: 1; min-width: 0; min-height: 44px; padding: 6px 10px; border: 1px solid #a59dae; border-radius: 6px; background: #fffefb; color: var(--ink); font: inherit; }

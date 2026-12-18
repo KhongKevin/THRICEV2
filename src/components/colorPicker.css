@@ -1,0 +1,95 @@
+.color-card {
+  width: min(100%, 640px);
+  margin: clamp(14px, 3vw, 28px) auto 32px;
+  padding: clamp(16px, 5vw, 35px);
+}
+.color-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 18px;
+  margin-bottom: 18px;
+}
+.color-heading h1 { margin: 0; font: 700 clamp(38px, 7vw, 56px)/1.02 var(--heading-font); letter-spacing: -.045em; }
+.color-heading time, .color-result > p { color: var(--muted); font-size: .875rem; }
+.color-card h2 { font: 700 clamp(23px, 4vw, 30px)/1.1 var(--heading-font); margin: 0 0 15px; }
+.color-start-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.color-start-controls label, .color-fields label, .color-hue { font-size: .875rem; font-weight: 700; }
+.color-card input:is([type="text"], [type="number"]) {
+  min-height: 42px;
+  min-width: 0;
+  padding: 7px 8px;
+  border: 1px solid #99aa9d;
+  border-radius: 6px;
+  background: #fffefb;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.color-card input[aria-invalid="true"] { border-color: #a73636; }
+#color-duration { width: 71px; }
+.color-view p { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.color-view [role="timer"] { font-weight: 700; font-variant-numeric: tabular-nums; }
+.color-target, .color-swatch > div { border: 1px solid #657169; border-radius: 10px; }
+.color-target { height: clamp(210px, 52vw, 305px); margin-bottom: 16px; }
+.color-controls {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(16px, 5vw, 32px);
+  margin-bottom: 16px;
+}
+.color-wheel-wrap { width: min(100%, 230px); margin-inline: auto; }
+.color-wheel {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle closest-side, #808080, #80808000),
+    conic-gradient(#f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+  box-shadow: inset 0 0 0 1px #24382e55;
+  cursor: crosshair;
+  touch-action: none;
+}
+.color-wheel span {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #201f1c;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.color-hue { display: flex; justify-content: space-between; gap: 6px; margin-top: 10px; }
+.color-card input[type="range"] { width: 100%; margin: 2px 0; min-height: 24px; accent-color: #275541; }
+.color-fields { display: grid; align-content: start; gap: 7px; }
+.color-channel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 65px;
+  align-items: center;
+  gap: 0 8px;
+}
+.color-channel .color-slider { grid-column: 1 / -1; }
+.color-card .color-slider-0 { accent-color: #a83232; }
+.color-card .color-slider-1 { accent-color: #187147; }
+.color-card .color-slider-2 { accent-color: #245cad; }
+.color-hex { display: grid; grid-template-columns: 1fr 105px; align-items: center; gap: 8px; }
+.color-hex input { font-family: ui-monospace, monospace; }
+.color-error { margin: 6px 0; color: #8b3231; font-size: .875rem; }
+.color-swatch { margin: 0 0 14px; min-width: 0; }
+.color-swatch > div { height: clamp(84px, 22vw, 140px); }
+.color-swatch figcaption { display: flex; flex-wrap: wrap; gap: 4px 10px; justify-content: space-between; margin-top: 6px; font-size: .875rem; }
+.color-swatch strong { font-family: ui-monospace, monospace; }
+.color-comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.color-result h2 span, .color-stats dd span { margin-inline-start: 2px; color: var(--muted); font-size: .65em; }
+.color-history { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 14px; }
+.color-history summary { cursor: pointer; font-weight: 700; }
+.color-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin: 14px 0; }
+.color-stats > div { background: #edf1e8; border-radius: 7px; padding: 8px; }
+.color-stats dt { font-size: .8rem; color: var(--muted); }
+.color-stats dd { margin: 3px 0 0; font-size: 1.25rem; font-weight: 700; }
+.color-history ul { list-style: none; padding: 0; margin: 0; max-height: 200px; overflow: auto; }
+.color-history li { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); font-size: .875rem; }
+@media (max-width: 480px) {
+  .color-controls { grid-template-columns: minmax(0, 1fr); }
+  .color-wheel-wrap { width: min(100%, 185px); }
+}

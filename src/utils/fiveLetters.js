@@ -1,3 +1,5 @@
+import { centralDate } from './centralDate.js';
+
 export const WORD_LENGTH = 5;
 export const GUESS_LIMIT = 6;
 export const SAVE_KEY = 'third-time:five-letters:v1';
@@ -33,14 +35,10 @@ export const ANSWERS = `maple orbit braid frost coral peach flute cabin ivory sh
   flair flash fleet float flock floor flour focus force forge
   found frame fresh front fruit fudge gauge ghost giant given`.trim().split(/\s+/);
 
-const centralDate = new Intl.DateTimeFormat('en-CA', {
-  timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit',
-});
 const launch = Date.UTC(2026, 11, 14);
 
 export function dailyPuzzle(now = new Date()) {
-  const parts = Object.fromEntries(centralDate.formatToParts(now).map(({ type, value }) => [type, value]));
-  const date = `${parts.year}-${parts.month}-${parts.day}`;
+  const date = centralDate(now);
   const days = Math.floor((Date.parse(`${date}T00:00:00Z`) - launch) / 86_400_000);
   // A stride coprime to the answer count visits each word once per cycle.
   const offset = days * 53;
@@ -72,6 +70,20 @@ export function restoreGuesses(saved, puzzle, dictionary) {
     guesses.push(guess);
   }
   return guesses;
+}
+
+export function fiveLetterFeedback(guesses, answer) {
+  const priority = { absent: 1, present: 2, exact: 3 };
+  const keyboardMarks = {};
+  const rows = guesses.map((word) => {
+    const marks = scoreGuess(word, answer);
+    [...word].forEach((letter, index) => {
+      const mark = marks[index];
+      if (priority[mark] > (priority[keyboardMarks[letter]] ?? 0)) keyboardMarks[letter] = mark;
+    });
+    return { word, marks };
+  });
+  return { rows, keyboardMarks };
 }
 
 export function clearFiveLettersGame() {

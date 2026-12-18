@@ -1,6 +1,6 @@
 # Third Time — daily games
 
-A static React + Vite site with five daily games: Trivia, Middle Word, Five Letters, Daily Tens, and Crossword. GitHub Actions imports the source-backed games and deploys the site automatically. Five Letters selects a daily answer in the browser from a curated rotation. Every game runs without a gameplay backend, database, account, or API key.
+A static React + Vite site with six daily games: Trivia, Middle Word, Five Letters, Daily Tens, Crossword, and Color Picker. GitHub Actions imports the source-backed games and deploys the site automatically. Five Letters and Color Picker select their challenges by Central date. Every game runs without a gameplay backend, database, account, or API key.
 
 ## Local development
 
@@ -78,7 +78,13 @@ Open `#/five-letters` to guess the daily five-letter word in six tries. Each let
 
 The shipped `public/data/five-letter-words.txt` uses the same pinned MIT-licensed Wordnik source as Middle Word. Run `node ingestion/build-five-letter-list.js` to regenerate it. Regular site builds use the checked-in list.
 
-Five Letters uses the same confirmed **Restart Game** pattern as Trivia and the other saved games. All five games use bold Georgia for their headings.
+Five Letters uses the same confirmed **Restart Game** pattern as Trivia and the other saved games. Green means right spot, yellow means different spot, and gray means absent. Symbols repeat those statuses on the board and keyboard. Keyboard keys retain the strongest status earned for each letter.
+
+## Color Picker
+
+Open `#/color-picker` to memorize the daily color. The default viewing time is eight seconds. Set a duration from 1 to 60 seconds or move to the guess early. The target disappears while you edit your guess with the wheel, RGB sliders, numeric RGB fields, or hex input. Submit once to compare both swatches and see a score from 0 to 100. The score is the inverse of RGB distance, scaled against the largest possible distance in the RGB cube.
+
+The workflow writes the current color to `public/data/color-picker.json` with `npm run update:color-picker`. The app uses the same date seed, so it can open the next challenge at midnight Central even if deployment is delayed. Color Picker uses the shared local score history format with its own storage key. The game displays completed days, average score, and best score.
 
 ## Daily Tens
 

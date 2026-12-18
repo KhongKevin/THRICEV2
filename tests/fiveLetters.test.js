@@ -1,12 +1,22 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { ANSWERS, clearFiveLettersGame, dailyPuzzle, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess } from '../src/utils/fiveLetters.js';
+import { ANSWERS, clearFiveLettersGame, dailyPuzzle, fiveLetterFeedback, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess } from '../src/utils/fiveLetters.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
 
 test('duplicate letters consume only the answer occurrences left after exact matches', () => {
   assert.deepEqual(scoreGuess('allee', 'apple'), ['exact', 'present', 'absent', 'absent', 'exact']);
   assert.deepEqual(scoreGuess('sassy', 'class'), ['present', 'present', 'absent', 'exact', 'absent']);
+});
+
+test('the keyboard keeps the strongest status across duplicates and later guesses', () => {
+  const { rows, keyboardMarks } = fiveLetterFeedback(['allee', 'ample', 'cello'], 'apple');
+  assert.deepEqual(rows[0].marks, ['exact', 'present', 'absent', 'absent', 'exact']);
+  assert.equal(keyboardMarks.a, 'exact');
+  assert.equal(keyboardMarks.l, 'exact');
+  assert.equal(keyboardMarks.p, 'exact');
+  assert.equal(keyboardMarks.e, 'exact');
+  assert.equal(keyboardMarks.c, 'absent');
 });
 
 test('Central midnight selects the next puzzle, with no repeats across a rotation', () => {
