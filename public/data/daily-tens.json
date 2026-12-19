@@ -1,93 +1,98 @@
 {
-  "date": "2026-12-18",
-  "id": 956,
-  "title": "Most Recent U.S. Presidents",
-  "metric": "Year of Most Recent Term",
+  "date": "2026-12-19",
+  "id": 957,
+  "title": "Highest Elevation US Capital Cities",
+  "metric": "Elevation (ft)",
   "answers": [
     [
-      "Donald Trump"
+      "Santa Fe, NM"
     ],
     [
-      "Joe Biden"
+      "Cheyenne, WY"
     ],
     [
-      "Barack Obama"
+      "Denver, CO"
     ],
     [
-      "George W. Bush"
+      "Carson City, NV"
     ],
     [
-      "Bill Clinton"
+      "Salt Lake City, UT"
     ],
     [
-      "George H. W. Bush"
+      "Helena, MT"
     ],
     [
-      "Ronald Reagan"
+      "Boise, ID"
     ],
     [
-      "Jimmy Carter"
+      "Bismarck, ND"
     ],
     [
-      "Gerald Ford"
+      "Pierre, SD"
     ],
     [
-      "Richard Nixon"
+      "Oklahoma City, OK"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "The White House",
-    "rankingUrl": "https://obamawhitehouse.archives.gov/1600/Presidents",
-    "answerType": "presidents",
-    "retrievedAt": "2026-12-18T16:54:10.768543+00:00"
+    "rankingName": "USA Symbol",
+    "rankingUrl": "https://usasymbol.com/rankings/geography/state-capitals-by-elevation",
+    "answerType": "stateCapitals",
+    "retrievedAt": "2026-12-19T06:06:33.121363+00:00"
   },
   "possibleAnswers": [
-    "ABRAHAM LINCOLN",
-    "ANDREW JACKSON",
-    "ANDREW JOHNSON",
-    "BARACK OBAMA",
-    "BENJAMIN HARRISON",
-    "BILL CLINTON",
-    "CALVIN COOLIDGE",
-    "CHESTER A. ARTHUR",
-    "DONALD TRUMP",
-    "DWIGHT D. EISENHOWER",
-    "FRANKLIN D. ROOSEVELT",
-    "FRANKLIN PIERCE",
-    "GEORGE H. W. BUSH",
-    "GEORGE WASHINGTON",
-    "GEORGE W. BUSH",
-    "GERALD FORD",
-    "GROVER CLEVELAND",
-    "HARRY S. TRUMAN",
-    "HERBERT HOOVER",
-    "JAMES A. GARFIELD",
-    "JAMES BUCHANAN",
-    "JAMES K. POLK",
-    "JAMES MADISON",
-    "JAMES MONROE",
-    "JIMMY CARTER",
-    "JOE BIDEN",
-    "JOHN ADAMS",
-    "JOHN F. KENNEDY",
-    "JOHN QUINCY ADAMS",
-    "JOHN TYLER",
-    "LYNDON B. JOHNSON",
-    "MARTIN VAN BUREN",
-    "MILLARD FILLMORE",
-    "RICHARD NIXON",
-    "RONALD REAGAN",
-    "RUTHERFORD B. HAYES",
-    "THEODORE ROOSEVELT",
-    "THOMAS JEFFERSON",
-    "ULYSSES S. GRANT",
-    "WARREN G. HARDING",
-    "WILLIAM HENRY HARRISON",
-    "WILLIAM HOWARD TAFT",
-    "WILLIAM MCKINLEY",
-    "WOODROW WILSON",
-    "ZACHARY TAYLOR"
+    "ALBANY, NY",
+    "ANNAPOLIS, MD",
+    "ATLANTA, GA",
+    "AUGUSTA, ME",
+    "AUSTIN, TX",
+    "BATON ROUGE, LA",
+    "BISMARCK, ND",
+    "BOISE, ID",
+    "BOSTON, MA",
+    "CARSON CITY, NV",
+    "CHARLESTON, WV",
+    "CHEYENNE, WY",
+    "COLUMBIA, SC",
+    "COLUMBUS, OH",
+    "CONCORD, NH",
+    "DENVER, CO",
+    "DES MOINES, IA",
+    "DOVER, DE",
+    "FRANKFORT, KY",
+    "HARRISBURG, PA",
+    "HARTFORD, CT",
+    "HELENA, MT",
+    "HONOLULU, HI",
+    "INDIANAPOLIS, IN",
+    "JACKSON, MS",
+    "JEFFERSON CITY, MO",
+    "JUNEAU, AK",
+    "LANSING, MI",
+    "LINCOLN, NE",
+    "LITTLE ROCK, AR",
+    "MADISON, WI",
+    "MONTGOMERY, AL",
+    "MONTPELIER, VT",
+    "NASHVILLE, TN",
+    "OKLAHOMA CITY, OK",
+    "OLYMPIA, WA",
+    "PHOENIX, AZ",
+    "PIERRE, SD",
+    "PROVIDENCE, RI",
+    "RALEIGH, NC",
+    "RICHMOND, VA",
+    "SACRAMENTO, CA",
+    "SAINT PAUL, MN",
+    "SALEM, OR",
+    "SALT LAKE CITY, UT",
+    "SANTA FE, NM",
+    "SPRINGFIELD, IL",
+    "TALLAHASSEE, FL",
+    "TOPEKA, KS",
+    "TRENTON, NJ"
   ]
 }

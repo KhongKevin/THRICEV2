@@ -1,118 +1,174 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "title": "The Mini Crossword",
-  "width": 5,
-  "height": 5,
+  "width": 7,
+  "height": 7,
   "grid": [
-    "MADRE",
-    "IDIOM",
-    "LAYUP",
-    "AGENT",
-    "NERDY"
+    "##TNT##",
+    "#LABUBU",
+    "NOTABIT",
+    "OAT#ERA",
+    "UNLATCH",
+    "NEEDOH#",
+    "#DROP##"
   ],
   "across": [
     {
-      "clue": "Mother, in Spanish",
-      "answer": "MADRE",
+      "clue": "Explosive stuff in \"Coyote vs. Acme\"",
+      "answer": "TNT",
       "number": 1,
       "row": 0,
-      "column": 0,
-      "length": 5,
+      "column": 2,
+      "length": 3,
       "direction": "across"
     },
     {
-      "clue": "\"Piece of cake,\" for one",
-      "answer": "IDIOM",
-      "number": 6,
+      "clue": "Fuzzy, ugly-cute toy in a 2025 craze",
+      "answer": "LABUBU",
+      "number": 4,
       "row": 1,
-      "column": 0,
-      "length": 5,
+      "column": 1,
+      "length": 6,
       "direction": "across"
     },
     {
-      "clue": "Easy basketball shot",
-      "answer": "LAYUP",
+      "clue": "Opposite of completely",
+      "answer": "NOTABIT",
       "number": 7,
       "row": 2,
       "column": 0,
-      "length": 5,
+      "length": 7,
       "direction": "across"
     },
     {
-      "clue": "Celebrity's representative",
-      "answer": "AGENT",
+      "clue": "Grain in a granola bar",
+      "answer": "OAT",
       "number": 8,
       "row": 3,
       "column": 0,
-      "length": 5,
+      "length": 3,
       "direction": "across"
     },
     {
-      "clue": "Passionately brainy",
-      "answer": "NERDY",
+      "clue": "Period of history",
+      "answer": "ERA",
       "number": 9,
+      "row": 3,
+      "column": 4,
+      "length": 3,
+      "direction": "across"
+    },
+    {
+      "clue": "Open, as a backyard gate",
+      "answer": "UNLATCH",
+      "number": 10,
       "row": 4,
       "column": 0,
-      "length": 5,
+      "length": 7,
+      "direction": "across"
+    },
+    {
+      "clue": "Squishy fidget toy in a 2026 craze",
+      "answer": "NEEDOH",
+      "number": 12,
+      "row": 5,
+      "column": 0,
+      "length": 6,
+      "direction": "across"
+    },
+    {
+      "clue": "Bit of rain",
+      "answer": "DROP",
+      "number": 13,
+      "row": 6,
+      "column": 1,
+      "length": 4,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "Fashion capital of Italy",
-      "answer": "MILAN",
+      "clue": "Playground informant",
+      "answer": "TATTLER",
       "number": 1,
       "row": 0,
-      "column": 0,
-      "length": 5,
+      "column": 2,
+      "length": 7,
       "direction": "down"
     },
     {
-      "clue": "\"You can't have your cake and eat it too,\" for one",
-      "answer": "ADAGE",
+      "clue": "Org. for the Timberwolves and Grizzlies",
+      "answer": "NBA",
       "number": 2,
       "row": 0,
-      "column": 1,
-      "length": 5,
+      "column": 3,
+      "length": 3,
       "direction": "down"
     },
     {
-      "clue": "Handy person to live with when the house is falling apart",
-      "answer": "DIYER",
+      "clue": "Kind of shirt that's a simple sewing project",
+      "answer": "TUBETOP",
       "number": 3,
       "row": 0,
-      "column": 2,
-      "length": 5,
-      "direction": "down"
-    },
-    {
-      "clue": "Circular",
-      "answer": "ROUND",
-      "number": 4,
-      "row": 0,
-      "column": 3,
-      "length": 5,
-      "direction": "down"
-    },
-    {
-      "clue": "Like a con artist's promises",
-      "answer": "EMPTY",
-      "number": 5,
-      "row": 0,
       "column": 4,
+      "length": 7,
+      "direction": "down"
+    },
+    {
+      "clue": "Gave temporarily",
+      "answer": "LOANED",
+      "number": 4,
+      "row": 1,
+      "column": 1,
+      "length": 6,
+      "direction": "down"
+    },
+    {
+      "clue": "Tree sometimes confused with an aspen",
+      "answer": "BIRCH",
+      "number": 5,
+      "row": 1,
+      "column": 5,
       "length": 5,
+      "direction": "down"
+    },
+    {
+      "clue": "Salt Lake City's state",
+      "answer": "UTAH",
+      "number": 6,
+      "row": 1,
+      "column": 6,
+      "length": 4,
+      "direction": "down"
+    },
+    {
+      "clue": "Person, place or thing",
+      "answer": "NOUN",
+      "number": 7,
+      "row": 2,
+      "column": 0,
+      "length": 4,
+      "direction": "down"
+    },
+    {
+      "clue": "Commotion",
+      "answer": "ADO",
+      "number": 11,
+      "row": 4,
+      "column": 3,
+      "length": 3,
       "direction": "down"
     }
   ],
   "reconstruction": {
     "method": "ordered-run-backtracking-v1",
-    "candidateCount": 1,
-    "rotationalAsymmetry": 0
+    "candidateCount": 3,
+    "rotationalAsymmetry": 2
   },
   "source": {
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-18T16:54:13.875487+00:00"
+    "retrievedAt": "2026-12-19T06:06:34.430926+00:00"
   }
 }

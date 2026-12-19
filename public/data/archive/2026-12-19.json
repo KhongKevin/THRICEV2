@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-19",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5577,
+      "category": "Science & Nature",
+      "answer": "Yeti",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Rang Shim Bombo, Chuti, and Nyalmo are \"species\" of what purported source of the Menlung Glacier footprint?"
+        },
+        {
+          "points": 2,
+          "question": "In the late 1950s and 60s, the Nepalese government starting issuing permits to hunt what creature sought by Sir Edmund Hillary?"
+        },
+        {
+          "points": 1,
+          "question": "In “Notes from a Nonexistent Himalayan Expedition,” Wisława Szymborska compares Stalin to what cryptid that's essentially a snowy-er bigfoot?"
+        }
+      ]
+    },
+    {
+      "id": 5585,
+      "category": "Entertainment",
+      "answer": "Alfred Hitchcock",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"Fighting Jamaica Smith on a Murder Train\" is a fake movie title we made by pulling words from the filmography of what director?"
+        },
+        {
+          "points": 2,
+          "question": "What Brit filmmaker's filmography can you plunder to make the title \"The Notorious Rebecca Who Rope Spellbound Harry\"?"
+        },
+        {
+          "points": 1,
+          "question": "What suspense master's filmography can you use to build the title \"Psycho Birds Vertigo Frenzy\"?"
+        }
+      ]
+    },
+    {
+      "id": 5583,
+      "category": "Arts & Culture",
+      "answer": "Pantone",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Keeping printing standard and clean, the CMYK process is a byproduct of what company's matching system?"
+        },
+        {
+          "points": 2,
+          "question": "South Korea, Canada, and Texas have legislated PMS colors for their flags, using the matching system of what company?"
+        },
+        {
+          "points": 1,
+          "question": "Aqua Splash is the most recent Color of the Year crowned by what company that has nothing to do with Italian Christmas cakes?"
+        }
+      ]
+    },
+    {
+      "id": 5584,
+      "category": "Consumer Stuff",
+      "answer": "Drambuie",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Bonnie Prince Charlie gave Clan MacKinnon his prized drink recipe as thanks for providing refuge. So goes one wild origin story of what Scottish liqueur?"
+        },
+        {
+          "points": 2,
+          "question": "An old name for a standard whiskey amount makes up the first syllable of what Scotch-honey-and-herbs liqueur?"
+        },
+        {
+          "points": 1,
+          "question": "\"An dram buidheach,\" Scottish Gaelic for \"the drink that satisfies,\" is the distiller's explanation for where they got the name for what liqueur?"
+        }
+      ]
+    },
+    {
+      "id": 5578,
+      "category": "Social Sciences",
+      "answer": "Bethlehem",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "With the Brits about to take Philadelphia in 1777, Congress moved the Liberty Bell to what Pennsylvania town and namesake of a major U.S. steel corporation?"
+        },
+        {
+          "points": 2,
+          "question": "The Book of Ruth primarily takes places in what other town with that name that's located in the West Bank, just south of Jerusalem?"
+        },
+        {
+          "points": 1,
+          "question": "The very old Church of the Nativity is located in what \"little town\" where both King David and Jesus were born?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1269,
+    "dailyId": "1312",
+    "retrievedAt": "2026-12-19T06:06:31.623361+00:00"
+  }
+}
