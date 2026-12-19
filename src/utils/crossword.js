@@ -20,11 +20,11 @@ export function entryCells(entry) {
   }));
 }
 
-export function nextEmptyCrosswordCell(entry, values, row, column, includeCurrent = false) {
+export function nextEmptyCrosswordCell(entry, values, row, column) {
   const cells = entryCells(entry);
   const start = cells.findIndex((cell) => cell.row === row && cell.column === column);
   if (start === -1) return undefined;
-  return cells.slice(start + Number(!includeCurrent))
+  return cells.slice(start + 1)
     .find((cell) => values[cell.row][cell.column] === '');
 }
 

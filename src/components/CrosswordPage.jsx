@@ -15,7 +15,7 @@ const dateFormat = new Intl.DateTimeFormat('en-US', {
 export function CrosswordRules() {
   return <>
     <p>Fill every white square from the Across and Down clues. Intersecting answers share their letters.</p>
-    <p>Select a clue to change direction. Typing skips filled squares in that clue. To change an existing letter, select it and press Backspace first.</p>
+    <p>Select a clue to change direction. Typing fills or replaces the selected square, then skips ahead to the next empty square in the clue. Backspace clears a letter.</p>
     <p>The stopwatch starts when you press Start Game and stops when you solve the puzzle. Your grid and time save in this browser.</p>
   </>;
 }
@@ -97,14 +97,12 @@ function CrosswordGame({ puzzle }) {
 
   function enterLetter(row, column, letter) {
     if (waitingToStart || progress.solved) return;
-    const target = letter ? nextEmptyCrosswordCell(active, values, row, column, true) : { row, column };
-    if (!target) return;
     setChecked(false);
     const now = Date.now();
-    setAttempt((previous) => setCrosswordLetter(puzzle, previous, target.row, target.column, letter, now));
+    setAttempt((previous) => setCrosswordLetter(puzzle, previous, row, column, letter, now));
     if (!letter) return;
-    const next = nextEmptyCrosswordCell(active, values, target.row, target.column) ?? target;
-    focusCell(next.row, next.column);
+    const next = nextEmptyCrosswordCell(active, values, row, column);
+    if (next) focusCell(next.row, next.column);
   }
 
   function keyDown(event, row, column) {

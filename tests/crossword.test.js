@@ -108,13 +108,14 @@ test('crossword route is bookmarkable and has its own title', () => {
   assert.equal(titleForRoute('crossword'), "Crossword — 3 o'Clock");
 });
 
-test('typing skips filled crossings within the current clue', () => {
+test('the cursor skips any number of filled crossings after the edited square', () => {
   const values = emptyCrosswordValues(puzzle);
   const across = puzzle.across[0];
-  values[0][2] = 'B';
-  values[0][3] = 'C';
-  assert.deepEqual(nextEmptyCrosswordCell(across, values, 0, 1), { row: 0, column: 4 });
-  assert.deepEqual(nextEmptyCrosswordCell(across, values, 0, 2, true), { row: 0, column: 4 });
+  for (let count = 0; count <= 3; count += 1) {
+    assert.deepEqual(nextEmptyCrosswordCell(across, values, 0, 1), { row: 0, column: count + 2 });
+    values[0][count + 2] = 'X';
+  }
+  assert.equal(nextEmptyCrosswordCell(across, values, 0, 1), undefined);
   assert.equal(nextEmptyCrosswordCell(across, values, 0, 5), undefined);
-  assert.equal(nextEmptyCrosswordCell(across, values, 1, 0, true), undefined);
+  assert.equal(nextEmptyCrosswordCell(across, values, 1, 0), undefined);
 });
