@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { centralDate } from '../utils/centralDate.js';
 import {
-  COLOR_PAUSE_MS, colorStatistics, colorViewPhase, dailyColor, DEFAULT_DURATION, DEFAULT_GUESS,
-  hexToRgb, loadColorHistory, loadColorView, resetColorGame, rgbToHex, saveColorResult, saveColorView,
+  COLOR_PAUSE_MS, colorStatistics, colorViewPhase, dailyColor, DEFAULT_DURATION, DEFAULT_PIGMENTS,
+  hexToRgb, loadColorHistory, loadColorView, MAX_PIGMENT, mixPigments, resetColorGame, rgbToHex,
+  saveColorResult, saveColorView,
 } from '../utils/colorPicker.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
@@ -11,11 +12,11 @@ import './colorPicker.css';
 const dateFormat = new Intl.DateTimeFormat('en-US', {
   month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC',
 });
-const channels = ['Red', 'Green', 'Blue'];
+const channels = ['Red', 'Yellow', 'Blue'];
 
 export function ColorPickerRules() {
   return <>
-    <p>Study the daily color, then recreate it from memory using red, green, and blue. There’s a short pause before the controls appear.</p>
+    <p>Study the daily color, then recreate it by mixing red, yellow, and blue pigments. There’s a short pause before the controls appear.</p>
     <p>Your score saves in this browser. Restart to replay today’s color and replace your score.</p>
   </>;
 }
@@ -29,17 +30,18 @@ function Swatch({ label, rgb, showHex = true }) {
 }
 
 function GuessForm({ onGuess }) {
-  const [rgb, setRgb] = useState(DEFAULT_GUESS);
+  const [pigments, setPigments] = useState(DEFAULT_PIGMENTS);
   const [channelDraft, setChannelDraft] = useState(null);
   const invalidChannel = channelDraft !== null && channelDraft.invalid;
+  const rgb = mixPigments(pigments);
 
   function setChannel(index, value) {
-    setRgb((previous) => previous.map((channel, i) => i === index ? value : channel));
+    setPigments((previous) => previous.map((channel, i) => i === index ? value : channel));
   }
 
   function enterChannel(index, input) {
     const value = input.value;
-    const valid = !input.validity.badInput && /^\d{1,3}$/.test(value) && Number(value) <= 255;
+    const valid = !input.validity.badInput && /^\d{1,3}$/.test(value) && Number(value) <= MAX_PIGMENT;
     setChannelDraft({ index, value, invalid: !valid });
     if (valid) setChannel(index, Number(value));
   }
@@ -53,15 +55,15 @@ function GuessForm({ onGuess }) {
     <div className="color-controls">
       <div className="color-fields">
         {channels.map((name, index) => <div className="color-channel" key={name}>
-          <label htmlFor={'color-slider-' + index}>{name}</label>
+          <label htmlFor={'color-slider-' + index}>{name} pigment</label>
           <input id={'color-value-' + index} aria-label={name + ' value'}
-            type="number" inputMode="numeric" min="0" max="255" step="1"
-            value={channelDraft?.index === index ? channelDraft.value : rgb[index]}
+            type="number" inputMode="numeric" min="0" max={MAX_PIGMENT} step="1"
+            value={channelDraft?.index === index ? channelDraft.value : pigments[index]}
             aria-invalid={channelDraft?.index === index && invalidChannel || undefined}
             onBlur={() => { if (!invalidChannel) setChannelDraft(null); }}
             onChange={(event) => enterChannel(index, event.currentTarget)} />
           <input className={'color-slider color-slider-' + index} id={'color-slider-' + index}
-            type="range" min="0" max="255" value={rgb[index]}
+            type="range" min="0" max={MAX_PIGMENT} value={pigments[index]}
             onChange={(event) => {
               setChannel(index, Number(event.target.value));
               setChannelDraft(null);
@@ -69,7 +71,7 @@ function GuessForm({ onGuess }) {
         </div>)}
       </div>
     </div>
-    {invalidChannel && <p className="color-error" role="status">Enter a whole number from 0 to 255.</p>}
+    {invalidChannel && <p className="color-error" role="status">Enter a whole number from 0 to {MAX_PIGMENT}.</p>}
     <button className="button button-primary" disabled={invalidChannel}>Submit guess <Icon name="arrow" /></button>
   </form>;
 }
@@ -179,7 +181,7 @@ function ColorGame({ puzzle }) {
     {phase === 'result' && <div className="color-result">
       <h2 id="color-result-title" tabIndex={-1}>{result.score}<span>/100</span> match</h2>
       <div className="color-comparison">
-        <Swatch label="Target color" rgb={puzzle.rgb} />
+        <Swatch label="Target color" rgb={hexToRgb(result.target)} />
         <Swatch label="Your guess" rgb={hexToRgb(result.guess)} />
       </div>
       <p>A new color opens at midnight Central.</p>

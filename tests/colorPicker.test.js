@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { beforeEach, test } from 'node:test';
 import {
-  colorAccuracy, colorStatistics, colorViewPhase, dailyColor, hexToRgb, loadColorHistory, loadColorView,
-  resetColorGame, rgbToHex, saveColorResult, saveColorView,
+  COLOR_HISTORY_KEY, colorAccuracy, colorStatistics, colorViewPhase, dailyColor, hexToRgb,
+  loadColorHistory, loadColorView, mixPigments, resetColorGame, rgbToHex, saveColorResult, saveColorView,
 } from '../src/utils/colorPicker.js';
 import { centralDate } from '../src/utils/centralDate.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
@@ -21,9 +21,32 @@ test('the daily seed is stable and changes at Central midnight in winter and sum
   assert.equal(centralDate(new Date('2026-12-18T05:59:59Z')), '2026-12-17');
   assert.equal(centralDate(new Date('2026-12-18T06:00:00Z')), '2026-12-18');
   assert.equal(centralDate(new Date('2026-07-04T05:00:00Z')), '2026-07-04');
-  assert.deepEqual(dailyColor('2026-12-18'), { date: '2026-12-18', rgb: [39, 239, 192], hex: '#27EFC0' });
+  assert.deepEqual(dailyColor('2026-12-18'), {
+    date: '2026-12-18', ryb: [15, 94, 75], rgb: [71, 144, 47], hex: '#47902F',
+  });
   assert.notEqual(dailyColor('2026-12-17').hex, dailyColor('2026-12-18').hex);
   assert.throws(() => dailyColor('2026-02-30'), /valid YYYY-MM-DD/);
+});
+
+test('RYB combines pigments and the daily color is reachable with whole-number sliders', () => {
+  assert.deepEqual(mixPigments([0, 0, 0]), [255, 255, 255]);
+  const [red, green, blue] = mixPigments([0, 100, 100]);
+  assert.ok(green > red && green > blue);
+  const [orangeRed, orangeGreen, orangeBlue] = mixPigments([100, 100, 0]);
+  assert.ok(orangeRed > orangeGreen && orangeGreen > orangeBlue);
+  const target = dailyColor('2026-12-19');
+  assert.equal(colorAccuracy(target.rgb, mixPigments(target.ryb)), 100);
+});
+
+test('an RGB-era score retains its original target and unfinished RGB views start fresh', () => {
+  localStorage.setItem(COLOR_HISTORY_KEY, JSON.stringify({
+    '2026-12-18': { guess: '#27EFC0', score: 100, completedAt: '2026-12-18T20:00:00Z' },
+  }));
+  const [previous] = loadColorHistory();
+  assert.equal(previous.target, '#27EFC0');
+  assert.equal(previous.score, 100);
+  localStorage.setItem('3-oclock:color-view:v1', JSON.stringify({ date: '2026-12-19', deadline: 9_000 }));
+  assert.equal(loadColorView('2026-12-19', 2_000), null);
 });
 
 test('RGB and hex conversion is exact', () => {

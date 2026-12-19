@@ -44,9 +44,9 @@ h1:focus, main:focus { outline: none; }
 .icon { flex-shrink: 0; vertical-align: middle; }
 .app-shell { width: min(100% - 48px, 760px); margin: 0 auto; }
 .site-header { display: flex; align-items: center; justify-content: space-between; padding: 39px 0 30px; border-bottom: 1px solid #ffffff20; color: var(--paper); }
-.header-actions { display: flex; align-items: center; gap: 18px; }
+.header-actions { display: flex; align-items: center; gap: 12px; }
 .game-nav { display: flex; align-items: center; gap: 3px; padding: 4px; border: 1px solid #ffffff1f; border-radius: 9px; background: #ffffff08; }
-.game-nav a { color: #b9c8ca; border-radius: 6px; padding: 7px 10px; font-size: 13px; line-height: 1; text-decoration: none; white-space: nowrap; }
+.game-nav a { color: #b9c8ca; border-radius: 6px; padding: 7px 8px; font-size: 13px; line-height: 1; text-decoration: none; white-space: nowrap; }
 .game-nav a:hover { color: var(--mint); }
 .game-nav a[aria-current="page"] { color: var(--navy); background: var(--mint); font-weight: 650; }
 @media (min-width: 601px) and (max-width: 795px) {
@@ -56,9 +56,8 @@ h1:focus, main:focus { outline: none; }
   .help-button { order: 2; }
   .game-nav { order: 3; width: 100%; justify-content: center; }
 }
-.brand { display: flex; align-items: center; gap: 13px; font-size: 29px; letter-spacing: -1.5px; font-weight: 650; }
-.brand-dot { color: var(--mint); }
-.brand-mark { display: flex; align-items: flex-end; gap: 4px; height: 29px; }
+.brand { display: flex; flex: none; align-items: center; gap: 10px; font-size: 29px; letter-spacing: -1px; font-weight: 650; white-space: nowrap; }
+.brand-mark { display: flex; flex: none; align-items: flex-end; gap: 4px; height: 29px; }
 .brand-mark i { display: block; width: 7px; border-radius: 5px; background: var(--mint); height: 17px; }
 .brand-mark i:nth-child(2) { height: 23px; }.brand-mark i:nth-child(3) { height: 29px; }
 .help-button { display: inline-flex; align-items: center; gap: 8px; color: #d6dfdf; font-size: 14px; border: 0; background: transparent; padding: 10px 0 10px 10px; }

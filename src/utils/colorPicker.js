@@ -6,7 +6,8 @@ export const COLOR_HISTORY_KEY = '3-oclock:color-history:v1';
 const VIEW_KEY = '3-oclock:color-view:v1';
 const PREVIOUS_HISTORY_KEY = 'thirdTimeColorHistory:v1';
 const PREVIOUS_VIEW_KEY = 'thirdTimeColorView:v1';
-export const DEFAULT_GUESS = [128, 128, 128];
+export const DEFAULT_PIGMENTS = [0, 0, 0];
+export const MAX_PIGMENT = 100;
 export const DEFAULT_DURATION = 8;
 export const COLOR_PAUSE_MS = 2_000;
 
@@ -21,7 +22,7 @@ export function hexToRgb(value) {
     : null;
 }
 
-export function dailyColor(date = centralDate()) {
+function colorSeed(date) {
   const day = Date.parse(date + 'T00:00:00Z') / 86_400_000;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isInteger(day)
       || new Date(day * 86_400_000).toISOString().slice(0, 10) !== date) {
@@ -31,8 +32,28 @@ export function dailyColor(date = centralDate()) {
   let seed = Math.imul(day ^ 0x35c0a1, 0x45d9f3b);
   seed = Math.imul(seed ^ (seed >>> 16), 0x45d9f3b);
   seed ^= seed >>> 16;
-  const rgb = [(seed >>> 16) & 255, (seed >>> 8) & 255, seed & 255];
-  return { date, rgb, hex: rgbToHex(rgb) };
+  return [(seed >>> 16) & 255, (seed >>> 8) & 255, seed & 255];
+}
+
+// Palette corners in bit order. Red is bit 0, yellow bit 1, and blue bit 2.
+const PIGMENT_COLORS = [
+  [255, 255, 255], [255, 0, 0], [255, 255, 0], [255, 117, 0],
+  [42, 77, 154], [117, 48, 133], [0, 132, 58], [48, 31, 25],
+];
+
+export function mixPigments(pigments) {
+  const amounts = pigments.map((amount) => amount / MAX_PIGMENT);
+  const weights = PIGMENT_COLORS.map((_, corner) =>
+    amounts.reduce((weight, amount, index) => weight * (corner & (1 << index) ? amount : 1 - amount), 1));
+  return [0, 1, 2].map((channel) => Math.round(PIGMENT_COLORS.reduce(
+    (sum, color, index) => sum + color[channel] * weights[index], 0,
+  )));
+}
+
+export function dailyColor(date = centralDate()) {
+  const ryb = colorSeed(date).map((byte) => Math.round(byte * MAX_PIGMENT / 255));
+  const rgb = mixPigments(ryb);
+  return { date, ryb, rgb, hex: rgbToHex(rgb) };
 }
 
 export function colorAccuracy(target, guess) {
@@ -50,7 +71,7 @@ export function colorViewPhase(deadline, now) {
 export function loadColorView(date, now = Date.now()) {
   try {
     const view = JSON.parse(readRenamedSave(VIEW_KEY, PREVIOUS_VIEW_KEY));
-    if (view?.date === date && Number.isFinite(view.deadline) && view.deadline >= 0) {
+    if (view?.date === date && view.palette === 'ryb' && Number.isFinite(view.deadline) && view.deadline >= 0) {
       return colorViewPhase(view.deadline, now) === 'guess' ? 0 : view.deadline;
     }
   } catch {
@@ -61,7 +82,7 @@ export function loadColorView(date, now = Date.now()) {
 
 export function saveColorView(date, deadline) {
   try {
-    localStorage.setItem(VIEW_KEY, JSON.stringify({ date, deadline }));
+    localStorage.setItem(VIEW_KEY, JSON.stringify({ date, deadline, palette: 'ryb' }));
     return true;
   } catch {
     return false;
@@ -74,7 +95,10 @@ export function loadColorHistory() {
     const guess = typeof result?.guess === 'string' ? hexToRgb(result.guess) : null;
     if (!guess || !Number.isFinite(Date.parse(result.completedAt))) return [];
     try {
-      return [{ date, guess: rgbToHex(guess), score: colorAccuracy(dailyColor(date).rgb, guess),
+      const originalRgb = colorSeed(date);
+      const target = typeof result.target === 'string' ? hexToRgb(result.target) : originalRgb;
+      if (!target) return [];
+      return [{ date, target: rgbToHex(target), guess: rgbToHex(guess), score: colorAccuracy(target, guess),
         maxScore: 100, completedAt: result.completedAt }];
     } catch {
       return [];
@@ -85,7 +109,7 @@ export function loadColorHistory() {
 export function saveColorResult(puzzle, guess, completedAt = new Date().toISOString()) {
   const existing = loadColorHistory().find((entry) => entry.date === puzzle.date);
   if (existing) return { result: existing, saved: true };
-  const result = { date: puzzle.date, guess: rgbToHex(guess),
+  const result = { date: puzzle.date, target: puzzle.hex, guess: rgbToHex(guess),
     score: colorAccuracy(puzzle.rgb, guess), maxScore: 100, completedAt };
   return { result, saved: saveScoreHistory(COLOR_HISTORY_KEY, puzzle.date, result) };
 }
