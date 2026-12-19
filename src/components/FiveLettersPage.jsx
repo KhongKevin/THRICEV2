@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { clearFiveLettersGame, dailyPuzzle, fiveLetterFeedback, GUESS_LIMIT, restoreGuesses, SAVE_KEY, WORD_LENGTH } from '../utils/fiveLetters.js';
+import { clearFiveLettersGame, dailyPuzzle, editFiveLetterDraft, fiveLetterFeedback,
+  GUESS_LIMIT, readFiveLettersSave, restoreGuesses, SAVE_KEY, WORD_LENGTH } from '../utils/fiveLetters.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
 import './fiveLetters.css';
@@ -10,7 +11,7 @@ const markSymbols = { exact: '✓', present: '↔', absent: '−' };
 export function FiveLettersRules() {
   return (
     <>
-      <p>Find the daily five-letter word in six guesses. Every guess must be in the dictionary.</p>
+      <p>Type or tap letters to fill the tiles. Press Enter to guess and Backspace to delete the last letter. You have six guesses.</p>
       <ul className="five-legend" aria-label="Letter feedback">
         {Object.entries(markLabels).map(([mark, label]) => (
           <li key={mark}><span data-mark={mark} aria-hidden="true">{markSymbols[mark]}</span>{label}</li>
@@ -22,7 +23,7 @@ export function FiveLettersRules() {
 
 function readGuesses(puzzle, dictionary) {
   try {
-    return restoreGuesses(JSON.parse(localStorage.getItem(SAVE_KEY)), puzzle, dictionary);
+    return restoreGuesses(readFiveLettersSave(), puzzle, dictionary);
   } catch {
     return [];
   }
@@ -33,7 +34,8 @@ function FiveLettersGame({ puzzle, dictionary }) {
   const [draft, setDraft] = useState('');
   const [error, setError] = useState('');
   const [confirmRestart, setConfirmRestart] = useState(false);
-  const inputRef = useRef(null);
+  const gameRef = useRef(null);
+  const boardRef = useRef(null);
   const resultRef = useRef(null);
   const won = guesses.at(-1) === puzzle.answer;
   const finished = won || guesses.length === GUESS_LIMIT;
@@ -52,8 +54,7 @@ function FiveLettersGame({ puzzle, dictionary }) {
     if (finished) resultRef.current?.focus();
   }, [finished]);
 
-  function submit(event) {
-    event.preventDefault();
+  function submit() {
     if (finished) return;
     if (draft.length !== WORD_LENGTH) setError('Enter five letters.');
     else if (!dictionary.has(draft)) setError('This word is outside the game dictionary.');
@@ -63,12 +64,38 @@ function FiveLettersGame({ puzzle, dictionary }) {
       setDraft('');
       setError('');
     }
-    inputRef.current?.focus();
+    boardRef.current?.focus();
   }
 
   function pressKey(key) {
-    setDraft((previous) => key === 'backspace' ? previous.slice(0, -1) : `${previous}${key}`.slice(0, WORD_LENGTH));
+    if (editFiveLetterDraft(draft, key) === draft) return;
+    setDraft((previous) => editFiveLetterDraft(previous, key));
     setError('');
+  }
+
+  useEffect(() => {
+    if (finished || confirmRestart) return;
+    function handleKey(event) {
+      if (event.defaultPrevented || event.isComposing || event.ctrlKey || event.metaKey || event.altKey
+          || document.querySelector('dialog[open]')) return;
+      const target = event.target;
+      if (!(target instanceof Element) || (target !== document.body && !gameRef.current?.contains(target))) return;
+      if (event.key === 'Enter') {
+        if (target.closest?.('button')) return;
+        event.preventDefault();
+        submit();
+      } else if (event.key === 'Backspace' || /^[a-z]$/i.test(event.key)) {
+        event.preventDefault();
+        pressKey(event.key);
+      }
+    }
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, [finished, confirmRestart, draft, guesses, dictionary]);
+
+  function tapKey(event, key) {
+    pressKey(key);
+    if (event.detail) boardRef.current?.focus();
   }
 
   function restart() {
@@ -80,24 +107,25 @@ function FiveLettersGame({ puzzle, dictionary }) {
   }
 
   return (
-    <><section className="paper five-card" aria-labelledby="five-title">
+    <><section className="paper five-card" aria-labelledby="five-title" ref={gameRef}>
       <header className="five-heading">
         <h1 id="five-title">Five Letters</h1>
         <time dateTime={puzzle.date}>{new Date(`${puzzle.date}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</time>
       </header>
       <FiveLettersRules />
 
-      <ol className="five-grid" aria-label="Guesses">
+      <ol className="five-grid" aria-label="Guesses" ref={boardRef} tabIndex={finished ? undefined : 0}>
         {Array.from({ length: GUESS_LIMIT }, (_, rowIndex) => {
           const row = rows[rowIndex];
           const active = rowIndex === rows.length && !finished;
           return (
-            <li className="five-grid-row" key={rowIndex} aria-hidden={!row}>
+            <li className="five-grid-row" key={rowIndex} aria-hidden={!row && !active}>
               {Array.from({ length: WORD_LENGTH }, (_, column) => {
                 const letter = row?.word[column] ?? (active ? draft[column] : undefined);
                 const mark = row?.marks[column];
                 return <span className="five-tile" data-mark={mark} data-active={active || undefined} key={column}>
                   <span aria-hidden="true">{letter}</span>
+                  {active && <span className="sr-only">{letter?.toUpperCase() ?? 'Empty'} </span>}
                   {mark && <span className="five-mark-symbol" aria-hidden="true">{markSymbols[mark]}</span>}
                   {row && <span className="sr-only">{letter.toUpperCase()}, {markLabels[mark]}. </span>}
                 </span>;
@@ -118,16 +146,6 @@ function FiveLettersGame({ puzzle, dictionary }) {
         </div>
       ) : (
         <>
-          <form className="five-form" onSubmit={submit}>
-            <label className="sr-only" htmlFor="five-guess">Five-letter guess</label>
-            <input id="five-guess" ref={inputRef} type="text" inputMode="text" autoComplete="off" autoCapitalize="off" spellCheck={false}
-              placeholder="Enter a guess" value={draft} aria-describedby="five-error" aria-invalid={Boolean(error)}
-              onChange={(event) => {
-                setDraft(event.target.value.toLowerCase().replace(/[^a-z]/g, '').slice(0, WORD_LENGTH));
-                setError('');
-              }} />
-            <button type="submit" className="button button-primary">Guess</button>
-          </form>
           <p className="five-error" id="five-error" role="status">{error}</p>
           <div className="five-keyboard" role="group" aria-label="On-screen keyboard">
             {['qwertyuiop', 'asdfghjkl', 'zxcvbnm'].map((keyboardRow, index) => (
@@ -135,14 +153,15 @@ function FiveLettersGame({ puzzle, dictionary }) {
                 {[...keyboardRow].map((letter) => {
                   const mark = keyboardMarks[letter];
                   const label = mark ? `${letter.toUpperCase()}, ${markLabels[mark]}` : letter.toUpperCase();
-                  return <button key={letter} type="button" data-mark={mark} aria-label={label} onClick={() => pressKey(letter)}>
+                  return <button key={letter} type="button" data-mark={mark} aria-label={label} onClick={(event) => tapKey(event, letter)}>
                     {letter}{mark && <span className="five-mark-symbol" aria-hidden="true">{markSymbols[mark]}</span>}
                   </button>;
                 })}
-                {index === 2 && <button type="button" className="five-backspace" aria-label="Delete last letter" onClick={() => pressKey('backspace')}>Delete</button>}
+                {index === 2 && <button type="button" className="five-backspace" aria-label="Delete last letter" onClick={(event) => tapKey(event, 'Backspace')}>Delete</button>}
               </div>
             ))}
           </div>
+          <button type="button" className="button button-primary five-submit" onClick={submit}>Guess</button>
         </>
       )}
       <div className="five-tools"><button className="text-button" type="button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button></div>

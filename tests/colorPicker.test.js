@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { beforeEach, test } from 'node:test';
 import {
-  colorAccuracy, colorStatistics, dailyColor, hexToRgb, loadColorHistory, loadColorView,
-  rgbFromWheel, rgbToHex, saveColorResult, saveColorView, wheelFromRgb,
+  colorAccuracy, colorStatistics, colorViewPhase, dailyColor, hexToRgb, loadColorHistory, loadColorView,
+  resetColorGame, rgbToHex, saveColorResult, saveColorView,
 } from '../src/utils/colorPicker.js';
 import { centralDate } from '../src/utils/centralDate.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
@@ -13,6 +13,7 @@ beforeEach(() => {
   globalThis.localStorage = {
     getItem: (key) => data.get(key) ?? null,
     setItem: (key, value) => data.set(key, value),
+    removeItem: (key) => data.delete(key),
   };
 });
 
@@ -25,15 +26,10 @@ test('the daily seed is stable and changes at Central midnight in winter and sum
   assert.throws(() => dailyColor('2026-02-30'), /valid YYYY-MM-DD/);
 });
 
-test('RGB and hex conversion is exact and wheel selection agrees with primary colors', () => {
+test('RGB and hex conversion is exact', () => {
   assert.equal(rgbToHex([0, 136, 255]), '#0088FF');
   assert.deepEqual(hexToRgb('  #6188a8 '), [97, 136, 168]);
   assert.equal(hexToRgb('#abc'), null);
-  for (const [hue, rgb] of [[0, [255, 0, 0]], [120, [0, 255, 0]], [240, [0, 0, 255]]]) {
-    assert.deepEqual(rgbFromWheel(hue, 1), rgb);
-    assert.deepEqual(wheelFromRgb(rgb), { hue, saturation: 1 });
-  }
-  assert.deepEqual(rgbFromWheel(90, 0), [128, 128, 128]);
 });
 
 test('accuracy measures normalized RGB distance with clear endpoints', () => {
@@ -42,14 +38,26 @@ test('accuracy measures normalized RGB distance with clear endpoints', () => {
   assert.equal(colorAccuracy([0, 0, 0], [255, 0, 0]), 42);
 });
 
-test('the memorization window cannot reopen after acknowledgement or expiry', () => {
+test('the memorization pause survives reload until two seconds have elapsed', () => {
   assert.equal(loadColorView('2026-12-18', 1_000), null);
   assert.equal(saveColorView('2026-12-18', 9_000), true);
   assert.equal(loadColorView('2026-12-18', 2_000), 9_000);
-  assert.equal(loadColorView('2026-12-18', 9_001), 0);
+  assert.equal(colorViewPhase(loadColorView('2026-12-18', 9_001), 9_001), 'pause');
+  assert.equal(loadColorView('2026-12-18', 11_000), 0);
   assert.equal(saveColorView('2026-12-18', 0), true);
   assert.equal(loadColorView('2026-12-18', 2_000), 0);
   assert.equal(loadColorView('2026-12-19', 2_000), null);
+});
+
+test('restarting clears only today’s view and score and lets a new score replace it', () => {
+  const today = dailyColor('2026-12-18');
+  const previous = saveColorResult(dailyColor('2026-12-17'), [0, 0, 0]).result;
+  saveColorView(today.date, 9_000);
+  saveColorResult(today, today.rgb);
+  assert.equal(resetColorGame(today.date), true);
+  assert.equal(loadColorView(today.date), null);
+  assert.deepEqual(loadColorHistory(), [previous]);
+  assert.notEqual(saveColorResult(today, [0, 0, 0]).result.score, 100);
 });
 
 test('history keeps one score per date and leaves Trivia results intact', () => {
@@ -70,5 +78,5 @@ test('history keeps one score per date and leaves Trivia results intact', () => 
 
 test('Color Picker has a bookmarkable hash route', () => {
   assert.equal(routeFromHash('#/color-picker?source=nav'), 'color-picker');
-  assert.equal(titleForRoute('color-picker'), 'Color Picker — Third Time');
+  assert.equal(titleForRoute('color-picker'), "Color Picker — 3 o'Clock");
 });

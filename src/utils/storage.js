@@ -1,4 +1,5 @@
 import { createInitialState, isValidSavedState, legacyAttempts } from './gameState.js';
+import { readRenamedSave } from './renamedStorage.js';
 
 export const STATE_KEY = 'thriceTriviaState:v1';
 export const HISTORY_KEY = 'thriceTriviaHistory:v1';
@@ -31,9 +32,9 @@ export function saveHistory(state) {
   });
 }
 
-export function readScoreHistory(key) {
+export function readScoreHistory(key, previousKey) {
   try {
-    const history = JSON.parse(localStorage.getItem(key));
+    const history = JSON.parse(previousKey ? readRenamedSave(key, previousKey) : localStorage.getItem(key));
     if (history && typeof history === 'object' && !Array.isArray(history)) return history;
   } catch {
     // Treat unreadable history as empty.

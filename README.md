@@ -1,4 +1,4 @@
-# Third Time — daily games
+# 3 o'Clock — daily games
 
 A static React + Vite site with six daily games: Trivia, Middle Word, Five Letters, Daily Tens, Crossword, and Color Picker. GitHub Actions imports the source-backed games and deploys the site automatically. Five Letters and Color Picker select their challenges by Central date. Every game runs without a gameplay backend, database, account, or API key.
 
@@ -62,9 +62,9 @@ See `ingestion/example_quiz.json` for a complete example.
 
 ## Middle Word
 
-Open `#/middle-word` or use the shared navigation bar. The browser title changes to **Middle Word — Third Time**, while the site brand remains **third time.** Hash routes keep both pages bookmarkable and compatible with project-hosted GitHub Pages.
+Open `#/middle-word` or use the shared navigation bar. The browser title is **Middle Word — 3 o'Clock**. Hash routes keep both pages bookmarkable on GitHub Pages.
 
-Each daily puzzle ships a strictly sorted 20,001-word window: the target at index 10,000 and exactly 10,000 dictionary entries on each side. A listed guess strictly inside the active bounds uses one of ten turns. A miss reports whether it sorts before or after the target, shows the exact list distance, and replaces that boundary. Missing, repeated, and out-of-window words do not use a turn. Progress is stored under `thirdTimeMiddleWordState:v1` and is reconstructed from accepted words rather than trusting saved indexes.
+Each daily puzzle ships a strictly sorted 20,001-word window: the target at index 10,000 and exactly 10,000 dictionary entries on each side. A listed guess strictly inside the active bounds uses one of ten turns. A miss reports whether it sorts before or after the target, shows the exact list distance, and replaces that boundary. Missing, repeated, and out-of-window words do not use a turn. Progress is stored under `3-oclock:middle-word:v1` and reconstructed from accepted words.
 
 `public/data/middle-word.json` is generated from one daily target published by [Middle Word by PZL Games](https://pzlgames.com/games/middleword/) and a pinned [Wordnik open word list](https://github.com/wordnik/wordlist). This is an independent implementation with its own dictionary ranks and starting bounds; it does not reproduce PZL Games' private/full lexicon. Wordnik's MIT notice is deployed at `public/data/WORDNIK-WORDLIST-LICENSE.txt`.
 
@@ -78,11 +78,11 @@ Open `#/five-letters` to guess the daily five-letter word in six tries. Each let
 
 The shipped `public/data/five-letter-words.txt` uses the same pinned MIT-licensed Wordnik source as Middle Word. Run `node ingestion/build-five-letter-list.js` to regenerate it. Regular site builds use the checked-in list.
 
-Five Letters uses the same confirmed **Restart Game** pattern as Trivia and the other saved games. Green means right spot, yellow means different spot, and gray means absent. Symbols repeat those statuses on the board and keyboard. Keyboard keys retain the strongest status earned for each letter.
+Type or tap letters directly into the Five Letters tiles. Backspace deletes the last letter, Enter submits, and extra letters are ignored once the row is full. Green means right spot, yellow means different spot, and gray means absent. Symbols repeat those statuses on the board and keyboard. Keys retain the strongest status earned for each letter.
 
 ## Color Picker
 
-Open `#/color-picker` to memorize the daily color. The default viewing time is eight seconds. Set a duration from 1 to 60 seconds or move to the guess early. The target disappears while you edit your guess with the wheel, RGB sliders, numeric RGB fields, or hex input. Submit once to compare both swatches and see a score from 0 to 100. The score is the inverse of RGB distance, scaled against the largest possible distance in the RGB cube.
+Open `#/color-picker` to memorize the daily color. The default viewing time is eight seconds. Set a duration from 1 to 60 seconds or acknowledge the color early. Once the swatch disappears, two seconds pass before the RGB sliders and numeric fields appear. Submit to compare both swatches and see a score from 0 to 100. Restart clears today’s attempt and score. The score is the inverse of RGB distance, scaled against the largest possible distance in the RGB cube.
 
 The workflow writes the current color to `public/data/color-picker.json` with `npm run update:color-picker`. The app uses the same date seed, so it can open the next challenge at midnight Central even if deployment is delayed. Color Picker uses the shared local score history format with its own storage key. The game displays completed days, average score, and best score.
 
@@ -94,7 +94,7 @@ Open `#/daily-tens` to find the ten ranked answers with at most five misses. The
 
 Open `#/crossword` to play the reconstructed daily grid. The scheduled collector reads the ordered Across and Down clue/answer lists from [WordFinder's NYT Mini answers page](https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/), verifies the published date, reconstructs the rectangle, assigns normal crossword numbers, validates every run against the grid, and writes `public/data/crossword.json`. The browser never scrapes the third-party page; gameplay only reads the checked-in static JSON.
 
-The grid and clues stay obscured until you press **Start Game**. The stopwatch measures elapsed time from that click through the final correct letter, including time away from the page. The grid and timestamps save together in this browser. Typing over an existing letter replaces it. Click a clue or press Space at an intersection to change direction, use arrow keys to move, and press Backspace to clear a square. **Restart Game** clears the grid and returns to the start screen with the stopwatch reset. The grid supports rectangular puzzles of 5x5 or larger.
+The grid and clues stay obscured until you press **Start Game**. The stopwatch measures elapsed time from that click through the final correct letter, including time away from the page. The grid and timestamps save together in this browser. Typing skips filled squares in the active clue. Clear an existing letter with Backspace before changing it. Click a clue or press Space at an intersection to change direction and use arrow keys to move. **Restart Game** clears the grid and resets the stopwatch. The grid supports rectangular puzzles of 5x5 or larger.
 
 ### How grid reconstruction works
 
@@ -172,11 +172,13 @@ On Windows, use `py` in place of `python` when that is your launcher. Python is 
 
 - `thriceTriviaState:v1`: the active quiz date, round/clue indexes, score, round results, guess/pass records, completion flags, feedback, and completion timestamp. Older saves are migrated without changing scores or inventing past guesses.
 - `thriceTriviaHistory:v1`: results indexed by quiz date, each containing `score`, `maxScore`, and `completedAt`.
-- `thirdTimeMiddleWordState:v1`: the active word-puzzle date, accepted guess words, and completion time. Bounds, directions, distances, and outcome are rebuilt from the validated daily dictionary window.
-- `third-time:daily-tens:v1:YYYY-MM-DD`: the dated Daily Tens guesses; found ranks and misses are reconstructed from validated answers.
-- `third-time:crossword:v1:YYYY-MM-DD` stores the dated letter matrix and stopwatch timestamps. Older saves retain their letters and can start the timer when resumed.
+- `3-oclock:middle-word:v1` stores the active word-puzzle date, accepted guesses, and completion time.
+- `3-oclock:daily-tens:v1:YYYY-MM-DD` stores dated guesses. Found ranks and misses are reconstructed from validated answers.
+- `3-oclock:crossword:v1:YYYY-MM-DD` stores the dated letter matrix and stopwatch timestamps. Older saves retain their letters and can start the timer when resumed.
 
 Saved state is validated before restoration. Incorrect dates, impossible indexes/scores, and malformed saves are discarded. Browser storage failures are nonfatal and display an in-game notice. Replaying removes today's history entry after confirmation; completing the replay writes the replacement. History is local to the browser/origin, does not synchronize between devices, and can be lost when browser data is cleared.
+
+The rebrand migrates existing browser saves when each game is opened.
 
 ## GitHub Pages deployment
 
@@ -186,7 +188,7 @@ Saved state is validated before restoration. Incorrect dates, impossible indexes
    ```sh
    git init -b main
    git add .
-   git commit -m "Build Third Time daily trivia"
+   git commit -m "Build 3 o'Clock daily trivia"
    git remote add origin https://github.com/USERNAME/REPOSITORY_NAME.git
    git push -u origin main
    ```

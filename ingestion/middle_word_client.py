@@ -33,7 +33,7 @@ WORDLIST_PROJECT_URL = "https://github.com/wordnik/wordlist"
 WORDLIST_NAME = "Wordnik Open Word List"
 WORD_RANGE = 10_000
 
-USER_AGENT = "ThirdTimeMiddleWordImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
+USER_AGENT = "3OClockMiddleWordImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
 MAX_PAGE_BYTES = 1_000_000
 MAX_DAILY_BYTES = 500_000
 MAX_WORDLIST_BYTES = 5_000_000

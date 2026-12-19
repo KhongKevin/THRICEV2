@@ -142,7 +142,7 @@ export default function MiddleWordGame({ puzzle }) {
           <div className="game-bottom"><span>Shorter words sort before longer words with the same beginning.</span><button className="text-button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button></div>
         </>
       )}
-      <p className="middle-credit">Independent game; not affiliated with PZL Games. Today’s target comes from <a href={puzzle.source.url} target="_blank" rel="noreferrer">Middle Word by PZL Games</a>; distances use Third Time’s pinned open dictionary.</p>
+      <p className="middle-credit">Independent game; not affiliated with PZL Games. Today’s target comes from <a href={puzzle.source.url} target="_blank" rel="noreferrer">Middle Word by PZL Games</a>. Distances use the pinned open dictionary from 3 o'Clock.</p>
       {confirmRestart && <Modal title="Start this word again?" onClose={() => setConfirmRestart(false)}><p>This clears today’s guesses and returns to the introduction.</p><div className="modal-actions"><button className="button button-outline" autoFocus onClick={() => setConfirmRestart(false)}>Keep playing</button><button className="button button-primary" onClick={restart}>Erase & restart</button></div></Modal>}
     </>
   );

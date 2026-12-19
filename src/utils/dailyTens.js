@@ -1,4 +1,6 @@
 import { levenshteinDistance, normalizeAnswer } from './answerMatcher.js';
+import { BRAND_NAME } from './brand.js';
+import { clearRenamedSave, readRenamedSave } from './renamedStorage.js';
 
 export const ANSWER_COUNT = 10;
 export const MISS_LIMIT = 5;
@@ -143,12 +145,13 @@ export function restoreDailyTensGame(saved, puzzle) {
 }
 
 function saveKey(date) {
-  return `third-time:daily-tens:v1:${date}`;
+  return '3-oclock:daily-tens:v1:' + date;
 }
+const previousSaveKey = (date) => 'third-time:daily-tens:v1:' + date;
 
 export function loadDailyTensGame(puzzle) {
   try {
-    return restoreDailyTensGame(JSON.parse(localStorage.getItem(saveKey(puzzle.date))), puzzle);
+    return restoreDailyTensGame(JSON.parse(readRenamedSave(saveKey(puzzle.date), previousSaveKey(puzzle.date))), puzzle);
   } catch {
     return newDailyTensGame();
   }
@@ -165,7 +168,7 @@ export function saveDailyTensGame(puzzle, state) {
 
 export function clearDailyTensGame(puzzle) {
   try {
-    localStorage.removeItem(saveKey(puzzle.date));
+    clearRenamedSave(saveKey(puzzle.date), previousSaveKey(puzzle.date));
     return true;
   } catch {
     return false;
@@ -175,7 +178,7 @@ export function clearDailyTensGame(puzzle) {
 export function shareDailyTensResult(puzzle, state, url) {
   const tiles = puzzle.answers.map((_, index) => state.found.includes(index) ? '🟩' : '⬜');
   return [
-    `Third Time Daily Tens · ${puzzle.date} · ${state.found.length}/${ANSWER_COUNT}`,
+    `${BRAND_NAME} Daily Tens · ${puzzle.date} · ${state.found.length}/${ANSWER_COUNT}`,
     tiles.slice(0, 5).join(''),
     tiles.slice(5).join(''),
     url,

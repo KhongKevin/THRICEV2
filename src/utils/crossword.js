@@ -1,4 +1,7 @@
-export const CROSSWORD_SAVE_PREFIX = 'third-time:crossword:v1:';
+import { clearRenamedSave, readRenamedSave } from './renamedStorage.js';
+
+export const CROSSWORD_SAVE_PREFIX = '3-oclock:crossword:v1:';
+const previousSaveKey = (date) => 'third-time:crossword:v1:' + date;
 
 const isIsoDate = (value) => {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value ?? '')) return false;
@@ -15,6 +18,14 @@ export function entryCells(entry) {
     row: entry.row + (entry.direction === 'down' ? offset : 0),
     column: entry.column + (entry.direction === 'across' ? offset : 0),
   }));
+}
+
+export function nextEmptyCrosswordCell(entry, values, row, column, includeCurrent = false) {
+  const cells = entryCells(entry);
+  const start = cells.findIndex((cell) => cell.row === row && cell.column === column);
+  if (start === -1) return undefined;
+  return cells.slice(start + Number(!includeCurrent))
+    .find((cell) => values[cell.row][cell.column] === '');
 }
 
 export function validateCrosswordPuzzle(puzzle) {
@@ -95,7 +106,7 @@ function saveKey(date) {
 
 export function loadCrosswordGame(puzzle) {
   try {
-    return restoreCrosswordGame(JSON.parse(localStorage.getItem(saveKey(puzzle.date))), puzzle);
+    return restoreCrosswordGame(JSON.parse(readRenamedSave(saveKey(puzzle.date), previousSaveKey(puzzle.date))), puzzle);
   } catch {
     return newCrosswordGame(puzzle);
   }
@@ -112,7 +123,7 @@ export function saveCrosswordGame(puzzle, attempt) {
 
 export function clearCrosswordGame(puzzle) {
   try {
-    localStorage.removeItem(saveKey(puzzle.date));
+    clearRenamedSave(saveKey(puzzle.date), previousSaveKey(puzzle.date));
     return true;
   } catch {
     return false;

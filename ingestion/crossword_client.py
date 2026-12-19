@@ -19,7 +19,7 @@ from .validate_crossword import validate
 SOURCE_URL = "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/"
 ROBOTS_URL = "https://wordfinder.yourdictionary.com/robots.txt"
 SOURCE_ZONE = ZoneInfo("America/Chicago")
-USER_AGENT = "ThirdTimeCrosswordImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
+USER_AGENT = "3OClockCrosswordImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
 MAX_RESPONSE_BYTES = 750_000
 
 

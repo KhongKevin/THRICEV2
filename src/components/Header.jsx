@@ -1,11 +1,12 @@
 import Icon from './Icon.jsx';
+import { BRAND_NAME } from '../utils/brand.js';
 
 export default function Header({ activeGame, onHelp }) {
   return (
     <header className="site-header">
-      <div className="brand" aria-label="Third Time">
+      <div className="brand" aria-label={BRAND_NAME}>
         <span className="brand-mark" aria-hidden="true"><i /><i /><i /></span>
-        <span>third time<span className="brand-dot">.</span></span>
+        <span>{BRAND_NAME}</span>
       </div>
       <div className="header-actions">
         <nav className="game-nav" aria-label="Games">

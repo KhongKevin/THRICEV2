@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { ANSWERS, clearFiveLettersGame, dailyPuzzle, fiveLetterFeedback, GUESS_LIMIT, restoreGuesses, SAVE_KEY, scoreGuess } from '../src/utils/fiveLetters.js';
+import { ANSWERS, clearFiveLettersGame, dailyPuzzle, editFiveLetterDraft, fiveLetterFeedback,
+  GUESS_LIMIT, readFiveLettersSave, restoreGuesses, SAVE_KEY, scoreGuess } from '../src/utils/fiveLetters.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
 
 test('duplicate letters consume only the answer occurrences left after exact matches', () => {
@@ -54,7 +55,28 @@ test('saved progress restores for the same date and filters impossible games', (
 
 test('Five Letters has a shareable route and its own browser title', () => {
   assert.equal(routeFromHash('#/five-letters'), 'five-letters');
-  assert.equal(titleForRoute('five-letters'), 'Five Letters — Third Time');
+  assert.equal(titleForRoute('five-letters'), "Five Letters — 3 o'Clock");
+});
+
+test('tile typing accepts letters, ignores overflow, and deletes the last tile', () => {
+  assert.equal([...'ApPlEx'].reduce(editFiveLetterDraft, ''), 'apple');
+  assert.equal(editFiveLetterDraft('apple', 'Backspace'), 'appl');
+  assert.equal(editFiveLetterDraft('', 'Backspace'), '');
+  assert.equal(editFiveLetterDraft('appl', '1'), 'appl');
+});
+
+test('pre-rename Five Letters progress moves to the new key', () => {
+  const previousKey = 'third-time:five-letters:v1';
+  const saved = { date: '2026-12-14', guesses: ['apple'] };
+  const data = new Map([[previousKey, JSON.stringify(saved)]]);
+  globalThis.localStorage = {
+    getItem: (key) => data.get(key) ?? null,
+    setItem: (key, value) => data.set(key, value),
+    removeItem: (key) => data.delete(key),
+  };
+  assert.deepEqual(readFiveLettersSave(), saved);
+  assert.equal(data.has(previousKey), false);
+  assert.equal(data.get(SAVE_KEY), JSON.stringify(saved));
 });
 
 test('Five Letters reset clears its saved attempt', () => {

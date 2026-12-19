@@ -1,10 +1,14 @@
 import { centralDate } from './centralDate.js';
 import { readScoreHistory, saveScoreHistory } from './storage.js';
+import { clearRenamedSave, readRenamedSave } from './renamedStorage.js';
 
-export const COLOR_HISTORY_KEY = 'thirdTimeColorHistory:v1';
-const VIEW_KEY = 'thirdTimeColorView:v1';
+export const COLOR_HISTORY_KEY = '3-oclock:color-history:v1';
+const VIEW_KEY = '3-oclock:color-view:v1';
+const PREVIOUS_HISTORY_KEY = 'thirdTimeColorHistory:v1';
+const PREVIOUS_VIEW_KEY = 'thirdTimeColorView:v1';
 export const DEFAULT_GUESS = [128, 128, 128];
 export const DEFAULT_DURATION = 8;
+export const COLOR_PAUSE_MS = 2_000;
 
 export function rgbToHex(rgb) {
   return '#' + rgb.map((value) => value.toString(16).padStart(2, '0')).join('').toUpperCase();
@@ -36,33 +40,18 @@ export function colorAccuracy(target, guess) {
   return Math.round(100 * (1 - distance / Math.hypot(255, 255, 255)));
 }
 
-export function rgbFromWheel(hue, saturation) {
-  const sector = (((hue % 360) + 360) % 360) / 60;
-  const x = 1 - Math.abs(sector % 2 - 1);
-  const channels = [[1, x, 0], [x, 1, 0], [0, 1, x], [0, x, 1], [x, 0, 1], [1, 0, x]];
-  return channels[Math.floor(sector)].map((channel) => Math.round(255 * (0.5 + (channel - 0.5) * saturation)));
-}
-
-export function wheelFromRgb([r, g, b]) {
-  const max = Math.max(r, g, b);
-  const min = Math.min(r, g, b);
-  const delta = max - min;
-  if (!delta) return { hue: 0, saturation: 0 };
-  let sector;
-  if (max === r) sector = (g - b) / delta;
-  else if (max === g) sector = (b - r) / delta + 2;
-  else sector = (r - g) / delta + 4;
-  return {
-    hue: Math.round(((sector * 60 + 360) % 360)) % 360,
-    saturation: delta / (255 - Math.abs(max + min - 255)),
-  };
+export function colorViewPhase(deadline, now) {
+  if (deadline === null) return 'start';
+  if (deadline > now) return 'view';
+  if (deadline > 0 && deadline + COLOR_PAUSE_MS > now) return 'pause';
+  return 'guess';
 }
 
 export function loadColorView(date, now = Date.now()) {
   try {
-    const view = JSON.parse(localStorage.getItem(VIEW_KEY));
+    const view = JSON.parse(readRenamedSave(VIEW_KEY, PREVIOUS_VIEW_KEY));
     if (view?.date === date && Number.isFinite(view.deadline) && view.deadline >= 0) {
-      return view.deadline > now ? view.deadline : 0;
+      return colorViewPhase(view.deadline, now) === 'guess' ? 0 : view.deadline;
     }
   } catch {
     // A missing or malformed view leaves the game ready to start.
@@ -80,7 +69,7 @@ export function saveColorView(date, deadline) {
 }
 
 export function loadColorHistory() {
-  const history = readScoreHistory(COLOR_HISTORY_KEY);
+  const history = readScoreHistory(COLOR_HISTORY_KEY, PREVIOUS_HISTORY_KEY);
   return Object.entries(history).flatMap(([date, result]) => {
     const guess = typeof result?.guess === 'string' ? hexToRgb(result.guess) : null;
     if (!guess || !Number.isFinite(Date.parse(result.completedAt))) return [];
@@ -99,6 +88,24 @@ export function saveColorResult(puzzle, guess, completedAt = new Date().toISOStr
   const result = { date: puzzle.date, guess: rgbToHex(guess),
     score: colorAccuracy(puzzle.rgb, guess), maxScore: 100, completedAt };
   return { result, saved: saveScoreHistory(COLOR_HISTORY_KEY, puzzle.date, result) };
+}
+
+export function resetColorGame(date) {
+  try {
+    const view = JSON.parse(readRenamedSave(VIEW_KEY, PREVIOUS_VIEW_KEY));
+    if (view?.date === date) clearRenamedSave(VIEW_KEY, PREVIOUS_VIEW_KEY);
+  } catch {
+    // If the view cannot be read, clearing it also handles a malformed save.
+    try { clearRenamedSave(VIEW_KEY, PREVIOUS_VIEW_KEY); } catch { return false; }
+  }
+  try {
+    const history = readScoreHistory(COLOR_HISTORY_KEY, PREVIOUS_HISTORY_KEY);
+    delete history[date];
+    localStorage.setItem(COLOR_HISTORY_KEY, JSON.stringify(history));
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export function colorStatistics(history) {

@@ -26,9 +26,8 @@
   .five-card [data-mark="absent"], .modal .five-legend [data-mark="absent"] { background: #4b525a; border-color: #30363c; }
 }
 .five-card > .five-status { margin: 7px 0 10px; text-align: center; color: var(--muted); font-size: 0.875rem; }
-.five-form { display: flex; gap: 8px; }
-.five-form input { flex: 1; min-width: 0; min-height: 44px; padding: 6px 10px; border: 1px solid #a59dae; border-radius: 6px; background: #fffefb; color: var(--ink); font: inherit; }
-.five-form button { min-height: 44px; }
+.five-grid:focus-visible { outline: 2px solid #709e6d; outline-offset: 4px; }
+.five-submit { display: flex; min-height: 44px; margin: 10px auto 0; }
 .five-card > .five-error { min-height: 1.35em; margin: 3px 0 5px; color: #8b3231; font-size: 0.875rem; }
 .five-keyboard { display: grid; gap: 5px; }
 .five-keyboard > div { display: flex; justify-content: center; gap: 4px; }

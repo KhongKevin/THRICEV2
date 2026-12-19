@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { loadCrosswordPuzzle } from '../services/crosswordService.js';
 import {
   clearCrosswordGame, crosswordProgress, entryCells, formatCrosswordTime,
-  loadCrosswordGame, newCrosswordGame, saveCrosswordGame, setCrosswordLetter,
+  loadCrosswordGame, newCrosswordGame, nextEmptyCrosswordCell, saveCrosswordGame, setCrosswordLetter,
 } from '../utils/crossword.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
@@ -15,7 +15,7 @@ const dateFormat = new Intl.DateTimeFormat('en-US', {
 export function CrosswordRules() {
   return <>
     <p>Fill every white square from the Across and Down clues. Intersecting answers share their letters.</p>
-    <p>Select a clue to change direction. Arrow keys move around the grid. Type over a letter to replace it, or press Backspace to clear it.</p>
+    <p>Select a clue to change direction. Typing skips filled squares in that clue. To change an existing letter, select it and press Backspace first.</p>
     <p>The stopwatch starts when you press Start Game and stops when you solve the puzzle. Your grid and time save in this browser.</p>
   </>;
 }
@@ -97,13 +97,14 @@ function CrosswordGame({ puzzle }) {
 
   function enterLetter(row, column, letter) {
     if (waitingToStart || progress.solved) return;
+    const target = letter ? nextEmptyCrosswordCell(active, values, row, column, true) : { row, column };
+    if (!target) return;
     setChecked(false);
     const now = Date.now();
-    setAttempt((previous) => setCrosswordLetter(puzzle, previous, row, column, letter, now));
+    setAttempt((previous) => setCrosswordLetter(puzzle, previous, target.row, target.column, letter, now));
     if (!letter) return;
-    const cells = entryCells(active);
-    const index = cells.findIndex((cell) => cell.row === row && cell.column === column);
-    if (index !== -1 && cells[index + 1]) focusCell(cells[index + 1].row, cells[index + 1].column);
+    const next = nextEmptyCrosswordCell(active, values, target.row, target.column) ?? target;
+    focusCell(next.row, next.column);
   }
 
   function keyDown(event, row, column) {

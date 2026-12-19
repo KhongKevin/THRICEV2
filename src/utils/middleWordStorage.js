@@ -1,10 +1,12 @@
 import { createMiddleWordState, restoreMiddleWordState } from './middleWord.js';
+import { clearRenamedSave, readRenamedSave } from './renamedStorage.js';
 
-export const MIDDLE_WORD_STATE_KEY = 'thirdTimeMiddleWordState:v1';
+export const MIDDLE_WORD_STATE_KEY = '3-oclock:middle-word:v1';
+const PREVIOUS_STATE_KEY = 'thirdTimeMiddleWordState:v1';
 
 export function loadMiddleWordGame(puzzle) {
   try {
-    const saved = JSON.parse(localStorage.getItem(MIDDLE_WORD_STATE_KEY));
+    const saved = JSON.parse(readRenamedSave(MIDDLE_WORD_STATE_KEY, PREVIOUS_STATE_KEY));
     const state = restoreMiddleWordState(saved, puzzle);
     if (!state.gameStarted) localStorage.removeItem(MIDDLE_WORD_STATE_KEY);
     return state;
@@ -32,7 +34,7 @@ export function saveMiddleWordGame(state) {
 
 export function clearMiddleWordGame() {
   try {
-    localStorage.removeItem(MIDDLE_WORD_STATE_KEY);
+    clearRenamedSave(MIDDLE_WORD_STATE_KEY, PREVIOUS_STATE_KEY);
     return true;
   } catch {
     return false;

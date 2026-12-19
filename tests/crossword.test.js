@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { beforeEach, test } from 'node:test';
 import {
   clearCrosswordGame, crosswordProgress, emptyCrosswordValues, entryCells,
-  formatCrosswordTime, loadCrosswordGame, newCrosswordGame, restoreCrosswordGame,
+  formatCrosswordTime, loadCrosswordGame, newCrosswordGame, nextEmptyCrosswordCell, restoreCrosswordGame,
   saveCrosswordGame, setCrosswordLetter, validateCrosswordPuzzle,
 } from '../src/utils/crossword.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
@@ -105,5 +105,16 @@ test('a filled square is replaced and solving freezes the time of the final edit
 
 test('crossword route is bookmarkable and has its own title', () => {
   assert.equal(routeFromHash('#/crossword'), 'crossword');
-  assert.equal(titleForRoute('crossword'), 'Crossword — Third Time');
+  assert.equal(titleForRoute('crossword'), "Crossword — 3 o'Clock");
+});
+
+test('typing skips filled crossings within the current clue', () => {
+  const values = emptyCrosswordValues(puzzle);
+  const across = puzzle.across[0];
+  values[0][2] = 'B';
+  values[0][3] = 'C';
+  assert.deepEqual(nextEmptyCrosswordCell(across, values, 0, 1), { row: 0, column: 4 });
+  assert.deepEqual(nextEmptyCrosswordCell(across, values, 0, 2, true), { row: 0, column: 4 });
+  assert.equal(nextEmptyCrosswordCell(across, values, 0, 5), undefined);
+  assert.equal(nextEmptyCrosswordCell(across, values, 1, 0, true), undefined);
 });

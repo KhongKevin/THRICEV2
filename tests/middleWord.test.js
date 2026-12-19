@@ -59,8 +59,8 @@ test('hash routes stay bookmarkable on GitHub Pages and unknown routes fall back
   assert.equal(routeFromHash('#/middle-word?from=nav'), 'middle-word');
   assert.equal(routeFromHash(''), 'trivia');
   assert.equal(routeFromHash('#/not-a-game'), 'trivia');
-  assert.equal(titleForRoute('middle-word'), 'Middle Word — Third Time');
-  assert.equal(titleForRoute('trivia'), 'Third Time — Daily Trivia');
+  assert.equal(titleForRoute('middle-word'), "Middle Word — 3 o'Clock");
+  assert.equal(titleForRoute('trivia'), "3 o'Clock — Daily Trivia");
 });
 
 test('puzzle validation enforces an exact sorted window centered on the target', () => {

@@ -1,8 +1,20 @@
 import { centralDate } from './centralDate.js';
+import { clearRenamedSave, readRenamedSave } from './renamedStorage.js';
 
 export const WORD_LENGTH = 5;
 export const GUESS_LIMIT = 6;
-export const SAVE_KEY = 'third-time:five-letters:v1';
+export const SAVE_KEY = '3-oclock:five-letters:v1';
+const PREVIOUS_SAVE_KEY = 'third-time:five-letters:v1';
+
+export function readFiveLettersSave() {
+  return JSON.parse(readRenamedSave(SAVE_KEY, PREVIOUS_SAVE_KEY));
+}
+
+export function editFiveLetterDraft(draft, key) {
+  if (key === 'Backspace') return draft.slice(0, -1);
+  if (draft.length >= WORD_LENGTH || !/^[a-z]$/i.test(key)) return draft;
+  return draft + key.toLowerCase();
+}
 
 // Keep this rotation stable so a date has the same answer for every player.
 export const ANSWERS = `maple orbit braid frost coral peach flute cabin ivory shale
@@ -88,7 +100,7 @@ export function fiveLetterFeedback(guesses, answer) {
 
 export function clearFiveLettersGame() {
   try {
-    localStorage.removeItem(SAVE_KEY);
+    clearRenamedSave(SAVE_KEY, PREVIOUS_SAVE_KEY);
     return true;
   } catch {
     return false;

@@ -1,3 +1,5 @@
+import { BRAND_NAME } from './brand.js';
+
 export function routeFromHash(hash) {
   const value = String(hash || '').replace(/^#\/?/, '').split(/[?&]/, 1)[0].toLowerCase();
   if (value === 'middle-word') return 'middle-word';
@@ -9,9 +11,9 @@ export function routeFromHash(hash) {
 }
 
 export function titleForRoute(route) {
-  if (route === 'daily-tens') return 'Daily Tens — Third Time';
-  if (route === 'five-letters') return 'Five Letters — Third Time';
-  if (route === 'crossword') return 'Crossword — Third Time';
-  if (route === 'color-picker') return 'Color Picker — Third Time';
-  return route === 'middle-word' ? 'Middle Word — Third Time' : 'Third Time — Daily Trivia';
+  const names = {
+    'daily-tens': 'Daily Tens', 'five-letters': 'Five Letters', crossword: 'Crossword',
+    'color-picker': 'Color Picker', 'middle-word': 'Middle Word',
+  };
+  return Object.hasOwn(names, route) ? names[route] + ' — ' + BRAND_NAME : BRAND_NAME + ' — Daily Trivia';
 }

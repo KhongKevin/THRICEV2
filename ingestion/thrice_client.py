@@ -19,7 +19,7 @@ from .validate_quiz import validate
 
 SOURCE_URL = "https://thrice.geekswhodrink.com/"
 SOURCE_ZONE = ZoneInfo("America/New_York")
-USER_AGENT = "ThirdTimeQuizImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
+USER_AGENT = "3OClockQuizImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
 MAX_RESPONSE_BYTES = 2_000_000
 
 

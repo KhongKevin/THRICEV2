@@ -20,7 +20,7 @@ ROBOTS_URL = "https://dailytens.com/robots.txt"
 API_ORIGIN = "https://dt-api-a2d3dugtg8d6b5cu.centralus-01.azurewebsites.net"
 SOURCE_ZONE = ZoneInfo("America/Chicago")
 SOURCE_NAME = "Daily Tens"
-USER_AGENT = "ThirdTimeDailyTensImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
+USER_AGENT = "3OClockDailyTensImporter/1.0 (+https://github.com/KhongKevin/THRICEV2)"
 MAX_RESPONSE_BYTES = 64_000
 MAX_LIST_BYTES = 1_000_000
 

@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { centralDate } from '../utils/centralDate.js';
 import {
-  colorStatistics, dailyColor, DEFAULT_DURATION, DEFAULT_GUESS, hexToRgb,
-  loadColorHistory, loadColorView, rgbFromWheel, rgbToHex, saveColorResult,
-  saveColorView, wheelFromRgb,
+  COLOR_PAUSE_MS, colorStatistics, colorViewPhase, dailyColor, DEFAULT_DURATION, DEFAULT_GUESS,
+  hexToRgb, loadColorHistory, loadColorView, resetColorGame, rgbToHex, saveColorResult, saveColorView,
 } from '../utils/colorPicker.js';
 import Icon from './Icon.jsx';
+import Modal from './Modal.jsx';
 import './colorPicker.css';
 
 const dateFormat = new Intl.DateTimeFormat('en-US', {
@@ -15,62 +15,23 @@ const channels = ['Red', 'Green', 'Blue'];
 
 export function ColorPickerRules() {
   return <>
-    <p>Study the daily color, then recreate it from memory with the color wheel, RGB controls, or a hex code.</p>
-    <p>You get one scored guess each day. Your results and stats save in this browser.</p>
+    <p>Study the daily color, then recreate it from memory using red, green, and blue. There’s a short pause before the controls appear.</p>
+    <p>Your score saves in this browser. Restart to replay today’s color and replace your score.</p>
   </>;
 }
 
-function Swatch({ label, rgb }) {
+function Swatch({ label, rgb, showHex = true }) {
   const hex = rgbToHex(rgb);
   return <figure className="color-swatch">
     <div style={{ backgroundColor: hex }} aria-hidden="true" />
-    <figcaption>{label} <strong>{hex}</strong></figcaption>
+    <figcaption>{label}{showHex && <strong>{hex}</strong>}</figcaption>
   </figure>;
-}
-
-function ColorWheel({ rgb, onChange }) {
-  const { hue, saturation } = wheelFromRgb(rgb);
-  const angle = hue * Math.PI / 180;
-  const x = 50 + 50 * Math.sin(angle) * saturation;
-  const y = 50 - 50 * Math.cos(angle) * saturation;
-
-  function selectPoint(event) {
-    const bounds = event.currentTarget.getBoundingClientRect();
-    const dx = event.clientX - bounds.left - bounds.width / 2;
-    const dy = event.clientY - bounds.top - bounds.height / 2;
-    onChange(rgbFromWheel(Math.atan2(dx, -dy) * 180 / Math.PI, Math.min(1, Math.hypot(dx, dy) / (bounds.width / 2))));
-  }
-
-  return <div className="color-wheel-wrap">
-    <div className="color-wheel" aria-hidden="true"
-      onPointerDown={(event) => {
-        if (event.button !== 0) return;
-        event.currentTarget.setPointerCapture(event.pointerId);
-        selectPoint(event);
-      }}
-      onPointerMove={(event) => {
-        if (event.currentTarget.hasPointerCapture(event.pointerId)) selectPoint(event);
-      }}>
-      <span style={{ left: x + '%', top: y + '%' }} />
-    </div>
-    <label className="color-hue" htmlFor="color-hue">Wheel hue <strong>{hue}°</strong></label>
-    <input id="color-hue" type="range" min="0" max="359" value={hue}
-      onChange={(event) => onChange(rgbFromWheel(Number(event.target.value), saturation || 1))} />
-  </div>;
 }
 
 function GuessForm({ onGuess }) {
   const [rgb, setRgb] = useState(DEFAULT_GUESS);
-  const [hexDraft, setHexDraft] = useState(null);
   const [channelDraft, setChannelDraft] = useState(null);
-  const invalidHex = hexDraft !== null && !hexToRgb(hexDraft);
   const invalidChannel = channelDraft !== null && channelDraft.invalid;
-
-  function applyColor(value) {
-    setRgb(value);
-    setHexDraft(null);
-    setChannelDraft(null);
-  }
 
   function setChannel(index, value) {
     setRgb((previous) => previous.map((channel, i) => i === index ? value : channel));
@@ -80,17 +41,16 @@ function GuessForm({ onGuess }) {
     const value = input.value;
     const valid = !input.validity.badInput && /^\d{1,3}$/.test(value) && Number(value) <= 255;
     setChannelDraft({ index, value, invalid: !valid });
-    setHexDraft(null);
     if (valid) setChannel(index, Number(value));
   }
 
   return <form className="color-guess" onSubmit={(event) => {
     event.preventDefault();
-    if (!invalidHex && !invalidChannel) onGuess(rgb);
+    if (!invalidChannel) onGuess(rgb);
   }}>
     <h2 id="color-guess-title" tabIndex={-1}>Recreate the color</h2>
+    <Swatch label="Your guess" rgb={rgb} showHex={false} />
     <div className="color-controls">
-      <ColorWheel rgb={rgb} onChange={applyColor} />
       <div className="color-fields">
         {channels.map((name, index) => <div className="color-channel" key={name}>
           <label htmlFor={'color-slider-' + index}>{name}</label>
@@ -104,29 +64,13 @@ function GuessForm({ onGuess }) {
             type="range" min="0" max="255" value={rgb[index]}
             onChange={(event) => {
               setChannel(index, Number(event.target.value));
-              setHexDraft(null);
               setChannelDraft(null);
             }} />
         </div>)}
-        <label className="color-hex" htmlFor="color-hex">Hex
-          <input id="color-hex" type="text" value={hexDraft ?? rgbToHex(rgb)} maxLength={7}
-            spellCheck={false} autoComplete="off" aria-invalid={invalidHex || undefined}
-            onBlur={() => { if (!invalidHex) setHexDraft(null); }}
-            onChange={(event) => {
-              const draft = event.target.value;
-              setHexDraft(draft);
-              setChannelDraft(null);
-              const parsed = hexToRgb(draft);
-              if (parsed) setRgb(parsed);
-            }} />
-        </label>
       </div>
     </div>
-    {(invalidHex || invalidChannel) && <p className="color-error" role="status">
-      {invalidHex ? 'Enter a six-digit hex code, such as #6188A8.' : 'Enter a whole number from 0 to 255.'}
-    </p>}
-    <Swatch label="Your guess" rgb={rgb} />
-    <button className="button button-primary" disabled={invalidHex || invalidChannel}>Submit guess <Icon name="arrow" /></button>
+    {invalidChannel && <p className="color-error" role="status">Enter a whole number from 0 to 255.</p>}
+    <button className="button button-primary" disabled={invalidChannel}>Submit guess <Icon name="arrow" /></button>
   </form>;
 }
 
@@ -155,25 +99,29 @@ function ColorGame({ puzzle }) {
   const [duration, setDuration] = useState(String(DEFAULT_DURATION));
   const [now, setNow] = useState(Date.now);
   const [saved, setSaved] = useState(true);
+  const [confirmRestart, setConfirmRestart] = useState(false);
   const card = useRef(null);
   const focusOnTransition = useRef(false);
   const result = history.find((entry) => entry.date === puzzle.date);
-  const phase = result ? 'result' : deadline === null ? 'start' : deadline > now ? 'view' : 'guess';
-  const seconds = Math.max(0, Math.ceil((deadline - now) / 1000));
+  const phase = result ? 'result' : colorViewPhase(deadline, now);
+  const nextAt = phase === 'pause' ? deadline + COLOR_PAUSE_MS : deadline;
+  const seconds = Math.max(0, Math.ceil((nextAt - now) / 1000));
 
   useEffect(() => {
-    if (phase !== 'view') return;
+    if (phase !== 'view' && phase !== 'pause') return;
     const tick = () => setNow(Date.now());
     const interval = setInterval(tick, 100);
-    const timeout = setTimeout(tick, Math.max(deadline - Date.now(), 0));
+    const timeout = setTimeout(tick, Math.max(nextAt - Date.now(), 0));
     return () => { clearInterval(interval); clearTimeout(timeout); };
-  }, [phase, deadline]);
+  }, [phase, nextAt]);
 
   useEffect(() => {
     if (!focusOnTransition.current) return;
+    if (phase === 'start') card.current?.querySelector('#color-show')?.focus();
     if (phase === 'result') card.current?.querySelector('#color-result-title')?.focus();
     if (phase === 'guess') card.current?.querySelector('#color-guess-title')?.focus();
     if (phase === 'view') card.current?.querySelector('#color-hide')?.focus();
+    if (phase === 'pause') card.current?.querySelector('#color-pause')?.focus();
   }, [phase]);
 
   function changeView(value) {
@@ -191,6 +139,16 @@ function ColorGame({ puzzle }) {
       .sort((a, b) => b.date.localeCompare(a.date)));
   }
 
+  function restart() {
+    setConfirmRestart(false);
+    const persisted = resetColorGame(puzzle.date);
+    setSaved(persisted);
+    if (!persisted) return;
+    focusOnTransition.current = true;
+    setDeadline(null);
+    setHistory((previous) => previous.filter((entry) => entry.date !== puzzle.date));
+  }
+
   const validDuration = /^\d{1,2}$/.test(duration) && Number(duration) >= 1 && Number(duration) <= 60;
   return <section className="paper color-card" ref={card} aria-labelledby="color-title">
     <header className="color-heading">
@@ -203,7 +161,7 @@ function ColorGame({ puzzle }) {
         <label htmlFor="color-duration">Viewing time (seconds)</label>
         <input id="color-duration" type="number" min="1" max="60" value={duration}
           onChange={(event) => setDuration(event.target.value)} />
-        <button type="button" className="button button-primary" disabled={!validDuration}
+        <button id="color-show" type="button" className="button button-primary" disabled={!validDuration}
           onClick={() => changeView(Date.now() + Number(duration) * 1000)}>Show color <Icon name="arrow" /></button>
       </div>
     </div>}
@@ -212,8 +170,11 @@ function ColorGame({ puzzle }) {
       <div className="color-target" role="img" aria-label="Target color swatch"
         style={{ backgroundColor: puzzle.hex }} />
       <button id="color-hide" type="button" className="button button-primary"
-        onClick={() => changeView(0)}>I’m ready to guess <Icon name="arrow" /></button>
+        onClick={() => changeView(Date.now())}>I’m ready to guess <Icon name="arrow" /></button>
     </div>}
+    {phase === 'pause' && <p className="color-pause" id="color-pause" tabIndex={-1}>
+      Get ready to mix. <span role="timer">{seconds}s</span>
+    </p>}
     {phase === 'guess' && <GuessForm onGuess={submit} />}
     {phase === 'result' && <div className="color-result">
       <h2 id="color-result-title" tabIndex={-1}>{result.score}<span>/100</span> match</h2>
@@ -224,7 +185,17 @@ function ColorGame({ puzzle }) {
       <p>A new color opens at midnight Central.</p>
     </div>}
     {!saved && <p className="storage-warning" role="status">This browser couldn’t save your Color Picker progress.</p>}
+    {phase !== 'start' && <div className="color-tools">
+      <button type="button" className="text-button" onClick={() => setConfirmRestart(true)}><Icon name="restart" /> Restart Game</button>
+    </div>}
     <ColorHistory history={history} />
+    {confirmRestart && <Modal title="Start Color Picker again?" onClose={() => setConfirmRestart(false)}>
+      <p>This clears today’s attempt and score. Previous days are kept.</p>
+      <div className="modal-actions">
+        <button className="button button-outline" onClick={() => setConfirmRestart(false)}>Keep playing</button>
+        <button className="button button-primary" onClick={restart}>Erase &amp; restart</button>
+      </div>
+    </Modal>}
   </section>;
 }
 

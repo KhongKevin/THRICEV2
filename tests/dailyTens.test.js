@@ -48,7 +48,7 @@ beforeEach(() => {
 test('Daily Tens route remains bookmarkable on GitHub Pages', () => {
   assert.equal(routeFromHash('#/daily-tens'), 'daily-tens');
   assert.equal(routeFromHash('#daily-tens?from=nav'), 'daily-tens');
-  assert.equal(titleForRoute('daily-tens'), 'Daily Tens — Third Time');
+  assert.equal(titleForRoute('daily-tens'), "Daily Tens — 3 o'Clock");
 });
 
 test('puzzle validation enforces the dated imported data contract', () => {
@@ -128,6 +128,7 @@ test('old saves keep ranked hits and valid misses without autocorrecting old inv
 test('share text reports found ranks without exposing missing answers', () => {
   const state = submitDailyTensGuess(newDailyTensGame(), puzzle, 'India').state;
   const text = shareDailyTensResult(puzzle, state, 'https://example.com/#/daily-tens');
+  assert.ok(text.startsWith("3 o'Clock Daily Tens"));
   assert.match(text, /Daily Tens · 2026-12-15 · 1\/10/);
   assert.match(text, /⬜⬜🟩⬜⬜/);
   assert.doesNotMatch(text, /India/);
@@ -139,5 +140,5 @@ test('Daily Tens reset removes only the dated saved attempt', () => {
   localStorage.setItem('unrelated', 'keep');
   assert.equal(clearDailyTensGame(puzzle), true);
   assert.equal(localStorage.getItem('unrelated'), 'keep');
-  assert.equal(localStorage.getItem(`third-time:daily-tens:v1:${puzzle.date}`), null);
+  assert.equal(localStorage.getItem('3-oclock:daily-tens:v1:' + puzzle.date), null);
 });
