@@ -1,174 +1,118 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "title": "The Mini Crossword",
-  "width": 7,
-  "height": 7,
+  "width": 5,
+  "height": 5,
   "grid": [
-    "##TNT##",
-    "#LABUBU",
-    "NOTABIT",
-    "OAT#ERA",
-    "UNLATCH",
-    "NEEDOH#",
-    "#DROP##"
+    "POUCH",
+    "ACHOO",
+    "SCALP",
+    "SAUDI",
+    "#MLS#"
   ],
   "across": [
     {
-      "clue": "Explosive stuff in \"Coyote vs. Acme\"",
-      "answer": "TNT",
+      "clue": "Primordial ___, droopy flap of skin on a cat's belly",
+      "answer": "POUCH",
       "number": 1,
       "row": 0,
-      "column": 2,
-      "length": 3,
+      "column": 0,
+      "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Fuzzy, ugly-cute toy in a 2025 craze",
-      "answer": "LABUBU",
-      "number": 4,
+      "clue": "Allergy season sound",
+      "answer": "ACHOO",
+      "number": 6,
       "row": 1,
-      "column": 1,
-      "length": 6,
+      "column": 0,
+      "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Opposite of completely",
-      "answer": "NOTABIT",
+      "clue": "Resell illegally, as tickets",
+      "answer": "SCALP",
       "number": 7,
       "row": 2,
       "column": 0,
-      "length": 7,
+      "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Grain in a granola bar",
-      "answer": "OAT",
+      "clue": "___ Arabia",
+      "answer": "SAUDI",
       "number": 8,
       "row": 3,
       "column": 0,
-      "length": 3,
+      "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Period of history",
-      "answer": "ERA",
+      "clue": "Sports org. that Lionel Messi joined in 2023",
+      "answer": "MLS",
       "number": 9,
-      "row": 3,
-      "column": 4,
-      "length": 3,
-      "direction": "across"
-    },
-    {
-      "clue": "Open, as a backyard gate",
-      "answer": "UNLATCH",
-      "number": 10,
       "row": 4,
-      "column": 0,
-      "length": 7,
-      "direction": "across"
-    },
-    {
-      "clue": "Squishy fidget toy in a 2026 craze",
-      "answer": "NEEDOH",
-      "number": 12,
-      "row": 5,
-      "column": 0,
-      "length": 6,
-      "direction": "across"
-    },
-    {
-      "clue": "Bit of rain",
-      "answer": "DROP",
-      "number": 13,
-      "row": 6,
       "column": 1,
-      "length": 4,
+      "length": 3,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "Playground informant",
-      "answer": "TATTLER",
+      "clue": "\"Nah, I'm good\"",
+      "answer": "PASS",
       "number": 1,
       "row": 0,
-      "column": 2,
-      "length": 7,
-      "direction": "down"
-    },
-    {
-      "clue": "Org. for the Timberwolves and Grizzlies",
-      "answer": "NBA",
-      "number": 2,
-      "row": 0,
-      "column": 3,
-      "length": 3,
-      "direction": "down"
-    },
-    {
-      "clue": "Kind of shirt that's a simple sewing project",
-      "answer": "TUBETOP",
-      "number": 3,
-      "row": 0,
-      "column": 4,
-      "length": 7,
-      "direction": "down"
-    },
-    {
-      "clue": "Gave temporarily",
-      "answer": "LOANED",
-      "number": 4,
-      "row": 1,
-      "column": 1,
-      "length": 6,
-      "direction": "down"
-    },
-    {
-      "clue": "Tree sometimes confused with an aspen",
-      "answer": "BIRCH",
-      "number": 5,
-      "row": 1,
-      "column": 5,
-      "length": 5,
-      "direction": "down"
-    },
-    {
-      "clue": "Salt Lake City's state",
-      "answer": "UTAH",
-      "number": 6,
-      "row": 1,
-      "column": 6,
-      "length": 4,
-      "direction": "down"
-    },
-    {
-      "clue": "Person, place or thing",
-      "answer": "NOUN",
-      "number": 7,
-      "row": 2,
       "column": 0,
       "length": 4,
       "direction": "down"
     },
     {
-      "clue": "Commotion",
-      "answer": "ADO",
-      "number": 11,
-      "row": 4,
+      "clue": "Philosopher with a \"razor\"",
+      "answer": "OCCAM",
+      "number": 2,
+      "row": 0,
+      "column": 1,
+      "length": 5,
+      "direction": "down"
+    },
+    {
+      "clue": "Self-mover's rental",
+      "answer": "UHAUL",
+      "number": 3,
+      "row": 0,
+      "column": 2,
+      "length": 5,
+      "direction": "down"
+    },
+    {
+      "clue": "Common winter ailments",
+      "answer": "COLDS",
+      "number": 4,
+      "row": 0,
       "column": 3,
-      "length": 3,
+      "length": 5,
+      "direction": "down"
+    },
+    {
+      "clue": "Indigenous people of Arizona",
+      "answer": "HOPI",
+      "number": 5,
+      "row": 0,
+      "column": 4,
+      "length": 4,
       "direction": "down"
     }
   ],
   "reconstruction": {
     "method": "ordered-run-backtracking-v1",
-    "candidateCount": 3,
-    "rotationalAsymmetry": 2
+    "candidateCount": 1,
+    "rotationalAsymmetry": 4
   },
   "source": {
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-19T06:06:34.430926+00:00"
+    "retrievedAt": "2026-12-20T23:47:27.932869+00:00"
   }
 }
