@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-20",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5605,
+      "category": "Consumer Stuff",
+      "answer": "Christmas Tree",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Though farmed in many states, Indiana County, PA touts itself as the \"WHAT WHAT Capital of the World\" as the first to invent a motorized baler for such items?"
+        },
+        {
+          "points": 2,
+          "question": "Brush maker Addis Housewares retrofitted their toilet brush machinery to make some of the first mass-produced artificial versions of what holiday staple?"
+        },
+        {
+          "points": 1,
+          "question": "Early on Thomas Edison started stringing together lights for wrapping around what plants that typically have stars at the top and presents at the bottom?"
+        }
+      ]
+    },
+    {
+      "id": 5573,
+      "category": "Entertainment",
+      "answer": "Lil Wayne",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Shrimp Daddy is our favorite nickname for what New Orleans rapper featured on the Destiny's Childs bop \"Soldier\"?"
+        },
+        {
+          "points": 2,
+          "question": "Fort Worth's Carter Museum has zero exhibits on what rapper with six \"Tha Carter\" albums so far?"
+        },
+        {
+          "points": 1,
+          "question": "2008's \"Lollipop\" is the still the biggest Billboard hit for what rapper with no relation to the star of \"True Grit\"?"
+        }
+      ]
+    },
+    {
+      "id": 5600,
+      "category": "Science & Nature",
+      "answer": "Mistletoe",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Despite producing toxic white berries, what flowering plants were often used in Celtic ceremonies because they bloomed in late winter?"
+        },
+        {
+          "points": 2,
+          "question": "The Norse story of Ragnarok prominently features a spear made of what semi-parasitic shrub that feeds on trees like cypress and oak?"
+        },
+        {
+          "points": 1,
+          "question": "Make sure you get consent before kissing someone beneath what evergreen used in Christmas decor?"
+        }
+      ]
+    },
+    {
+      "id": 5589,
+      "category": "Arts & Culture",
+      "answer": "Thomas Nast",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Boss Tweed and his Tammany Hall cronies are depicted as vultures in \"Let Us Prey,\" a work by what 19th-century artist?"
+        },
+        {
+          "points": 2,
+          "question": "What \"Father of the American Cartoon\" popularized using elephants as a shorthand for the Republican Party while drawing for Harper's Weekly?"
+        },
+        {
+          "points": 1,
+          "question": "Remove a letter from the word \"nasty\" and you get the last name of what cartoonist who created the modern depiction of Santa?"
+        }
+      ]
+    },
+    {
+      "id": 5587,
+      "category": "Social Sciences",
+      "answer": "White Elephant",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Prior to giving birth to the Buddha, Queen Maya dreamt of what colorless animal that was often given as a gift by the kings of Burma and Siam?"
+        },
+        {
+          "points": 2,
+          "question": "Though his was a dyed fake, P.T. Barnum is likely the source for what idiom that refers to something expensive but with little practical value?"
+        },
+        {
+          "points": 1,
+          "question": "A gift exchange where people trade and steal anonymous presents is named after what ostensibly albino pachyderm?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1270,
+    "dailyId": "1313",
+    "retrievedAt": "2026-12-20T16:17:51.543315+00:00"
+  }
+}
