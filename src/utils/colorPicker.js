@@ -8,8 +8,10 @@ const PREVIOUS_HISTORY_KEY = 'thirdTimeColorHistory:v1';
 const PREVIOUS_VIEW_KEY = 'thirdTimeColorView:v1';
 export const DEFAULT_PIGMENTS = [0, 0, 0];
 export const MAX_PIGMENT = 100;
+export const MAX_TONE = 100;
 export const DEFAULT_DURATION = 8;
 export const COLOR_PAUSE_MS = 2_000;
+const TONE_START_DATE = '2026-12-22';
 
 export function rgbToHex(rgb) {
   return '#' + rgb.map((value) => value.toString(16).padStart(2, '0')).join('').toUpperCase();
@@ -32,7 +34,7 @@ function colorSeed(date) {
   let seed = Math.imul(day ^ 0x35c0a1, 0x45d9f3b);
   seed = Math.imul(seed ^ (seed >>> 16), 0x45d9f3b);
   seed ^= seed >>> 16;
-  return [(seed >>> 16) & 255, (seed >>> 8) & 255, seed & 255];
+  return [(seed >>> 16) & 255, (seed >>> 8) & 255, seed & 255, seed >>> 24];
 }
 
 // Palette corners in bit order. Red is bit 0, yellow bit 1, and blue bit 2.
@@ -41,19 +43,24 @@ const PIGMENT_COLORS = [
   [42, 77, 154], [117, 48, 133], [0, 132, 58], [48, 31, 25],
 ];
 
-export function mixPigments(pigments) {
+export function mixPigments(pigments, tone = 0) {
   const amounts = pigments.map((amount) => amount / MAX_PIGMENT);
   const weights = PIGMENT_COLORS.map((_, corner) =>
     amounts.reduce((weight, amount, index) => weight * (corner & (1 << index) ? amount : 1 - amount), 1));
-  return [0, 1, 2].map((channel) => Math.round(PIGMENT_COLORS.reduce(
-    (sum, color, index) => sum + color[channel] * weights[index], 0,
-  )));
+  const strength = Math.abs(tone) / MAX_TONE;
+  const tint = tone > 0 ? 255 : 0;
+  return [0, 1, 2].map((channel) => {
+    const mixed = PIGMENT_COLORS.reduce((sum, color, index) => sum + color[channel] * weights[index], 0);
+    return Math.round(mixed * (1 - strength) + tint * strength);
+  });
 }
 
 export function dailyColor(date = centralDate()) {
-  const ryb = colorSeed(date).map((byte) => Math.round(byte * MAX_PIGMENT / 255));
-  const rgb = mixPigments(ryb);
-  return { date, ryb, rgb, hex: rgbToHex(rgb) };
+  const [red, yellow, blue, toneByte] = colorSeed(date);
+  const ryb = [red, yellow, blue].map((byte) => Math.round(byte * MAX_PIGMENT / 255));
+  const tone = date >= TONE_START_DATE ? Math.round(toneByte * 110 / 255) - 55 : 0;
+  const rgb = mixPigments(ryb, tone);
+  return { date, ryb, tone, rgb, hex: rgbToHex(rgb) };
 }
 
 export function colorAccuracy(target, guess) {
@@ -95,7 +102,7 @@ export function loadColorHistory() {
     const guess = typeof result?.guess === 'string' ? hexToRgb(result.guess) : null;
     if (!guess || !Number.isFinite(Date.parse(result.completedAt))) return [];
     try {
-      const originalRgb = colorSeed(date);
+      const originalRgb = colorSeed(date).slice(0, 3);
       const target = typeof result.target === 'string' ? hexToRgb(result.target) : originalRgb;
       if (!target) return [];
       return [{ date, target: rgbToHex(target), guess: rgbToHex(guess), score: colorAccuracy(target, guess),

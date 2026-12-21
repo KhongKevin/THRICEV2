@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { centralDate } from '../utils/centralDate.js';
 import {
   COLOR_PAUSE_MS, colorStatistics, colorViewPhase, dailyColor, DEFAULT_DURATION, DEFAULT_PIGMENTS,
-  hexToRgb, loadColorHistory, loadColorView, MAX_PIGMENT, mixPigments, resetColorGame, rgbToHex,
+  hexToRgb, loadColorHistory, loadColorView, MAX_PIGMENT, MAX_TONE, mixPigments, resetColorGame, rgbToHex,
   saveColorResult, saveColorView,
 } from '../utils/colorPicker.js';
 import Icon from './Icon.jsx';
@@ -16,7 +16,7 @@ const channels = ['Red', 'Yellow', 'Blue'];
 
 export function ColorPickerRules() {
   return <>
-    <p>Study the daily color, then recreate it by mixing red, yellow, and blue pigments. There’s a short pause before the controls appear.</p>
+    <p>Study the daily color, then recreate it by mixing red, yellow, and blue pigments. Use White / Black to lighten or darken the mix.</p>
     <p>Your score saves in this browser. Restart to replay today’s color and replace your score.</p>
   </>;
 }
@@ -31,9 +31,11 @@ function Swatch({ label, rgb, showHex = true }) {
 
 function GuessForm({ onGuess }) {
   const [pigments, setPigments] = useState(DEFAULT_PIGMENTS);
+  const [tone, setTone] = useState(0);
   const [channelDraft, setChannelDraft] = useState(null);
   const invalidChannel = channelDraft !== null && channelDraft.invalid;
-  const rgb = mixPigments(pigments);
+  const rgb = mixPigments(pigments, tone);
+  const toneLabel = tone === 0 ? 'Neutral' : Math.abs(tone) + '% ' + (tone > 0 ? 'white' : 'black');
 
   function setChannel(index, value) {
     setPigments((previous) => previous.map((channel, i) => i === index ? value : channel));
@@ -69,6 +71,12 @@ function GuessForm({ onGuess }) {
               setChannelDraft(null);
             }} />
         </div>)}
+        <div className="color-tone">
+          <div className="color-tone-label"><label htmlFor="color-tone">White / Black</label><span>{toneLabel}</span></div>
+          <input id="color-tone" type="range" min={-MAX_TONE} max={MAX_TONE} value={tone} aria-valuetext={toneLabel}
+            onChange={(event) => setTone(Number(event.target.value))} />
+          <div className="color-tone-scale" aria-hidden="true"><span>Black</span><span>Neutral</span><span>White</span></div>
+        </div>
       </div>
     </div>
     {invalidChannel && <p className="color-error" role="status">Enter a whole number from 0 to {MAX_PIGMENT}.</p>}

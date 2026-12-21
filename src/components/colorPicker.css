@@ -49,6 +49,12 @@
 .color-card .color-slider-0 { accent-color: #a83232; }
 .color-card .color-slider-1 { accent-color: #b78a11; }
 .color-card .color-slider-2 { accent-color: #245cad; }
+.color-tone { border-top: 1px solid var(--line); padding-top: 9px; }
+.color-tone-label, .color-tone-scale { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.color-tone-label span, .color-tone-scale { font-size: .8rem; color: var(--muted); }
+.color-tone-scale { display: grid; grid-template-columns: repeat(3, 1fr); }
+.color-tone-scale span:nth-child(2) { text-align: center; }
+.color-tone-scale span:last-child { text-align: right; }
 .color-error { margin: 6px 0; color: #8b3231; font-size: .875rem; }
 .color-swatch { margin: 0 0 14px; min-width: 0; }
 .color-swatch > div { height: clamp(84px, 22vw, 140px); }

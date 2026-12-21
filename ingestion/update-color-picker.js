@@ -6,7 +6,7 @@ const destination = resolve('public/data/color-picker.json');
 if (process.argv[2] === '--check') {
   const data = JSON.parse(await readFile(destination, 'utf8'));
   const expected = dailyColor(data.date);
-  if (data.hex !== expected.hex || JSON.stringify(data.rgb) !== JSON.stringify(expected.rgb)
+  if (data.hex !== expected.hex || data.tone !== expected.tone || JSON.stringify(data.rgb) !== JSON.stringify(expected.rgb)
       || JSON.stringify(data.ryb) !== JSON.stringify(expected.ryb)) {
     throw new Error('Published color does not match the daily seed.');
   }

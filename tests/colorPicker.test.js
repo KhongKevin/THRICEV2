@@ -22,7 +22,7 @@ test('the daily seed is stable and changes at Central midnight in winter and sum
   assert.equal(centralDate(new Date('2026-12-18T06:00:00Z')), '2026-12-18');
   assert.equal(centralDate(new Date('2026-07-04T05:00:00Z')), '2026-07-04');
   assert.deepEqual(dailyColor('2026-12-18'), {
-    date: '2026-12-18', ryb: [15, 94, 75], rgb: [71, 144, 47], hex: '#47902F',
+    date: '2026-12-18', ryb: [15, 94, 75], tone: 0, rgb: [71, 144, 47], hex: '#47902F',
   });
   assert.notEqual(dailyColor('2026-12-17').hex, dailyColor('2026-12-18').hex);
   assert.throws(() => dailyColor('2026-02-30'), /valid YYYY-MM-DD/);
@@ -34,8 +34,18 @@ test('RYB combines pigments and the daily color is reachable with whole-number s
   assert.ok(green > red && green > blue);
   const [orangeRed, orangeGreen, orangeBlue] = mixPigments([100, 100, 0]);
   assert.ok(orangeRed > orangeGreen && orangeGreen > orangeBlue);
-  const target = dailyColor('2026-12-19');
-  assert.equal(colorAccuracy(target.rgb, mixPigments(target.ryb)), 100);
+  const target = dailyColor('2026-12-22');
+  assert.notEqual(target.tone, 0);
+  assert.equal(colorAccuracy(target.rgb, mixPigments(target.ryb, target.tone)), 100);
+});
+
+test('tone lightens toward white and darkens toward black without altering the neutral mix', () => {
+  const pigments = [100, 0, 0];
+  assert.deepEqual(mixPigments(pigments, 0), [255, 0, 0]);
+  assert.deepEqual(mixPigments(pigments, 50), [255, 128, 128]);
+  assert.deepEqual(mixPigments(pigments, -50), [128, 0, 0]);
+  assert.deepEqual(mixPigments(pigments, 100), [255, 255, 255]);
+  assert.deepEqual(mixPigments(pigments, -100), [0, 0, 0]);
 });
 
 test('an RGB-era score retains its original target and unfinished RGB views start fresh', () => {

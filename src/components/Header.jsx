@@ -1,7 +1,35 @@
+import { useEffect, useRef } from 'react';
 import Icon from './Icon.jsx';
 import { BRAND_NAME } from '../utils/brand.js';
 
-export default function Header({ activeGame, onHelp }) {
+const games = {
+  trivia: 'Trivia',
+  'middle-word': 'Middle Word',
+  'five-letters': 'Five Letters',
+  'daily-tens': 'Daily Tens',
+  crossword: 'Crossword',
+  'color-picker': 'Color Picker',
+};
+
+export default function Header({ activeGame, onHelp, onNavigate }) {
+  const menu = useRef(null);
+  const trigger = useRef(null);
+
+  useEffect(() => {
+    function closeOutside(event) {
+      if (menu.current && !menu.current.contains(event.target)) menu.current.open = false;
+    }
+    document.addEventListener('pointerdown', closeOutside);
+    return () => document.removeEventListener('pointerdown', closeOutside);
+  }, []);
+
+  useEffect(() => { menu.current.open = false; }, [activeGame]);
+
+  function closeAndFocus() {
+    menu.current.open = false;
+    trigger.current.focus();
+  }
+
   return (
     <header className="site-header">
       <div className="brand" aria-label={BRAND_NAME}>
@@ -9,15 +37,27 @@ export default function Header({ activeGame, onHelp }) {
         <span>{BRAND_NAME}</span>
       </div>
       <div className="header-actions">
-        <nav className="game-nav" aria-label="Games">
-          <a href="#/trivia" aria-current={activeGame === 'trivia' ? 'page' : undefined}>Trivia</a>
-          <a href="#/middle-word" aria-current={activeGame === 'middle-word' ? 'page' : undefined}>Middle Word</a>
-          <a href="#/five-letters" aria-current={activeGame === 'five-letters' ? 'page' : undefined}>Five Letters</a>
-          <a href="#/daily-tens" aria-current={activeGame === 'daily-tens' ? 'page' : undefined}>Daily Tens</a>
-          <a href="#/crossword" aria-current={activeGame === 'crossword' ? 'page' : undefined}>Crossword</a>
-          <a href="#/color-picker" aria-current={activeGame === 'color-picker' ? 'page' : undefined}>Color Picker</a>
-        </nav>
-        <button className="help-button" onClick={onHelp}><Icon name="help" /><span>How to play</span></button>
+        <details className="game-menu" ref={menu} onKeyDown={(event) => {
+          if (event.key === 'Escape' && menu.current.open) {
+            event.preventDefault();
+            closeAndFocus();
+          }
+        }}>
+          <summary ref={trigger} aria-label={'Switch game. Current game: ' + games[activeGame]}>
+            {games[activeGame]}
+          </summary>
+          <nav className="game-nav" aria-label="Games">
+            {Object.entries(games).map(([route, name]) => (
+              <a key={route} href={'#/' + route} aria-current={activeGame === route ? 'page' : undefined}
+                onClick={(event) => {
+                  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                  menu.current.open = false;
+                  onNavigate();
+                }}>{name}</a>
+            ))}
+          </nav>
+        </details>
+        <button className="help-button" onClick={onHelp} aria-label="How to play"><Icon name="help" /><span>How to play</span></button>
       </div>
     </header>
   );

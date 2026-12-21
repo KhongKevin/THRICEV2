@@ -79,7 +79,8 @@ function FiveLettersGame({ puzzle, dictionary }) {
       if (event.defaultPrevented || event.isComposing || event.ctrlKey || event.metaKey || event.altKey
           || document.querySelector('dialog[open]')) return;
       const target = event.target;
-      if (!(target instanceof Element) || (target !== document.body && !gameRef.current?.contains(target))) return;
+      if (!(target instanceof Element)
+          || (target !== document.body && target.id !== 'main-content' && !gameRef.current?.contains(target))) return;
       if (event.key === 'Enter') {
         if (target.closest?.('button')) return;
         event.preventDefault();

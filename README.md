@@ -82,7 +82,7 @@ Type or tap letters directly into the Five Letters tiles. Backspace deletes the 
 
 ## Color Picker
 
-Open `#/color-picker` to memorize the daily color. The default viewing time is eight seconds. Set a duration from 1 to 60 seconds or acknowledge the color early. Once the swatch disappears, two seconds pass before the red, yellow, and blue pigment controls appear. Each pigment ranges from 0 to 100. The mixer approximates paint colors on screen, and the daily target uses the same mixer. Submit to compare both swatches and see a score from 0 to 100 based on the distance between the displayed colors. Restart clears today’s attempt and score.
+Open `#/color-picker` to memorize the daily color. The default viewing time is eight seconds. Set a duration from 1 to 60 seconds or acknowledge the color early. Once the swatch disappears, two seconds pass before the pigment controls appear. Mix red, yellow, and blue, then use White / Black to lighten or darken the result. The slider’s center leaves the pigment mix alone. The daily target uses the same controls. Submit to compare both swatches and see a score from 0 to 100 based on the distance between the displayed colors. Restart clears today’s attempt and score.
 
 The workflow writes the current color to `public/data/color-picker.json` with `npm run update:color-picker`. The app uses the same date seed, so it can open the next challenge at midnight Central even if deployment is delayed. Color Picker uses the shared local score history format with its own storage key. The game displays completed days, average score, and best score.
 

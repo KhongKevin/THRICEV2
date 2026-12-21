@@ -95,16 +95,15 @@ export default function App() {
 
   const isMiddleWord = route === 'middle-word';
   const { Page, Help } = games[route];
-  function skipToMain(event) {
-    event.preventDefault();
+  function focusMain() {
     const main = document.getElementById('main-content');
     main?.focus();
     main?.scrollIntoView({ block: 'start' });
   }
   return (
     <div className={`app-shell ${isMiddleWord ? 'middle-word-shell' : ''}`}>
-      <a className="skip-link" href="#main-content" onClick={skipToMain}>Skip to game</a>
-      <Header activeGame={route} onHelp={() => setShowHelp(true)} />
+      <a className="skip-link" href="#main-content" onClick={(event) => { event.preventDefault(); focusMain(); }}>Skip to game</a>
+      <Header activeGame={route} onHelp={() => setShowHelp(true)} onNavigate={focusMain} />
       <main id="main-content" tabIndex={-1}>
         <Page />
       </main>
