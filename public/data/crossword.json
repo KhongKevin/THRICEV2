@@ -1,106 +1,106 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "POUCH",
-    "ACHOO",
-    "SCALP",
-    "SAUDI",
-    "#MLS#"
+    "#VAST",
+    "VENTI",
+    "ANGEL",
+    "CURVE",
+    "#EYES"
   ],
   "across": [
     {
-      "clue": "Primordial ___, droopy flap of skin on a cat's belly",
-      "answer": "POUCH",
+      "clue": "Immense",
+      "answer": "VAST",
       "number": 1,
       "row": 0,
-      "column": 0,
-      "length": 5,
+      "column": 1,
+      "length": 4,
       "direction": "across"
     },
     {
-      "clue": "Allergy season sound",
-      "answer": "ACHOO",
-      "number": 6,
+      "clue": "One step up from \"grande\" at Starbucks",
+      "answer": "VENTI",
+      "number": 5,
       "row": 1,
       "column": 0,
       "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Resell illegally, as tickets",
-      "answer": "SCALP",
-      "number": 7,
+      "clue": "Figure atop a Christmas tree",
+      "answer": "ANGEL",
+      "number": 6,
       "row": 2,
       "column": 0,
       "length": 5,
       "direction": "across"
     },
     {
-      "clue": "___ Arabia",
-      "answer": "SAUDI",
-      "number": 8,
+      "clue": "Bend in the road",
+      "answer": "CURVE",
+      "number": 7,
       "row": 3,
       "column": 0,
       "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Sports org. that Lionel Messi joined in 2023",
-      "answer": "MLS",
-      "number": 9,
+      "clue": "Word after private or googly",
+      "answer": "EYES",
+      "number": 8,
       "row": 4,
       "column": 1,
-      "length": 3,
+      "length": 4,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "\"Nah, I'm good\"",
-      "answer": "PASS",
+      "clue": "Theater or stadium",
+      "answer": "VENUE",
       "number": 1,
-      "row": 0,
-      "column": 0,
-      "length": 4,
-      "direction": "down"
-    },
-    {
-      "clue": "Philosopher with a \"razor\"",
-      "answer": "OCCAM",
-      "number": 2,
       "row": 0,
       "column": 1,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Self-mover's rental",
-      "answer": "UHAUL",
-      "number": 3,
+      "clue": "Furious",
+      "answer": "ANGRY",
+      "number": 2,
       "row": 0,
       "column": 2,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Common winter ailments",
-      "answer": "COLDS",
-      "number": 4,
+      "clue": "Carell of \"The Office\"",
+      "answer": "STEVE",
+      "number": 3,
       "row": 0,
       "column": 3,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Indigenous people of Arizona",
-      "answer": "HOPI",
-      "number": 5,
+      "clue": "New York Times daily game with a Zen Mode",
+      "answer": "TILES",
+      "number": 4,
       "row": 0,
       "column": 4,
-      "length": 4,
+      "length": 5,
+      "direction": "down"
+    },
+    {
+      "clue": "Shop ___ (cleaning equipment)",
+      "answer": "VAC",
+      "number": 5,
+      "row": 1,
+      "column": 0,
+      "length": 3,
       "direction": "down"
     }
   ],
@@ -113,6 +113,6 @@
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-20T23:47:27.932869+00:00"
+    "retrievedAt": "2026-12-21T06:09:40.731391+00:00"
   }
 }

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-21",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5604,
+      "category": "Arts & Culture",
+      "answer": "The Snowman",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A boy and the title character hold hands flying from Brighton to the North Pole, in what best known work by the cartoonist Raymond Briggs?"
+        },
+        {
+          "points": 2,
+          "question": "What entirely wordless 1978 picture book ends bittersweet-ly with said boy coming outside to find his new friend has melted?"
+        },
+        {
+          "points": 1,
+          "question": "Don't overthink it. As opposed to a traditional carrot, the unnamed title character of what book has a tangerine for a nose and eyes made of coal?"
+        }
+      ]
+    },
+    {
+      "id": 5610,
+      "category": "Science & Nature",
+      "answer": "Tundra",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Depressions in the soil called alas, as well as fellfields and feldmarks, are things you might find if you happened to be in what biome?"
+        },
+        {
+          "points": 2,
+          "question": "Lichens, mosses, and other cushion plant species are also characteristic of what type of ecosystem that's found above the \"taiga belt\"?"
+        },
+        {
+          "points": 1,
+          "question": "A layer of permafrost beneath the soil is also a big indicator you're in what cold environment found atop mountains and in the Arctic Circle?"
+        }
+      ]
+    },
+    {
+      "id": 5607,
+      "category": "Consumer Stuff",
+      "answer": "Advent Calendars",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Between Gengenbach's actual town hall and students at Regensburg building ones out of nanostructures, Germany has both the largest and smallest WHAT WHATS?"
+        },
+        {
+          "points": 2,
+          "question": "The chocolate inside probably didn't hurt either. A Newsweek article about Eisenhower's grandkids helped popularize what holiday kitsch in the US?"
+        },
+        {
+          "points": 1,
+          "question": "With little boxes to open as you go, you can count the days till Christmas Eve using what seasonal type of \"calendars\"?"
+        }
+      ]
+    },
+    {
+      "id": 5591,
+      "category": "Social Sciences",
+      "answer": "Herod",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Per Josephus, what Roman client king was named president of the Olympics after bailing them out financially in 12 BCE?"
+        },
+        {
+          "points": 2,
+          "question": "Commenting on the rough politics of Judea, Emperor Augustus supposedly quipped \"It is better to be WHAT KING's pig than his son\"?"
+        },
+        {
+          "points": 1,
+          "question": "His name starts with \"H,\" and the Gospel of Matthew calls him infanticidal: I'm talking about what historic Jewish ruler during the time of Jesus?"
+        }
+      ]
+    },
+    {
+      "id": 5593,
+      "category": "Entertainment",
+      "answer": "Jack Frost",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Released just a year apart in the late '90s, what Shannon Elizabeth slasher film shares its title with a Michael Keaton family-comedy?"
+        },
+        {
+          "points": 2,
+          "question": "Fighting alongside Santa and the Easter Bunny, what supernatural figure is voiced by Chris Pine in DreamWorks' \"Rise of the Guardians\"?"
+        },
+        {
+          "points": 1,
+          "question": "Per that Christmas \"chestnut song,\" what embodiment of winter goes around \"nipping at your nose\" when it's cold outside?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1271,
+    "dailyId": "1314",
+    "retrievedAt": "2026-12-21T06:09:38.515716+00:00"
+  }
+}
