@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-22",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5579,
+      "category": "Social Sciences",
+      "answer": "St. Nicholas",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "An avowed Trinitarian, what Anatolian bishop supposedly smacked Arius in the face at the First Council of Nicaea?"
+        },
+        {
+          "points": 2,
+          "question": "He spent three nights giving bags of gold to three poor girls who couldn't afford their dowries: That's a popular story about what saint from Myr?"
+        },
+        {
+          "points": 1,
+          "question": "Though his feast day is December 6th, what patron of saint of children and toymakers is more associated today with December 25th?"
+        }
+      ]
+    },
+    {
+      "id": 5599,
+      "category": "Science & Nature",
+      "answer": "Lemmings",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Like furry cicadas, there are cyclical population explosions in Greenland and Finland for what migratory mammals in the subfamily arvicolinae?"
+        },
+        {
+          "points": 2,
+          "question": "Ew. The 1950s Disney film \"White Wilderness\" popularized the myth that what Arctic animals engage in mass self-destruction?"
+        },
+        {
+          "points": 1,
+          "question": "If people are blindly following a crowd, they are said to be behaving like what rodents that start with \"L\"?"
+        }
+      ]
+    },
+    {
+      "id": 5595,
+      "category": "Entertainment",
+      "answer": "Feliz Navidad",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "He repeats them a few times: Puerto Rican singer José Feliciano wrote what 1970 song using only six Spanish words and 13 English words?"
+        },
+        {
+          "points": 2,
+          "question": "As opposed to saying \"happy New Year\" like in the Spanish verse, the lyrics \"from the bottom of my heart\" are added to the English verse of what holiday song?"
+        },
+        {
+          "points": 1,
+          "question": "So nice they sing it thrice! The name of what bilingual carol is literally just Spanish for \"merry Christmas\"?"
+        }
+      ]
+    },
+    {
+      "id": 5603,
+      "category": "Arts & Culture",
+      "answer": "The Polar Express",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Writer and illustrator Chris Van Allsburg won his two Caldecott awards for \"Jumanji\" and what 1985 story?"
+        },
+        {
+          "points": 2,
+          "question": "Due to a hole in his pocket, our narrator briefly loses a sleigh bell that his parents cannot hear in what surreal kid's book?"
+        },
+        {
+          "points": 1,
+          "question": "Inspiring an uncanny Tom Hanks movie, a young boy enjoys hot cocoa and visits Santa at the North Pole via what title locomotive?"
+        }
+      ]
+    },
+    {
+      "id": 5598,
+      "category": "Consumer Stuff",
+      "answer": "Tinsel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In 1971, the FDA finally ended the practice of using lead foil to make what simple holiday decorations?"
+        },
+        {
+          "points": 2,
+          "question": "A useful metaphor for its shiny-but-cheap nature, Hollywood is sometimes alliteratively called\"WHAT Town\"?"
+        },
+        {
+          "points": 1,
+          "question": "What shiny streamer-like ornaments evolved from the practice of hanging strips of silver on Christmas trees?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1272,
+    "dailyId": "1315",
+    "retrievedAt": "2026-12-22T18:11:33.423330+00:00"
+  }
+}

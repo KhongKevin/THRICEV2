@@ -1,98 +1,98 @@
 {
-  "date": "2026-12-21",
-  "id": 959,
-  "title": "Most Hurricane-Prone States",
-  "metric": "Count of Category 3-5 (severe) hurricanes from 1851-2018",
+  "date": "2026-12-22",
+  "id": 960,
+  "title": "Highest Grossing Christmas Movies",
+  "metric": "Worldwide Gross Revenue (Unadjusted for Inflation)",
   "answers": [
     [
-      "Florida"
+      "The Grinch (Animated)"
     ],
     [
-      "Texas"
+      "Home Alone"
     ],
     [
-      "North Carolina"
+      "Alvin and the Chipmunks"
     ],
     [
-      "Louisiana"
+      "Home Alone 2: Lost in New York"
     ],
     [
-      "South Carolina"
+      "How the Grinch Stole Christmas"
     ],
     [
-      "Alabama"
+      "The Polar Express"
     ],
     [
-      "Georgia"
+      "A Christmas Carol"
     ],
     [
-      "Mississippi"
+      "Batman Returns"
     ],
     [
-      "New York"
+      "Love Actually"
     ],
     [
-      "Massachusetts"
+      "Die Hard 2"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "Universal Property",
-    "rankingUrl": "https://universalproperty.com/united-states-where-hurricanes-hit-most/",
-    "answerType": "us_states",
-    "retrievedAt": "2026-12-21T06:09:39.959601+00:00"
+    "rankingName": "WIKI",
+    "rankingUrl": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Christmas_films",
+    "answerType": "christmas_movies",
+    "retrievedAt": "2026-12-22T18:11:37.008991+00:00"
   },
   "possibleAnswers": [
-    "ALABAMA",
-    "ALASKA",
-    "ARIZONA",
-    "ARKANSAS",
-    "CALIFORNIA",
-    "COLORADO",
-    "CONNECTICUT",
-    "DELAWARE",
-    "FLORIDA",
-    "GEORGIA",
-    "HAWAII",
-    "IDAHO",
-    "ILLINOIS",
-    "INDIANA",
-    "IOWA",
-    "KANSAS",
-    "KENTUCKY",
-    "LOUISIANA",
-    "MAINE",
-    "MARYLAND",
-    "MASSACHUSETTS",
-    "MICHIGAN",
-    "MINNESOTA",
-    "MISSISSIPPI",
-    "MISSOURI",
-    "MONTANA",
-    "NEBRASKA",
-    "NEVADA",
-    "NEW HAMPSHIRE",
-    "NEW JERSEY",
-    "NEW MEXICO",
-    "NEW YORK",
-    "NORTH CAROLINA",
-    "NORTH DAKOTA",
-    "OHIO",
-    "OKLAHOMA",
-    "OREGON",
-    "PENNSYLVANIA",
-    "RHODE ISLAND",
-    "SOUTH CAROLINA",
-    "SOUTH DAKOTA",
-    "TENNESSEE",
-    "TEXAS",
-    "UTAH",
-    "VERMONT",
-    "VIRGINIA",
-    "WASHINGTON",
-    "WEST VIRGINIA",
-    "WISCONSIN",
-    "WYOMING"
+    "A BAD MOMS CHRISTMAS",
+    "A CHRISTMAS CAROL",
+    "ALMOST CHRISTMAS",
+    "ALVIN AND THE CHIPMUNKS",
+    "A MADEA CHRISTMAS",
+    "ARTHUR CHRISTMAS",
+    "BAD SANTA",
+    "BATMAN RETURNS",
+    "CHRISTMAS WITH THE KRANKS",
+    "DADDY'S HOME 2",
+    "DECK THE HALLS",
+    "DIE HARD 2",
+    "EBENEZER",
+    "ELF",
+    "FOUR CHRISTMASES",
+    "FRED CLAUS",
+    "GHOSTS OF GIRLFRIENDS PAST",
+    "GREMLINS",
+    "HOME ALONE",
+    "HOME ALONE 2: LOST IN NEW YORK",
+    "HOW THE GRINCH STOLE CHRISTMAS",
+    "JINGLE ALL THE WAY",
+    "JUST FRIENDS",
+    "KRAMPUS",
+    "LAST CHRISTMAS",
+    "LOVE ACTUALLY",
+    "MIRACLE ON 34TH STREET",
+    "NATIONAL LAMPOON'S CHRISTMAS VACATION",
+    "OFFICE CHRISTMAS PARTY",
+    "RED ONE",
+    "SCROOGED",
+    "SERENDIPITY",
+    "THE BEST MAN HOLIDAY",
+    "THE FAMILY MAN",
+    "THE FAMILY STONE",
+    "THE GRINCH (ANIMATED)",
+    "THE HOLDOVERS",
+    "THE HOLIDAY",
+    "THE NIGHTMARE BEFORE CHRISTMAS",
+    "THE NUTCRACKER AND THE FOUR REALMS",
+    "THE POLAR EXPRESS",
+    "THE PREACHER'S WIFE",
+    "THE SANTA CLAUSE",
+    "THE SANTA CLAUSE 2",
+    "THE SANTA CLAUSE 3: THE ESCAPE CLAUSE",
+    "THE STAR",
+    "THIS CHRISTMAS",
+    "VIOLENT NIGHT",
+    "WHILE YOU WERE SLEEPING",
+    "WHY HIM?"
   ]
 }

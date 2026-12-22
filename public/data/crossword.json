@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#VAST",
-    "VENTI",
-    "ANGEL",
-    "CURVE",
-    "#EYES"
+    "#ATM#",
+    "ATEIN",
+    "PESTO",
+    "PASTA",
+    "SMASH"
   ],
   "across": [
     {
-      "clue": "Immense",
-      "answer": "VAST",
+      "clue": "$$$ dispenser",
+      "answer": "ATM",
       "number": 1,
       "row": 0,
       "column": 1,
-      "length": 4,
+      "length": 3,
       "direction": "across"
     },
     {
-      "clue": "One step up from \"grande\" at Starbucks",
-      "answer": "VENTI",
-      "number": 5,
+      "clue": "Didn't go out for dinner",
+      "answer": "ATEIN",
+      "number": 4,
       "row": 1,
       "column": 0,
       "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Figure atop a Christmas tree",
-      "answer": "ANGEL",
+      "clue": "With 7-Across, green noodle dish with an alliterative name",
+      "answer": "PESTO",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,8 +39,8 @@
       "direction": "across"
     },
     {
-      "clue": "Bend in the road",
-      "answer": "CURVE",
+      "clue": "See 6-Across",
+      "answer": "PASTA",
       "number": 7,
       "row": 3,
       "column": 0,
@@ -48,19 +48,19 @@
       "direction": "across"
     },
     {
-      "clue": "Word after private or googly",
-      "answer": "EYES",
+      "clue": "\"___ that like button!\" (YouTuber's phrase)",
+      "answer": "SMASH",
       "number": 8,
       "row": 4,
-      "column": 1,
-      "length": 4,
+      "column": 0,
+      "length": 5,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "Theater or stadium",
-      "answer": "VENUE",
+      "clue": "First-string players",
+      "answer": "ATEAM",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -68,8 +68,8 @@
       "direction": "down"
     },
     {
-      "clue": "Furious",
-      "answer": "ANGRY",
+      "clue": "Actress Thompson of \"Creed\"",
+      "answer": "TESSA",
       "number": 2,
       "row": 0,
       "column": 2,
@@ -77,8 +77,8 @@
       "direction": "down"
     },
     {
-      "clue": "Carell of \"The Office\"",
-      "answer": "STEVE",
+      "clue": "Baseball gloves",
+      "answer": "MITTS",
       "number": 3,
       "row": 0,
       "column": 3,
@@ -86,21 +86,21 @@
       "direction": "down"
     },
     {
-      "clue": "New York Times daily game with a Zen Mode",
-      "answer": "TILES",
+      "clue": "Discord, DoorDash, Duolingo, etc",
+      "answer": "APPS",
       "number": 4,
-      "row": 0,
-      "column": 4,
-      "length": 5,
+      "row": 1,
+      "column": 0,
+      "length": 4,
       "direction": "down"
     },
     {
-      "clue": "Shop ___ (cleaning equipment)",
-      "answer": "VAC",
+      "clue": "Famous ark-itect?",
+      "answer": "NOAH",
       "number": 5,
       "row": 1,
-      "column": 0,
-      "length": 3,
+      "column": 4,
+      "length": 4,
       "direction": "down"
     }
   ],
@@ -113,6 +113,6 @@
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-21T06:09:40.731391+00:00"
+    "retrievedAt": "2026-12-22T18:11:38.198666+00:00"
   }
 }

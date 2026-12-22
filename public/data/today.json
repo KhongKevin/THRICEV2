@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5604,
-      "category": "Arts & Culture",
-      "answer": "The Snowman",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "A boy and the title character hold hands flying from Brighton to the North Pole, in what best known work by the cartoonist Raymond Briggs?"
-        },
-        {
-          "points": 2,
-          "question": "What entirely wordless 1978 picture book ends bittersweet-ly with said boy coming outside to find his new friend has melted?"
-        },
-        {
-          "points": 1,
-          "question": "Don't overthink it. As opposed to a traditional carrot, the unnamed title character of what book has a tangerine for a nose and eyes made of coal?"
-        }
-      ]
-    },
-    {
-      "id": 5610,
-      "category": "Science & Nature",
-      "answer": "Tundra",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Depressions in the soil called alas, as well as fellfields and feldmarks, are things you might find if you happened to be in what biome?"
-        },
-        {
-          "points": 2,
-          "question": "Lichens, mosses, and other cushion plant species are also characteristic of what type of ecosystem that's found above the \"taiga belt\"?"
-        },
-        {
-          "points": 1,
-          "question": "A layer of permafrost beneath the soil is also a big indicator you're in what cold environment found atop mountains and in the Arctic Circle?"
-        }
-      ]
-    },
-    {
-      "id": 5607,
-      "category": "Consumer Stuff",
-      "answer": "Advent Calendars",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Between Gengenbach's actual town hall and students at Regensburg building ones out of nanostructures, Germany has both the largest and smallest WHAT WHATS?"
-        },
-        {
-          "points": 2,
-          "question": "The chocolate inside probably didn't hurt either. A Newsweek article about Eisenhower's grandkids helped popularize what holiday kitsch in the US?"
-        },
-        {
-          "points": 1,
-          "question": "With little boxes to open as you go, you can count the days till Christmas Eve using what seasonal type of \"calendars\"?"
-        }
-      ]
-    },
-    {
-      "id": 5591,
+      "id": 5579,
       "category": "Social Sciences",
-      "answer": "Herod",
+      "answer": "St. Nicholas",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Per Josephus, what Roman client king was named president of the Olympics after bailing them out financially in 12 BCE?"
+          "question": "An avowed Trinitarian, what Anatolian bishop supposedly smacked Arius in the face at the First Council of Nicaea?"
         },
         {
           "points": 2,
-          "question": "Commenting on the rough politics of Judea, Emperor Augustus supposedly quipped \"It is better to be WHAT KING's pig than his son\"?"
+          "question": "He spent three nights giving bags of gold to three poor girls who couldn't afford their dowries: That's a popular story about what saint from Myr?"
         },
         {
           "points": 1,
-          "question": "His name starts with \"H,\" and the Gospel of Matthew calls him infanticidal: I'm talking about what historic Jewish ruler during the time of Jesus?"
+          "question": "Though his feast day is December 6th, what patron of saint of children and toymakers is more associated today with December 25th?"
         }
       ]
     },
     {
-      "id": 5593,
-      "category": "Entertainment",
-      "answer": "Jack Frost",
+      "id": 5599,
+      "category": "Science & Nature",
+      "answer": "Lemmings",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Released just a year apart in the late '90s, what Shannon Elizabeth slasher film shares its title with a Michael Keaton family-comedy?"
+          "question": "Like furry cicadas, there are cyclical population explosions in Greenland and Finland for what migratory mammals in the subfamily arvicolinae?"
         },
         {
           "points": 2,
-          "question": "Fighting alongside Santa and the Easter Bunny, what supernatural figure is voiced by Chris Pine in DreamWorks' \"Rise of the Guardians\"?"
+          "question": "Ew. The 1950s Disney film \"White Wilderness\" popularized the myth that what Arctic animals engage in mass self-destruction?"
         },
         {
           "points": 1,
-          "question": "Per that Christmas \"chestnut song,\" what embodiment of winter goes around \"nipping at your nose\" when it's cold outside?"
+          "question": "If people are blindly following a crowd, they are said to be behaving like what rodents that start with \"L\"?"
+        }
+      ]
+    },
+    {
+      "id": 5595,
+      "category": "Entertainment",
+      "answer": "Feliz Navidad",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "He repeats them a few times: Puerto Rican singer José Feliciano wrote what 1970 song using only six Spanish words and 13 English words?"
+        },
+        {
+          "points": 2,
+          "question": "As opposed to saying \"happy New Year\" like in the Spanish verse, the lyrics \"from the bottom of my heart\" are added to the English verse of what holiday song?"
+        },
+        {
+          "points": 1,
+          "question": "So nice they sing it thrice! The name of what bilingual carol is literally just Spanish for \"merry Christmas\"?"
+        }
+      ]
+    },
+    {
+      "id": 5603,
+      "category": "Arts & Culture",
+      "answer": "The Polar Express",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Writer and illustrator Chris Van Allsburg won his two Caldecott awards for \"Jumanji\" and what 1985 story?"
+        },
+        {
+          "points": 2,
+          "question": "Due to a hole in his pocket, our narrator briefly loses a sleigh bell that his parents cannot hear in what surreal kid's book?"
+        },
+        {
+          "points": 1,
+          "question": "Inspiring an uncanny Tom Hanks movie, a young boy enjoys hot cocoa and visits Santa at the North Pole via what title locomotive?"
+        }
+      ]
+    },
+    {
+      "id": 5598,
+      "category": "Consumer Stuff",
+      "answer": "Tinsel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In 1971, the FDA finally ended the practice of using lead foil to make what simple holiday decorations?"
+        },
+        {
+          "points": 2,
+          "question": "A useful metaphor for its shiny-but-cheap nature, Hollywood is sometimes alliteratively called\"WHAT Town\"?"
+        },
+        {
+          "points": 1,
+          "question": "What shiny streamer-like ornaments evolved from the practice of hanging strips of silver on Christmas trees?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1271,
-    "dailyId": "1314",
-    "retrievedAt": "2026-12-21T06:09:38.515716+00:00"
+    "quizNumber": 1272,
+    "dailyId": "1315",
+    "retrievedAt": "2026-12-22T18:11:33.423330+00:00"
   }
 }
