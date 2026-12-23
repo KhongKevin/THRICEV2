@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-23",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5602,
+      "category": "Arts & Culture",
+      "answer": "Ebenezer Scrooge",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Belle is the former fiancée of what fictional character who meets two children named Ignorance and Want on his holiday journey?"
+        },
+        {
+          "points": 2,
+          "question": "The overworked Bob Cratchit clerks for what London businessman and known associate of Jacob Marley and Mr. Fezziwig?"
+        },
+        {
+          "points": 1,
+          "question": "Quite the humbug, what miser is visited by the ghosts of Christmas past, present, and future over the course of \"A Christmas Carol\"?"
+        }
+      ]
+    },
+    {
+      "id": 5586,
+      "category": "Social Sciences",
+      "answer": "Plane crash",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Will Rogers and Wiley Post both died in what sort of incident?"
+        },
+        {
+          "points": 2,
+          "question": "Lima named its airport after Jorge Chávez, a guy who died in what type of accident?"
+        },
+        {
+          "points": 1,
+          "question": "Oh, the irony! Aviator \"Butch\" O'Hare got a very busy airport named for him after dying in what type of crash?"
+        }
+      ]
+    },
+    {
+      "id": 5580,
+      "category": "Entertainment",
+      "answer": "Dunk",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Commenting on a play by center Joe Fortenberry, in 1936 the New York Times coined what phrase for a certain basketball shot?"
+        },
+        {
+          "points": 2,
+          "question": "From '67 to '76, the \"Lew Alcindor rule\" banned what shot in high school and college hoops?"
+        },
+        {
+          "points": 1,
+          "question": "Now with its own namesake NBA competition, what shot returned to NCAA b-ball with Arthur Erhat's amazing invention of breakway hoops?"
+        }
+      ]
+    },
+    {
+      "id": 5601,
+      "category": "Science & Nature",
+      "answer": "Winter Solstice",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Earth typically reaches its perihelion about two weeks after what astronomical event whose name comes from the Latin for \"sun stands still\"?"
+        },
+        {
+          "points": 2,
+          "question": "Casting the longest noontime shadows of the year everywhere else, the sun is directly above the Tropic of Capricorn during what yearly occurrence?"
+        },
+        {
+          "points": 1,
+          "question": "Stonehenge aligns almost perfectly with the sunset on what shortest day-slash-longest night of the year?"
+        }
+      ]
+    },
+    {
+      "id": 5606,
+      "category": "Consumer Stuff",
+      "answer": "Eggnog",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "An 1826 riot at West Point is named after what mixed dairy product?"
+        },
+        {
+          "points": 2,
+          "question": "Considering the amount of nutmeg on the island, Ronald Reagan often joked the US really invaded Grenada for the sake of what beverage?"
+        },
+        {
+          "points": 1,
+          "question": "Whipped yolks, sugar, and a little booze are all typical ingredients of what spiced holiday drink that's also known as \"milk punch\"?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1273,
+    "dailyId": "1316",
+    "retrievedAt": "2026-12-23T18:08:18.734865+00:00"
+  }
+}

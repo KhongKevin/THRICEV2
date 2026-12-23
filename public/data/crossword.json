@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#ATM#",
-    "ATEIN",
-    "PESTO",
-    "PASTA",
-    "SMASH"
+    "#OUT#",
+    "ANVIL",
+    "DIRTY",
+    "SCALE",
+    "#EYE#"
   ],
   "across": [
     {
-      "clue": "$$$ dispenser",
-      "answer": "ATM",
+      "clue": "Down and ___",
+      "answer": "OUT",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -21,8 +21,8 @@
       "direction": "across"
     },
     {
-      "clue": "Didn't go out for dinner",
-      "answer": "ATEIN",
+      "clue": "Block in blacksmithing",
+      "answer": "ANVIL",
       "number": 4,
       "row": 1,
       "column": 0,
@@ -30,8 +30,8 @@
       "direction": "across"
     },
     {
-      "clue": "With 7-Across, green noodle dish with an alliterative name",
-      "answer": "PESTO",
+      "clue": "Down and ___",
+      "answer": "DIRTY",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,8 +39,8 @@
       "direction": "across"
     },
     {
-      "clue": "See 6-Across",
-      "answer": "PASTA",
+      "clue": "Way to weigh",
+      "answer": "SCALE",
       "number": 7,
       "row": 3,
       "column": 0,
@@ -48,19 +48,19 @@
       "direction": "across"
     },
     {
-      "clue": "\"___ that like button!\" (YouTuber's phrase)",
-      "answer": "SMASH",
+      "clue": "Distinctive feature of a cyclops",
+      "answer": "EYE",
       "number": 8,
       "row": 4,
-      "column": 0,
-      "length": 5,
+      "column": 1,
+      "length": 3,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "First-string players",
-      "answer": "ATEAM",
+      "clue": "How hockey games are played and shrimp cocktail is served",
+      "answer": "ONICE",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -68,8 +68,8 @@
       "direction": "down"
     },
     {
-      "clue": "Actress Thompson of \"Creed\"",
-      "answer": "TESSA",
+      "clue": "Tanning bed emission",
+      "answer": "UVRAY",
       "number": 2,
       "row": 0,
       "column": 2,
@@ -77,8 +77,8 @@
       "direction": "down"
     },
     {
-      "clue": "Baseball gloves",
-      "answer": "MITTS",
+      "clue": "Tournament winner's achievement",
+      "answer": "TITLE",
       "number": 3,
       "row": 0,
       "column": 3,
@@ -86,33 +86,33 @@
       "direction": "down"
     },
     {
-      "clue": "Discord, DoorDash, Duolingo, etc",
-      "answer": "APPS",
+      "clue": "Sponsored interruptions",
+      "answer": "ADS",
       "number": 4,
       "row": 1,
       "column": 0,
-      "length": 4,
+      "length": 3,
       "direction": "down"
     },
     {
-      "clue": "Famous ark-itect?",
-      "answer": "NOAH",
+      "clue": "Harsh cleaning solution",
+      "answer": "LYE",
       "number": 5,
       "row": 1,
       "column": 4,
-      "length": 4,
+      "length": 3,
       "direction": "down"
     }
   ],
   "reconstruction": {
     "method": "ordered-run-backtracking-v1",
     "candidateCount": 1,
-    "rotationalAsymmetry": 4
+    "rotationalAsymmetry": 0
   },
   "source": {
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-22T18:11:38.198666+00:00"
+    "retrievedAt": "2026-12-23T18:08:23.361333+00:00"
   }
 }
