@@ -9,6 +9,7 @@ const games = {
   'daily-tens': 'Daily Tens',
   crossword: 'Crossword',
   'color-picker': 'Color Picker',
+  link: 'Link!',
 };
 
 export default function Header({ activeGame, onHelp, onNavigate }) {

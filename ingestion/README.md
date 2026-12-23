@@ -1,6 +1,6 @@
 # Automatic daily game ingestion
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` collects the current source-backed games—Thrice, Middle Word, Daily Tens, and the reconstructed crossword—validates the generated JSON, commits `public/data`, builds the frontend, and deploys GitHub Pages. This runs on GitHub's servers, so your PC may be off, asleep, disconnected, or restarting. There is no daily manual input and no personal access token stored in the repository.
+The GitHub Actions workflow in `.github/workflows/deploy.yml` collects the current source-backed games—Thrice, Middle Word, Daily Tens, Link, and the reconstructed crossword—validates the generated JSON, commits `public/data`, builds the frontend, and deploys GitHub Pages. This runs on GitHub's servers, so your PC may be off, asleep, disconnected, or restarting. There is no daily manual input and no personal access token stored in the repository.
 
 ## Schedule
 
@@ -45,6 +45,10 @@ The updater uses HTTPS-only host/path allowlists, response-size caps, transient-
 ## Daily Tens collection
 
 `python -m ingestion.update_daily_tens` checks the dated question and fetches the public category list identified by its answer type. It validates the names and confirms the list covers all ten ranked entries before replacing the published JSON. A failed or incomplete list fetch preserves the previous validated file. Same-day files from before the category list was added are refreshed on the next run.
+
+## Link collection
+
+`python -m ingestion.update_link` checks Word Tips' `robots.txt` and reads the public daily Connections answers page. It requires the requested Central date, a puzzle number, four categories, and 16 unique tiles before atomically replacing `public/data/link.json`. The GitHub workflow treats a source failure as optional and keeps the last validated puzzle. Same-day reruns skip the source request.
 
 ## Crossword collection and reconstruction
 

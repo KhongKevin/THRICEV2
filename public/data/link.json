@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "number": 1291,
+  "groups": [
+    {
+      "category": "PIECE OF MUSIC",
+      "tiles": ["CUT", "NUMBER", "SONG", "TRACK"]
+    },
+    {
+      "category": "ASIAN CURRENCIES",
+      "tiles": ["DONG", "WON", "YEN", "YUAN"]
+    },
+    {
+      "category": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+      "tiles": ["HAN", "INDIANA", "JACK", "RICK"]
+    },
+    {
+      "category": "STARTS OF CITRUS FRUITS",
+      "tiles": ["CLEMENT", "GRAPE", "ORANG", "TANG"]
+    }
+  ],
+  "source": {
+    "name": "Word Tips",
+    "url": "https://word.tips/todays-nyt-connections-answers/",
+    "retrievedAt": "2026-12-23T19:01:25+00:00"
+  }
+}

@@ -7,6 +7,7 @@ export function routeFromHash(hash) {
   if (value === 'daily-tens') return 'daily-tens';
   if (value === 'crossword') return 'crossword';
   if (value === 'color-picker') return 'color-picker';
+  if (value === 'link') return 'link';
   return 'trivia';
 }
 
@@ -14,6 +15,7 @@ export function titleForRoute(route) {
   const names = {
     'daily-tens': 'Daily Tens', 'five-letters': 'Five Letters', crossword: 'Crossword',
     'color-picker': 'Color Picker', 'middle-word': 'Middle Word',
+    link: 'Link!',
   };
   return Object.hasOwn(names, route) ? names[route] + ' — ' + BRAND_NAME : BRAND_NAME + ' — Daily Trivia';
 }

@@ -89,6 +89,15 @@ jobs:
         if: steps.crossword.outcome == 'failure'
         shell: bash
         run: echo "Crossword collection or reconstruction failed. Deploying the last validated crossword." >> "$GITHUB_STEP_SUMMARY"
+      - name: Collect today's Link puzzle
+        id: link
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python -m ingestion.update_link
+      - name: Note Link fallback
+        if: steps.link.outcome == 'failure'
+        shell: bash
+        run: echo "Link collection failed. Deploying the last validated Link puzzle." >> "$GITHUB_STEP_SUMMARY"
       - name: Build static site and validate game data
         run: npm run build
       - name: Save validated game data

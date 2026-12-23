@@ -94,6 +94,10 @@ Open `#/daily-tens` to find the ten ranked answers with at most five misses. The
 
 Open `#/crossword` to play the reconstructed daily grid. The scheduled collector reads the ordered Across and Down clue/answer lists from [WordFinder's NYT Mini answers page](https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/), verifies the published date, reconstructs the rectangle, assigns normal crossword numbers, validates every run against the grid, and writes `public/data/crossword.json`. The browser never scrapes the third-party page; gameplay only reads the checked-in static JSON.
 
+## Link!
+
+Open `#/link` to play a randomized grid of 16 tiles. Select or deselect tiles, then submit exactly four to guess a category. Correct groups leave the grid; four incorrect submitted groups end the game. Progress and the shuffled order are saved per puzzle date. The daily collector reads the four published groups from [Word Tips' Connections answers page](https://word.tips/todays-nyt-connections-answers/), validates the date and all 16 unique tiles, and writes `public/data/link.json`. If collection fails, the last validated puzzle remains available.
+
 The grid and clues stay obscured until you press **Start Game**. The stopwatch measures elapsed time from that click through the final correct letter, including time away from the page. The grid and timestamps save together in this browser. Typing fills or replaces the selected square, then moves to the next empty square in the active clue. Click a clue or press Space at an intersection to change direction, use arrow keys to move, and press Backspace to clear a letter. **Restart Game** clears the grid and resets the stopwatch. The grid supports rectangular puzzles of 5x5 or larger.
 
 ### How grid reconstruction works
