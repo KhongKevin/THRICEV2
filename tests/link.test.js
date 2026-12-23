@@ -2,7 +2,7 @@ import { beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  clearLinkGame, LINK_MISTAKE_LIMIT, newLinkGame, restoreLinkGame, saveLinkGame,
+  clearLinkGame, isLinkOneOff, LINK_MISTAKE_LIMIT, newLinkGame, restoreLinkGame, saveLinkGame,
   shuffledLinkOrder, submitLinkGuess, validateLinkPuzzle,
 } from '../src/utils/link.js';
 import { routeFromHash, titleForRoute } from '../src/utils/routes.js';
@@ -48,6 +48,18 @@ test('only a submitted four tile group enters a guess and four mistakes end play
   assert.equal(state.mistakes, 4);
   assert.equal(state.finished, true);
   assert.strictEqual(submitLinkGuess(state, [4, 5, 6, 7]).state, state);
+});
+
+test('a guess with three tiles from one group is one off', () => {
+  assert.equal(isLinkOneOff([0, 1, 2, 4]), true);
+  assert.equal(isLinkOneOff([0, 1, 4, 5]), false);
+  assert.equal(isLinkOneOff([0, 1, 2, 3]), false);
+  const game = newLinkGame();
+  const close = submitLinkGuess(game, [0, 1, 2, 4]);
+  assert.equal(close.status, 'miss');
+  assert.equal(close.oneOff, true);
+  assert.equal(close.state.mistakes, 1);
+  assert.equal(submitLinkGuess(close.state, [0, 1, 4, 5]).oneOff, false);
 });
 
 test('repeat attempts are free and saved progress is reconstructed', () => {

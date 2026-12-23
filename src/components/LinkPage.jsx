@@ -1,12 +1,19 @@
 import { useEffect, useState } from 'react';
 import { loadLinkPuzzle } from '../services/linkService.js';
-import { clearLinkGame, LINK_MISTAKE_LIMIT, loadLinkGame, newLinkGame, saveLinkGame, submitLinkGuess } from '../utils/link.js';
+import { clearLinkGame, isLinkOneOff, LINK_MISTAKE_LIMIT, loadLinkGame, newLinkGame, saveLinkGame, submitLinkGuess } from '../utils/link.js';
 import Icon from './Icon.jsx';
 import Modal from './Modal.jsx';
 import './link.css';
 
 const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const colors = ['yellow', 'green', 'blue', 'purple'];
+
+function initialFeedback(game) {
+  const oneOff = isLinkOneOff(game.guesses.at(-1));
+  if (oneOff) return { message: game.finished ? 'One off! Four mistakes used.' : 'One off!', oneOff: true };
+  if (game.finished) return { message: game.solved.length === 4 ? 'All four groups linked!' : 'Game over. Try again tomorrow or restart.', oneOff: false };
+  return { message: 'Select four tiles to make a group.', oneOff: false };
+}
 
 export function LinkRules() {
   return <>
@@ -18,7 +25,7 @@ export function LinkRules() {
 function LinkGame({ puzzle }) {
   const [game, setGame] = useState(() => loadLinkGame(puzzle));
   const [selected, setSelected] = useState([]);
-  const [message, setMessage] = useState('Select four tiles to make a group.');
+  const [feedback, setFeedback] = useState(() => initialFeedback(game));
   const [saved, setSaved] = useState(true);
   const [confirmRestart, setConfirmRestart] = useState(false);
   const tiles = puzzle.groups.flatMap((group) => group.tiles);
@@ -36,23 +43,24 @@ function LinkGame({ puzzle }) {
     const result = submitLinkGuess(game, selected);
     if (result.status === 'invalid') return;
     if (result.status === 'repeat') {
-      setMessage('You already tried that group. No mistake used.');
+      setFeedback({ message: 'You already tried that group. No mistake used.', oneOff: false });
       return;
     }
     setGame(result.state);
     setSaved(saveLinkGame(puzzle, result.state));
     setSelected([]);
-    setMessage(result.status === 'hit'
-      ? `${puzzle.groups[result.group].category} — linked!`
-      : result.state.finished ? 'Four mistakes used. The groups are revealed below.'
-        : `${LINK_MISTAKE_LIMIT - result.state.mistakes} mistakes left.`);
+    setFeedback(result.status === 'hit'
+      ? { message: result.state.finished ? 'All four groups linked!' : `${puzzle.groups[result.group].category} — linked!`, oneOff: false }
+      : result.oneOff
+        ? { message: result.state.finished ? 'One off! Four mistakes used.' : 'One off!', oneOff: true }
+        : { message: result.state.finished ? 'Four mistakes used. The groups are revealed below.' : `${LINK_MISTAKE_LIMIT - result.state.mistakes} mistakes left.`, oneOff: false });
   }
 
   function restart() {
     setSaved(clearLinkGame(puzzle));
     setGame(newLinkGame());
     setSelected([]);
-    setMessage('Select four tiles to make a group.');
+    setFeedback({ message: 'Select four tiles to make a group.', oneOff: false });
     setConfirmRestart(false);
   }
 
@@ -84,7 +92,7 @@ function LinkGame({ puzzle }) {
           </div>)}
       </div>
 
-      <p className="link-feedback" role="status">{game.finished ? won ? 'All four groups linked!' : 'Game over. Try again tomorrow or restart.' : message}</p>
+      <p className="link-feedback" data-one-off={feedback.oneOff || undefined} role="status">{feedback.message}</p>
       {!game.finished && <div className="link-actions">
         <button type="button" className="button button-outline" disabled={selected.length === 0} onClick={() => setSelected([])}>Deselect all</button>
         <button type="button" className="button button-primary" disabled={selected.length !== 4} onClick={submit}>Submit<Icon name="arrow" /></button>

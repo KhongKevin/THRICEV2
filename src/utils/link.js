@@ -39,6 +39,16 @@ export function newLinkGame(random) {
   return { order: shuffledLinkOrder(random), guesses: [], solved: [], mistakes: 0, finished: false };
 }
 
+export function isLinkOneOff(guess) {
+  if (!Array.isArray(guess) || guess.length !== 4) return false;
+  const counts = [0, 0, 0, 0];
+  for (const index of guess) {
+    if (!Number.isInteger(index) || index < 0 || index > 15) return false;
+    counts[Math.floor(index / 4)]++;
+  }
+  return counts.includes(3);
+}
+
 export function submitLinkGuess(game, selected) {
   if (game.finished || !Array.isArray(selected) || selected.length !== 4
       || new Set(selected).size !== 4 || selected.some((index) => !Number.isInteger(index) || index < 0 || index > 15
@@ -55,7 +65,7 @@ export function submitLinkGuess(game, selected) {
     ...game, guesses: [...game.guesses, guess], solved, mistakes,
     finished: solved.length === LINK_GROUPS || mistakes >= LINK_MISTAKE_LIMIT,
   };
-  return { status: hit ? 'hit' : 'miss', group: hit ? group : null, state };
+  return { status: hit ? 'hit' : 'miss', group: hit ? group : null, oneOff: !hit && isLinkOneOff(guess), state };
 }
 
 export function restoreLinkGame(saved, puzzle) {
