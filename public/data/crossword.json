@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#OUT#",
-    "ANVIL",
-    "DIRTY",
-    "SCALE",
-    "#EYE#"
+    "#PSST",
+    "JELLY",
+    "ONEUP",
+    "ANDGO",
+    "NESS#"
   ],
   "across": [
     {
-      "clue": "Down and ___",
-      "answer": "OUT",
+      "clue": "[I have a secret!]",
+      "answer": "PSST",
       "number": 1,
       "row": 0,
       "column": 1,
-      "length": 3,
+      "length": 4,
       "direction": "across"
     },
     {
-      "clue": "Block in blacksmithing",
-      "answer": "ANVIL",
-      "number": 4,
+      "clue": "The Oxford English Dictionary added the \"envious\" meaning of this word in 2026",
+      "answer": "JELLY",
+      "number": 5,
       "row": 1,
       "column": 0,
       "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Down and ___",
-      "answer": "DIRTY",
+      "clue": "Do a little better than",
+      "answer": "ONEUP",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,8 +39,8 @@
       "direction": "across"
     },
     {
-      "clue": "Way to weigh",
-      "answer": "SCALE",
+      "clue": "\"Ready, set ... begin!\"",
+      "answer": "ANDGO",
       "number": 7,
       "row": 3,
       "column": 0,
@@ -48,19 +48,19 @@
       "direction": "across"
     },
     {
-      "clue": "Distinctive feature of a cyclops",
-      "answer": "EYE",
+      "clue": "Loch ___ monster",
+      "answer": "NESS",
       "number": 8,
       "row": 4,
-      "column": 1,
-      "length": 3,
+      "column": 0,
+      "length": 4,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "How hockey games are played and shrimp cocktail is served",
-      "answer": "ONICE",
+      "clue": "Cylinder-shaped pasta",
+      "answer": "PENNE",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -68,8 +68,8 @@
       "direction": "down"
     },
     {
-      "clue": "Tanning bed emission",
-      "answer": "UVRAY",
+      "clue": "Classic winter toys",
+      "answer": "SLEDS",
       "number": 2,
       "row": 0,
       "column": 2,
@@ -77,8 +77,8 @@
       "direction": "down"
     },
     {
-      "clue": "Tournament winner's achievement",
-      "answer": "TITLE",
+      "clue": "Slimy garden pests",
+      "answer": "SLUGS",
       "number": 3,
       "row": 0,
       "column": 3,
@@ -86,21 +86,21 @@
       "direction": "down"
     },
     {
-      "clue": "Sponsored interruptions",
-      "answer": "ADS",
+      "clue": "\"See you son,\" say, for \"See you soon\"",
+      "answer": "TYPO",
       "number": 4,
-      "row": 1,
-      "column": 0,
-      "length": 3,
+      "row": 0,
+      "column": 4,
+      "length": 4,
       "direction": "down"
     },
     {
-      "clue": "Harsh cleaning solution",
-      "answer": "LYE",
+      "clue": "___ Jett, rock icon who co-founded Blackheart Records",
+      "answer": "JOAN",
       "number": 5,
       "row": 1,
-      "column": 4,
-      "length": 3,
+      "column": 0,
+      "length": 4,
       "direction": "down"
     }
   ],
@@ -113,6 +113,6 @@
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-23T18:08:23.361333+00:00"
+    "retrievedAt": "2026-12-24T17:54:25.222610+00:00"
   }
 }

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-24",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5609,
+      "category": "Science & Nature",
+      "answer": "Claws",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A close relative of the velociraptor, the deinonychus gets its name from the Greek for \"terrible WHATS\"?"
+        },
+        {
+          "points": 2,
+          "question": "Growing directly from the ends of bones, what hardened keratin structures are very important for animals like eagles and monitor lizards?"
+        },
+        {
+          "points": 1,
+          "question": "Dad joke time! How is a cat on the beach like Christmas? It has \"Sandy WHATS\"?"
+        }
+      ]
+    },
+    {
+      "id": 5581,
+      "category": "Social Sciences",
+      "answer": "Yule",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"Waking\" fruit trees and singing to neighbors over spiced beverages, wassailing emerged as a custom associated with what holiday?"
+        },
+        {
+          "points": 2,
+          "question": "Goats made of straw and special logs — either for burning or made of cake — are other European traditions inspired by what Scandinavian festival?"
+        },
+        {
+          "points": 1,
+          "question": "Coinciding with the Winter Solstice, Neo-Pagans still observe what log-loving holiday that Norway's Haakon Haraldsson merged with Christmas in the 10th century?"
+        }
+      ]
+    },
+    {
+      "id": 5592,
+      "category": "Entertainment",
+      "answer": "Miracle on 34th Street",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "After making her debut in \"Mrs. Doubtfire,\" \"Matilda\" actress Mara Wilson starred opposite Richard Attenborough in what 1994 remake?"
+        },
+        {
+          "points": 2,
+          "question": "Edmund Gwenn won an Oscar for playing a Macy's employee who wins a court case thanks to the US Postal Service, in what 1947 film?"
+        },
+        {
+          "points": 1,
+          "question": "A man claims to be the real Santa Claus in what oft-remade classic that mostly takes place just north of 33rd Street in Manhattan?"
+        }
+      ]
+    },
+    {
+      "id": 5597,
+      "category": "Consumer Stuff",
+      "answer": "Hibiscus",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Among Greenbar Distillery's stable of liqueurs is one flavored with what national floral emblem of Haiti?"
+        },
+        {
+          "points": 2,
+          "question": "Rose mallow is another name for what flower with a roselle variety used for a tangy, red tea?"
+        },
+        {
+          "points": 1,
+          "question": "Lower blood pressure and antioxidants are a couple of great reasons for ingesting what H-word flower?"
+        }
+      ]
+    },
+    {
+      "id": 5590,
+      "category": "Arts & Culture",
+      "answer": "30 Rockefeller Plaza",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The Diego Rivera mural \"Man at the Crossroads\" was demolished in the '30s, delaying the opening of what NYC building?"
+        },
+        {
+          "points": 2,
+          "question": "The famous \"Lunch atop a Skyscraper\" photo was taken while what building near Radio City Music Hall was under construction?"
+        },
+        {
+          "points": 1,
+          "question": "Tina Fey can tell you there's a statue of Prometheus, an ice-skating rink, and a big ol' Christmas Tree presently in front of what Art Deco building?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1274,
+    "dailyId": "1317",
+    "retrievedAt": "2026-12-24T17:54:23.434365+00:00"
+  }
+}
