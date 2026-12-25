@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5594,
+      "category": "Entertainment",
+      "answer": "Jingle",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Hallmark has made two stop-motion animated specials about the adorable dog owner Andrew and WHO the Husky Puppy?"
+        },
+        {
+          "points": 2,
+          "question": "Arnold Schwarzenegger plays a workaholic dad trying to track down a Turbo Man action figure in the film \"WHAT All the Way\"?"
+        },
+        {
+          "points": 1,
+          "question": "Going on a \"Christmas Journey,\" Forest Whitaker plays a toymaker named Jeronicus in the Netflix musical \"WHAT Jangle\"?"
+        }
+      ]
+    },
+    {
+      "id": 5582,
+      "category": "Arts & Culture",
+      "answer": "Lena Dunham",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What \"Tiny Furniture\" filmmaker is one of the judges for the 2027 Booker Prize?"
+        },
+        {
+          "points": 2,
+          "question": "The 2023 doc \"Judy Blume Forever\" featured what \"Too Much\" creator and \"Not That Kind of Girl\" memoirist?"
+        },
+        {
+          "points": 1,
+          "question": "Adam Driver's behind-the-scenes temper on \"Girls\" got a lot of attention with the release of what author's 2026 memoir \"Famesick\"?"
+        }
+      ]
+    },
+    {
+      "id": 5608,
+      "category": "Science & Nature",
+      "answer": "Reindeer/Caribou",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Twice every year, the Dolphin-Union population of what semi-domesticated species migrates to Canada's Victoria Island across a frozen strait?"
+        },
+        {
+          "points": 2,
+          "question": "The Sami people are known to sleep in tents called lavvu that get most of their insulation from the pelts of what hoofed mammal?"
+        },
+        {
+          "points": 1,
+          "question": "We're not sure how he does it, but since the 1800s Santa has managed to get a team of what antlered animals airborne to pull his sleigh?"
+        }
+      ]
+    },
+    {
+      "id": 5588,
+      "category": "Social Sciences",
+      "answer": "Shroud of Turin",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Margaret de Charny got two castles and an excommunication from the Catholic Church, for selling what relic to the House of Savoy in 1453?"
+        },
+        {
+          "points": 2,
+          "question": "In 1988 three labs controversially carbon-dated what piece of cloth to sometime between 1260-1390 CE?"
+        },
+        {
+          "points": 1,
+          "question": "Even more striking in photographic negatives, the image of a man on what Italian linen has led many to believe it was the burial cloth of Jesus Christ?"
+        }
+      ]
+    },
+    {
+      "id": 5596,
+      "category": "Consumer Stuff",
+      "answer": "Tiger",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Bruce Lee's classic black-and-yellow sneaks were made by the Japanese sneaker concern, Onitsuka WHAT?"
+        },
+        {
+          "points": 2,
+          "question": "Singapore's first locally brewed beer is named for what Asian apex predator?"
+        },
+        {
+          "points": 1,
+          "question": "Probably because they love sugar and hate cinnamon, what kind of big cat has long been the spokesmodel for Frosted Flakes?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1275,
+    "dailyId": "1318",
+    "retrievedAt": "2026-12-25T17:54:51.266233+00:00"
+  }
+}
