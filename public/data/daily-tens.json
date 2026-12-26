@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-25",
-  "id": 963,
-  "title": "Countries by Total Christian Population",
-  "metric": "Count of Total Christians",
+  "date": "2026-12-26",
+  "id": 964,
+  "title": "Largest Countries Ending in \"stan\" or \"ia\"",
+  "metric": "Total area (sq km). UN-recognized english name",
   "answers": [
-    [
-      "United States of America"
-    ],
-    [
-      "Brazil"
-    ],
-    [
-      "Mexico"
-    ],
-    [
-      "Philippines"
-    ],
     [
       "Russia"
     ],
     [
-      "Nigeria"
+      "Australia"
     ],
     [
-      "Democratic Republic of the Congo"
+      "India"
+    ],
+    [
+      "Kazakhstan"
+    ],
+    [
+      "Algeria"
+    ],
+    [
+      "Saudi Arabia"
+    ],
+    [
+      "Indonesia"
+    ],
+    [
+      "Mongolia"
+    ],
+    [
+      "Colombia"
     ],
     [
       "Ethiopia"
-    ],
-    [
-      "South Africa"
-    ],
-    [
-      "Italy"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "Pew Research Center",
-    "rankingUrl": "https://en.wikipedia.org/wiki/Christianity_by_country",
+    "rankingName": "WIKI",
+    "rankingUrl": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
     "answerType": "un_nations",
-    "retrievedAt": "2026-12-25T17:54:52.637270+00:00"
+    "retrievedAt": "2026-12-26T16:57:39.299215+00:00"
   },
   "possibleAnswers": [
     "AFGHANISTAN",

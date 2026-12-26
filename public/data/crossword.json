@@ -1,66 +1,104 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "title": "The Mini Crossword",
-  "width": 5,
-  "height": 5,
+  "width": 7,
+  "height": 7,
   "grid": [
-    "LEE##",
-    "OVALS",
-    "LETIT",
-    "#NEMO",
-    "#SNOW"
+    "LIST###",
+    "OCTADS#",
+    "TURNRED",
+    "##IGAVE",
+    "RIPOPEN",
+    "EVE#ERS",
+    "FED#SEE"
   ],
   "across": [
     {
-      "clue": "Olympic gymnast Suni ___",
-      "answer": "LEE",
+      "clue": "\"Naughty\" or \"Nice\"",
+      "answer": "LIST",
       "number": 1,
       "row": 0,
+      "column": 0,
+      "length": 4,
+      "direction": "across"
+    },
+    {
+      "clue": "Groups of eight, like Santa's reindeer",
+      "answer": "OCTADS",
+      "number": 5,
+      "row": 1,
+      "column": 0,
+      "length": 6,
+      "direction": "across"
+    },
+    {
+      "clue": "What Santa's cheeks do in the wintertime",
+      "answer": "TURNRED",
+      "number": 8,
+      "row": 2,
+      "column": 0,
+      "length": 7,
+      "direction": "across"
+    },
+    {
+      "clue": "\"___ it my best shot!\"",
+      "answer": "IGAVE",
+      "number": 10,
+      "row": 3,
+      "column": 2,
+      "length": 5,
+      "direction": "across"
+    },
+    {
+      "clue": "Unwrap eagerly, as a Christmas present",
+      "answer": "RIPOPEN",
+      "number": 11,
+      "row": 4,
+      "column": 0,
+      "length": 7,
+      "direction": "across"
+    },
+    {
+      "clue": "Christmas ___",
+      "answer": "EVE",
+      "number": 13,
+      "row": 5,
       "column": 0,
       "length": 3,
       "direction": "across"
     },
     {
-      "clue": "Squashed circles",
-      "answer": "OVALS",
-      "number": 4,
-      "row": 1,
+      "clue": "Sounds of verbal hesitation",
+      "answer": "ERS",
+      "number": 14,
+      "row": 5,
+      "column": 4,
+      "length": 3,
+      "direction": "across"
+    },
+    {
+      "clue": "U.S. central bank, with \"the\"",
+      "answer": "FED",
+      "number": 15,
+      "row": 6,
       "column": 0,
-      "length": 5,
+      "length": 3,
       "direction": "across"
     },
     {
-      "clue": "With 9-Across, phrase repeated three times in a classic holiday tune",
-      "answer": "LETIT",
-      "number": 7,
-      "row": 2,
-      "column": 0,
-      "length": 5,
-      "direction": "across"
-    },
-    {
-      "clue": "Pixar clownfish",
-      "answer": "NEMO",
-      "number": 8,
-      "row": 3,
-      "column": 1,
-      "length": 4,
-      "direction": "across"
-    },
-    {
-      "clue": "See 7-Across",
-      "answer": "SNOW",
-      "number": 9,
-      "row": 4,
-      "column": 1,
-      "length": 4,
+      "clue": "\"Do you ___ what I ___?\" (repeated question in a popular Christmas song)",
+      "answer": "SEE",
+      "number": 16,
+      "row": 6,
+      "column": 4,
+      "length": 3,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "Equivalent of this emoji: 🤣",
-      "answer": "LOL",
+      "clue": "Place to park",
+      "answer": "LOT",
       "number": 1,
       "row": 0,
       "column": 0,
@@ -68,51 +106,87 @@
       "direction": "down"
     },
     {
-      "clue": "Odds' opposites",
-      "answer": "EVENS",
+      "clue": "Hospital area, for short",
+      "answer": "ICU",
       "number": 2,
       "row": 0,
       "column": 1,
-      "length": 5,
+      "length": 3,
       "direction": "down"
     },
     {
-      "clue": "Like the cookies left out on Christmas Eve (but by whom?)",
-      "answer": "EATEN",
+      "clue": "Like candy canes",
+      "answer": "STRIPED",
       "number": 3,
       "row": 0,
       "column": 2,
+      "length": 7,
+      "direction": "down"
+    },
+    {
+      "clue": "Expressive dance from Argentina",
+      "answer": "TANGO",
+      "number": 4,
+      "row": 0,
+      "column": 3,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Fancy transport to the red carpet",
-      "answer": "LIMO",
-      "number": 5,
-      "row": 1,
-      "column": 3,
-      "length": 4,
-      "direction": "down"
-    },
-    {
-      "clue": "Tuck away",
-      "answer": "STOW",
+      "clue": "Window coverings",
+      "answer": "DRAPES",
       "number": 6,
       "row": 1,
       "column": 4,
-      "length": 4,
+      "length": 6,
+      "direction": "down"
+    },
+    {
+      "clue": "Dangerous, as a thunderstorm",
+      "answer": "SEVERE",
+      "number": 7,
+      "row": 1,
+      "column": 5,
+      "length": 6,
+      "direction": "down"
+    },
+    {
+      "clue": "Opposite of airy, for a cake",
+      "answer": "DENSE",
+      "number": 9,
+      "row": 2,
+      "column": 6,
+      "length": 5,
+      "direction": "down"
+    },
+    {
+      "clue": "Football official",
+      "answer": "REF",
+      "number": 11,
+      "row": 4,
+      "column": 0,
+      "length": 3,
+      "direction": "down"
+    },
+    {
+      "clue": "\"To All the Boys ___ Loved Before\" (2018 rom-com)",
+      "answer": "IVE",
+      "number": 12,
+      "row": 4,
+      "column": 1,
+      "length": 3,
       "direction": "down"
     }
   ],
   "reconstruction": {
     "method": "ordered-run-backtracking-v1",
-    "candidateCount": 1,
-    "rotationalAsymmetry": 4
+    "candidateCount": 6,
+    "rotationalAsymmetry": 16
   },
   "source": {
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-25T17:54:53.394848+00:00"
+    "retrievedAt": "2026-12-26T16:57:40.091798+00:00"
   }
 }
