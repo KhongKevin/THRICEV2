@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5612,
-      "category": "Social Sciences",
-      "answer": "Krampus",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Masks used in \"Perchtenlaufen\" are thought to be the inspiration for what figure whose preferred weapon is a birch rod?"
-        },
-        {
-          "points": 2,
-          "question": "19th-century Austria and Germany saw a boom in holiday postcards depicting what monster who in some traditions is called the son of Hel?"
-        },
-        {
-          "points": 1,
-          "question": "In early December, many Central European towns host \"runs\" where people dress up as what horned tongue-wagging demon who accompanies St. Nick?"
-        }
-      ]
-    },
-    {
-      "id": 5613,
-      "category": "Consumer Stuff",
-      "answer": "Snowglobe",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Erwin Perzy I tried shining light through a glass of water to aid in surgery, stumbling on the idea for what souvenirs?"
-        },
-        {
-          "points": 2,
-          "question": "\"Flitter\" is the industry name for the white plastic and glitter found floating in water and/or antifreeze in what ubiquitous collectibles?"
-        },
-        {
-          "points": 1,
-          "question": "The universe of \"St. Elsewhere\" is implied to take place entirely inside of what glass object that when shaken makes a tiny blizzard?"
-        }
-      ]
-    },
-    {
-      "id": 5611,
-      "category": "Entertainment",
-      "answer": "Mrs. Claus",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Bonnie Hunt opposite J.K. Simmons, and Goldie Hawn opposite Kurt Russell, have both played what underappreciated character?"
-        },
-        {
-          "points": 2,
-          "question": "A Tim Allen sequel introduces Elizabeth Mitchell as Carol Calvin, the woman who eventually becomes what archetypal figure?"
-        },
-        {
-          "points": 1,
-          "question": "In \"Santa Claus is Comin' to Town,\" the school teacher Miss Jessica marries Kris Kringle and then changes her name to WHAT?"
-        }
-      ]
-    },
-    {
-      "id": 5615,
-      "category": "Arts & Culture",
-      "answer": "A Visit from St. Nicholas",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "What Clement Clarke Moore poem was first published anonymously in the December 23rd, 1823 issue of the Troy Sentinel?"
-        },
-        {
-          "points": 2,
-          "question": "Our narrator is settling down to bed with his wife when his night gets interrupted, in what holiday ballad?"
-        },
-        {
-          "points": 1,
-          "question": "Reindeer like Dasher and Donner get name-dropped in what holiday poem that takes place on Christmas Eve, per its oft-quoted first line?"
-        }
-      ]
-    },
-    {
-      "id": 5614,
+      "id": 5628,
       "category": "Science & Nature",
-      "answer": "Absolute Zero",
+      "answer": "Venn diagram",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Per the third law of thermodynamics, entropy approaches a constant as a system in equilibrium approaches what temperature?"
+          "question": "The classic Mastercard logo looks a hell of a lot like what type of illustration that's also called a \"logic diagram\"?"
         },
         {
           "points": 2,
-          "question": "Superfluidity occurs as a liquid approaches what hypothetical state that scientists used to believe would cause atoms to cease all motion?"
+          "question": "\"Eulerian Circles\" was John Something's original name for what set theory representations?"
         },
         {
           "points": 1,
-          "question": "-273.15​ ​degrees Celsius or -459.67​ Fahrenheit are roughly equivalent to what theoretically lowest possible temperature?"
+          "question": "A certain \"Fast and Furious\" star appears in the intersection of two circles filled by Dwayne Johnson and Joe Pesci, in an internet take on what type of logic illustration?"
+        }
+      ]
+    },
+    {
+      "id": 5621,
+      "category": "Arts & Culture",
+      "answer": "Ode",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Pindaric, Horatian, and irregular are the three typical forms of what type of poetry?"
+        },
+        {
+          "points": 2,
+          "question": "Strophe, antistrophe, epode is the standard structure for what type of poetry that John Keats wrote \"on a Grecian Urn\"?"
+        },
+        {
+          "points": 1,
+          "question": "Keats never mentions Garfield's dog nemesis in his poem, \"WHAT on a Nightingale\"?"
+        }
+      ]
+    },
+    {
+      "id": 5629,
+      "category": "Social Sciences",
+      "answer": "Atlas Mountains",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Named for a Greek Titan, what mountain range counts the Barbary macaque, Barbary leopard, and Barbary stag among its wildlife?"
+        },
+        {
+          "points": 2,
+          "question": "Central Morocco's Toubkal is the highest mountain in what range?"
+        },
+        {
+          "points": 1,
+          "question": "Named for the titan who held up the sky, specifically, what mountain range spans Morocco, Algeria and Tunisia?"
+        }
+      ]
+    },
+    {
+      "id": 5624,
+      "category": "Consumer Stuff",
+      "answer": "Carlsberg",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A swastika appeared in some of the original logos of what Danish beer brand named for its founder?"
+        },
+        {
+          "points": 2,
+          "question": "Four stone elephants bearing the initials of brewer Carl Jacobsen's kids greet visitors at the gates of what beer brand's Copenhagen brewery?"
+        },
+        {
+          "points": 1,
+          "question": "\"BRR GLACES\" is the only halfway decent anagram we could get out of the name of what beer brand?"
+        }
+      ]
+    },
+    {
+      "id": 5618,
+      "category": "Entertainment",
+      "answer": "Dazed and Confused",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Hyperpop icon Slayyyter took her name from a stoner character in what 1993 coming-of-age comedy?"
+        },
+        {
+          "points": 2,
+          "question": "Melissa Maerz's oral history \"Alright, Alright, Alright\" recounts the making of what Richard Linklater film named for a Led Zeppelin song?"
+        },
+        {
+          "points": 1,
+          "question": "Matthew McConaughey, Ben Affleck, and Parker Posey got early career bumps from what drunk and stoned movie about the last day of school?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1276,
-    "dailyId": "1319",
-    "retrievedAt": "2026-12-26T16:57:37.883016+00:00"
+    "quizNumber": 1277,
+    "dailyId": "1320",
+    "retrievedAt": "2026-12-27T17:29:44.636834+00:00"
   }
 }
