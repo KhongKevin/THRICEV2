@@ -1,97 +1,98 @@
 {
-  "date": "2026-12-27",
-  "id": 965,
-  "title": "Most Downloaded iPhone Apps of 2026",
-  "metric": "US 2026 Downloads",
+  "date": "2026-12-28",
+  "id": 966,
+  "title": "Fast Food Chains by US Revenue",
+  "metric": "2025 US System-Wide Sales",
   "answers": [
     [
-      "ChatGPT"
+      "McDonald's"
     ],
     [
-      "Google Gemini"
+      "Starbucks"
     ],
     [
-      "TikTok"
+      "Chick-fil-A"
     ],
     [
-      "WhatsApp"
+      "Taco Bell"
     ],
     [
-      "Google"
+      "Dunkin'"
     ],
     [
-      "Threads"
+      "Wendy's"
     ],
     [
-      "YouTube"
+      "Chipotle"
     ],
     [
-      "Instagram"
+      "Burger King"
     ],
     [
-      "Gmail"
+      "Domino's"
     ],
     [
-      "CapCut"
+      "Subway"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "Apple's 2026 Year-End Charts",
-    "rankingUrl": "https://apps.apple.com/us/iphone/story/id6822888594",
-    "answerType": "ios_apps_2026",
-    "retrievedAt": "2026-12-27T17:29:46.176948+00:00"
+    "rankingName": "QSR Magazine",
+    "rankingUrl": "https://www.qsrmagazine.com/story/qsr-50-2026-top-50-fast-food-chains-ranked-by-sales/",
+    "answerType": "fast_food4",
+    "retrievedAt": "2026-12-28T21:40:15.035716+00:00"
   },
   "possibleAnswers": [
-    "AIRBNB",
-    "AMAZON",
-    "AMAZON PRIME VIDEO",
-    "CANVA",
-    "CAPCUT",
-    "CASH APP",
-    "CHATGPT",
-    "CLAUDE",
-    "DISCORD",
-    "DISNEY+",
-    "DOORDASH",
-    "DUOLINGO",
-    "FACEBOOK",
-    "GMAIL",
-    "GOOGLE",
-    "GOOGLE CHROME",
-    "GOOGLE GEMINI",
-    "GOOGLE MAPS",
-    "GROK",
-    "HINGE",
-    "HULU",
-    "INSTAGRAM",
-    "KALSHI",
-    "LINKEDIN",
-    "LYFT",
-    "MICROSOFT OUTLOOK",
-    "MICROSOFT TEAMS",
-    "MUSE",
-    "NETFLIX",
-    "PAYPAL",
-    "PINTEREST",
-    "REDDIT",
-    "ROBINHOOD",
-    "SNAPCHAT",
-    "SPOTIFY",
-    "TELEGRAM MESSENGER",
-    "TEMU",
-    "THREADS",
-    "TIKTOK",
-    "TINDER",
-    "TWITCH",
-    "UBER",
-    "VENMO",
-    "WALMART",
-    "WHATNOT",
-    "WHATSAPP",
-    "X (TWITTER)",
-    "YOUTUBE",
-    "ZOOM"
+    "7 BREW",
+    "ARBY'S",
+    "BOJANGLES",
+    "BURGER KING",
+    "CARL'S JR.",
+    "CAVA",
+    "CHICK-FIL-A",
+    "CHIPOTLE",
+    "CHURCH'S CHICKEN",
+    "CRUMBL",
+    "CULVER'S",
+    "DAIRY QUEEN",
+    "DAVE'S HOT CHICKEN",
+    "DEL TACO",
+    "DOMINO'S",
+    "DUNKIN'",
+    "DUTCH BROS",
+    "EL POLLO LOCO",
+    "FIREHOUSE SUBS",
+    "FIVE GUYS",
+    "FREDDY'S",
+    "HARDEE'S",
+    "IN-N-OUT",
+    "JACK IN THE BOX",
+    "JERSEY MIKE'S",
+    "JIMMY JOHN'S",
+    "KFC",
+    "LITTLE CAESARS",
+    "MARCO'S PIZZA",
+    "MCALISTER'S",
+    "MCDONALD'S",
+    "NOTHING BUNDT CAKES",
+    "PANDA EXPRESS",
+    "PANERA",
+    "PAPA JOHNS",
+    "PIZZA HUT",
+    "POPEYES",
+    "QDOBA",
+    "RAISING CANE'S",
+    "SCOOTER'S COFFEE",
+    "SHAKE SHACK",
+    "SONIC DRIVE-IN",
+    "STARBUCKS",
+    "SUBWAY",
+    "TACO BELL",
+    "TROPICAL SMOOTHIE CAFE",
+    "WENDY'S",
+    "WHATABURGER",
+    "WINGSTOP",
+    "ZAXBYS"
   ]
 }

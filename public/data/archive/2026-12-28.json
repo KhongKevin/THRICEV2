@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-28",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5620,
+      "category": "Arts & Culture",
+      "answer": "1920s",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Fritz Lickint published an early study linking tobacco and cancer, in what decade that saw Magritte paint the pipe-denying \"The Treachery of Images\"?"
+        },
+        {
+          "points": 2,
+          "question": "Penicillin and latex condoms popped up in what jazzy decade that saw Edna Ferber win a Pulitzer for \"So Big\"?"
+        },
+        {
+          "points": 1,
+          "question": "Sinclair Lewis dropped \"Main Street\" at the beginning of what decade that ended with Wall Street's Depression-starting Black Tuesday?"
+        }
+      ]
+    },
+    {
+      "id": 5622,
+      "category": "Consumer Stuff",
+      "answer": "Pad Thai",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Kuy Teav Chha is a Cambodian spin on what stir fry dish named for one of the countries next to them?"
+        },
+        {
+          "points": 2,
+          "question": "During a wartime rice shortage, Prime Minister Plaek Phibunsongkhram pushed for what divine, tamarin-infused noodle confection to become a national dish?"
+        },
+        {
+          "points": 1,
+          "question": "\"Stir-fried Thailand\" is a rough translation of what eggy noodle dish?"
+        }
+      ]
+    },
+    {
+      "id": 5623,
+      "category": "Social Sciences",
+      "answer": "Alibaba",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A couple of the world's most visited websites, retailers Tmall and Taobao are controlled by what Jack Ma-founded company?"
+        },
+        {
+          "points": 2,
+          "question": "2014 saw the then-world's largest IPO from what Chinese Amazon-equivalent that trades on the NYSE as BABA?"
+        },
+        {
+          "points": 1,
+          "question": "\"Open sesame\" is the catchphrase of the \"1001 Nights\" character whose name is used for what Chinese tech and e-tail giant?"
+        }
+      ]
+    },
+    {
+      "id": 5631,
+      "category": "Science & Nature",
+      "answer": "Lake Baikal",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The second-largest Eurasian lake is what one that's home to namesake species of bush warblers and teals?"
+        },
+        {
+          "points": 2,
+          "question": "Speaking of namesake animals, there's a seal named after what Siberian lake with more water than all of the Great Lakes combined ?"
+        },
+        {
+          "points": 1,
+          "question": "Home to a namesake sturgeon, the deepest lake in the world is what front-of-the-alphabet one that anagrams to ALKALI BEAK?"
+        }
+      ]
+    },
+    {
+      "id": 5626,
+      "category": "Entertainment",
+      "answer": "Monty Python",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Terry Hughes taped the 1982 \"Live at the Hollywood Bowl\" concert film of what comedy group that had two Terrys already?"
+        },
+        {
+          "points": 2,
+          "question": "Bring out your dead! Terry Jones and Graham Chapman are the two deceased members of what groundbreaking British sketch troupe?"
+        },
+        {
+          "points": 1,
+          "question": "North Yorkshire's Black Sheep Brewery released a Holy Grail Ale in 1999 to celebrate the 30th anniversary of what comedy team?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1278,
+    "dailyId": "1321",
+    "retrievedAt": "2026-12-28T21:40:12.114904+00:00"
+  }
+}
