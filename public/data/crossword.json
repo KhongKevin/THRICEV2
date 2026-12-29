@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#FISH",
-    "CIRCE",
-    "ALARM",
-    "METUP",
-    "STEM#"
+    "ACES#",
+    "AMMO#",
+    "HOARD",
+    "#NITE",
+    "##LAW"
   ],
   "across": [
     {
-      "clue": "The dwarf goby is one of the world's smallest, with adults only growing to the size of a fingernail",
-      "answer": "FISH",
+      "clue": "AA, at a casino",
+      "answer": "ACES",
       "number": 1,
       "row": 0,
-      "column": 1,
+      "column": 0,
       "length": 4,
       "direction": "across"
     },
     {
-      "clue": "Witch in the \"Odyssey\"",
-      "answer": "CIRCE",
+      "clue": "BB, for a pellet gun",
+      "answer": "AMMO",
       "number": 5,
       "row": 1,
       "column": 0,
-      "length": 5,
+      "length": 4,
       "direction": "across"
     },
     {
-      "clue": "Device used in the a.m. … that starts with \"A\" and ends with \"M\"",
-      "answer": "ALARM",
+      "clue": "Never throw anything away",
+      "answer": "HOARD",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,80 +39,80 @@
       "direction": "across"
     },
     {
-      "clue": "Got drinks, say",
-      "answer": "METUP",
-      "number": 7,
+      "clue": "Kid Cudi's \"Day 'n' ___\"",
+      "answer": "NITE",
+      "number": 8,
       "row": 3,
-      "column": 0,
-      "length": 5,
+      "column": 1,
+      "length": 4,
       "direction": "across"
     },
     {
-      "clue": "Discarded part of a strawberry",
-      "answer": "STEM",
-      "number": 8,
+      "clue": "Bad thing to break",
+      "answer": "LAW",
+      "number": 9,
       "row": 4,
-      "column": 0,
-      "length": 4,
+      "column": 2,
+      "length": 3,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "___ mignon",
-      "answer": "FILET",
+      "clue": "Partner of \"ooh\"",
+      "answer": "AAH",
       "number": 1,
       "row": 0,
-      "column": 1,
-      "length": 5,
+      "column": 0,
+      "length": 3,
       "direction": "down"
     },
     {
-      "clue": "Furious",
-      "answer": "IRATE",
+      "clue": "\"Hey, we've gotta move!\"",
+      "answer": "CMON",
       "number": 2,
+      "row": 0,
+      "column": 1,
+      "length": 4,
+      "direction": "down"
+    },
+    {
+      "clue": "CC, maybe",
+      "answer": "EMAIL",
+      "number": 3,
       "row": 0,
       "column": 2,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Swarm of reporters",
-      "answer": "SCRUM",
-      "number": 3,
+      "clue": "Kinda ___",
+      "answer": "SORTA",
+      "number": 4,
       "row": 0,
       "column": 3,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Cannabis plant",
-      "answer": "HEMP",
-      "number": 4,
-      "row": 0,
+      "clue": "Covering on early-morning grass",
+      "answer": "DEW",
+      "number": 7,
+      "row": 2,
       "column": 4,
-      "length": 4,
-      "direction": "down"
-    },
-    {
-      "clue": "Video call needs, for short",
-      "answer": "CAMS",
-      "number": 5,
-      "row": 1,
-      "column": 0,
-      "length": 4,
+      "length": 3,
       "direction": "down"
     }
   ],
   "reconstruction": {
     "method": "ordered-run-backtracking-v1",
     "candidateCount": 1,
-    "rotationalAsymmetry": 0
+    "rotationalAsymmetry": 2
   },
   "source": {
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-28T21:40:15.876010+00:00"
+    "retrievedAt": "2026-12-29T19:01:49.458669+00:00"
   }
 }

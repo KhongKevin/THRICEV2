@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-29",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5633,
+      "category": "Consumer Stuff",
+      "answer": "Peppermint",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Morocco produces most of the world's supply of what sweet-smelling plant that makes a natural mosquito repellent?"
+        },
+        {
+          "points": 2,
+          "question": "The candy PEZ gets its name from the German word for what plant that's a hybrid of watermint and spearmint?"
+        },
+        {
+          "points": 1,
+          "question": "A plate of York candy did in fact inspire Charles Schultz to create the \"Peanuts\" character \"WHO Patty\"?"
+        }
+      ]
+    },
+    {
+      "id": 5619,
+      "category": "Arts & Culture",
+      "answer": "A Raisin in the Sun",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Bruce Norris's 2010 play \"Clybourne Park\" centers on the white family that sold the Younger family the house in what 1959 play?"
+        },
+        {
+          "points": 2,
+          "question": "Sidney Poitier and Ruby Dee originated the roles of the elder Youngers, in the first Broadway run of what Lorraine Hansberry play?"
+        },
+        {
+          "points": 1,
+          "question": "Langston Hughes's poem \"Harlem\" provided the title for what play with surprisingly few references to sultanas?"
+        }
+      ]
+    },
+    {
+      "id": 5632,
+      "category": "Science & Nature",
+      "answer": "Furlong",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Just like the old Roman \"stadia,\" what more modern unit of distance equals 1/8 of a mile?"
+        },
+        {
+          "points": 2,
+          "question": "The same distance as an oxen could plow a furrow without a coffee break, there are 220 yards in one of what unit?"
+        },
+        {
+          "points": 1,
+          "question": "The guy who played John Connor in \"T2\" could tell you that what unit of distance is now used primarily for horse racing?"
+        }
+      ]
+    },
+    {
+      "id": 5630,
+      "category": "Social Sciences",
+      "answer": "Guyana",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The only South American country with English as an official language is what sparsely-populated nation on the Atlantic?"
+        },
+        {
+          "points": 2,
+          "question": "Venezuela has spent decades trying to annex the Essequibo region of what neighboring country whose capital is Georgetown?"
+        },
+        {
+          "points": 1,
+          "question": "Neighboring French Guiana but spelled differently, what South American country is officially a \"co-operative republic\"?"
+        }
+      ]
+    },
+    {
+      "id": 5634,
+      "category": "Entertainment",
+      "answer": "Hallmark",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"The Way Home,\" and \"Good Witch\" are limited series that ran on what channel that's owned by the same company as Crayola?"
+        },
+        {
+          "points": 2,
+          "question": "Appearing in \"The Wedding Veil\" trilogy and \"Crossword Mysteries,\" Lacey Chabert has done a record a 45 movies with what cable channel?"
+        },
+        {
+          "points": 1,
+          "question": "What greeting card company is behind TV original movies like \"Three Wise Men and A Baby\" and \"Christmas Under Wraps\"?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1279,
+    "dailyId": "1322",
+    "retrievedAt": "2026-12-29T19:01:46.052733+00:00"
+  }
+}
