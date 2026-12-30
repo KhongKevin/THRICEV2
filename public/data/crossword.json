@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "ACES#",
-    "AMMO#",
-    "HOARD",
-    "#NITE",
-    "##LAW"
+    "#TACK",
+    "PIZZA",
+    "OTTER",
+    "ELECT",
+    "TECH#"
   ],
   "across": [
     {
-      "clue": "AA, at a casino",
-      "answer": "ACES",
+      "clue": "Bulletin board fastener",
+      "answer": "TACK",
       "number": 1,
       "row": 0,
-      "column": 0,
+      "column": 1,
       "length": 4,
       "direction": "across"
     },
     {
-      "clue": "BB, for a pellet gun",
-      "answer": "AMMO",
+      "clue": "Circular food in a square box",
+      "answer": "PIZZA",
       "number": 5,
       "row": 1,
       "column": 0,
-      "length": 4,
+      "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Never throw anything away",
-      "answer": "HOARD",
+      "clue": "Thick-coated aquatic mammal",
+      "answer": "OTTER",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,80 +39,80 @@
       "direction": "across"
     },
     {
-      "clue": "Kid Cudi's \"Day 'n' ___\"",
-      "answer": "NITE",
-      "number": 8,
+      "clue": "Vote in",
+      "answer": "ELECT",
+      "number": 7,
       "row": 3,
-      "column": 1,
-      "length": 4,
+      "column": 0,
+      "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Bad thing to break",
-      "answer": "LAW",
-      "number": 9,
+      "clue": "The \"T\" of STEAM, for short",
+      "answer": "TECH",
+      "number": 8,
       "row": 4,
-      "column": 2,
-      "length": 3,
+      "column": 0,
+      "length": 4,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "Partner of \"ooh\"",
-      "answer": "AAH",
+      "clue": "Vehicle ownership document",
+      "answer": "TITLE",
       "number": 1,
       "row": 0,
-      "column": 0,
-      "length": 3,
-      "direction": "down"
-    },
-    {
-      "clue": "\"Hey, we've gotta move!\"",
-      "answer": "CMON",
-      "number": 2,
-      "row": 0,
       "column": 1,
-      "length": 4,
+      "length": 5,
       "direction": "down"
     },
     {
-      "clue": "CC, maybe",
-      "answer": "EMAIL",
-      "number": 3,
+      "clue": "Bygone Mexican civilization",
+      "answer": "AZTEC",
+      "number": 2,
       "row": 0,
       "column": 2,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Kinda ___",
-      "answer": "SORTA",
-      "number": 4,
+      "clue": "Language from which we get \"robot\" and \"polka\"",
+      "answer": "CZECH",
+      "number": 3,
       "row": 0,
       "column": 3,
       "length": 5,
       "direction": "down"
     },
     {
-      "clue": "Covering on early-morning grass",
-      "answer": "DEW",
-      "number": 7,
-      "row": 2,
+      "clue": "Mario ___ (Nintendo racing game)",
+      "answer": "KART",
+      "number": 4,
+      "row": 0,
       "column": 4,
-      "length": 3,
+      "length": 4,
+      "direction": "down"
+    },
+    {
+      "clue": "T.S. Eliot or W.H. Auden",
+      "answer": "POET",
+      "number": 5,
+      "row": 1,
+      "column": 0,
+      "length": 4,
       "direction": "down"
     }
   ],
   "reconstruction": {
     "method": "ordered-run-backtracking-v1",
     "candidateCount": 1,
-    "rotationalAsymmetry": 2
+    "rotationalAsymmetry": 0
   },
   "source": {
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-29T19:01:49.458669+00:00"
+    "retrievedAt": "2026-12-30T18:40:56.542198+00:00"
   }
 }

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-30",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5627,
+      "category": "Social Sciences",
+      "answer": "Sword(s)",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "About 130 feet above the ground, the apex of Baghdad's Qaws al-Naṣr Victory Arch is formed by two WHATS?"
+        },
+        {
+          "points": 2,
+          "question": "Russia's \"The Motherland Calls\" statue is a giant lady holding what dangerous thing in her right hand?"
+        },
+        {
+          "points": 1,
+          "question": "Many supreme courts worldwide have a representation of Justice as a blindfolded woman holding scales and what pointy thing?"
+        }
+      ]
+    },
+    {
+      "id": 5636,
+      "category": "Consumer Stuff",
+      "answer": "Strawberry",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A real springtime treat, ichigo daifuku is a mochi stuffed with what fruit?"
+        },
+        {
+          "points": 2,
+          "question": "Bepi Tosolini's bright-red Fragola Liqueur is flavored with what berry?"
+        },
+        {
+          "points": 1,
+          "question": "Erdbeeren und Sahne is a basic-ass German dessert combing cream with what fruit that makes up 1/3 of Neapolitan ice cream?"
+        }
+      ]
+    },
+    {
+      "id": 5635,
+      "category": "Entertainment",
+      "answer": "Ferris Bueller's Day Off",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A vintage Gordie Howe Red Wings jersey, a replica 1961 Ferrari 250 GT California Spyder, and Marc Chagall's real \"American Windows\" are production pieces from what 1986 movie?"
+        },
+        {
+          "points": 2,
+          "question": "Mostly known for the 2003 bop \"I'm Shakin',\" the band Rooney yoinked their name from an educator in what 1986 comedy?"
+        },
+        {
+          "points": 1,
+          "question": "Jennifer Aniston played Jeannie, the sister of the titular school ditcher originated by Matthew Broderick, in an early '90s TV show based on what '86 John Hughes movie?"
+        }
+      ]
+    },
+    {
+      "id": 5617,
+      "category": "Arts & Culture",
+      "answer": "Exit",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Time and fate vary. We may have multiple lives in different universes. So goes Emily St. John Mandel's 2026 novel \"WHAT Party\"?"
+        },
+        {
+          "points": 2,
+          "question": "We're all screwed. There's no escaping it. Hell is other people. That's the gist of Jean-Paul Sartre's bummer play, \"No WHAT\"?"
+        },
+        {
+          "points": 1,
+          "question": "Antigonus is chased offstage dramatically in the famous Shakespeare stage direction, \"WHAT, pursued by a beare\"?"
+        }
+      ]
+    },
+    {
+      "id": 5616,
+      "category": "Science & Nature",
+      "answer": "Intel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The invention of the microprocessor is usually credited to Texas Instruments and what California tech company?"
+        },
+        {
+          "points": 2,
+          "question": "What semiconductor company started its alliterative \"Inside\" campaign back in 1991?"
+        },
+        {
+          "points": 1,
+          "question": "Pentium is one of the core processors pushed out by what smart tech company?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1280,
+    "dailyId": "1323",
+    "retrievedAt": "2026-12-30T18:40:51.923042+00:00"
+  }
+}

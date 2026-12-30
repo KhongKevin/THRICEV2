@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5633,
-      "category": "Consumer Stuff",
-      "answer": "Peppermint",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Morocco produces most of the world's supply of what sweet-smelling plant that makes a natural mosquito repellent?"
-        },
-        {
-          "points": 2,
-          "question": "The candy PEZ gets its name from the German word for what plant that's a hybrid of watermint and spearmint?"
-        },
-        {
-          "points": 1,
-          "question": "A plate of York candy did in fact inspire Charles Schultz to create the \"Peanuts\" character \"WHO Patty\"?"
-        }
-      ]
-    },
-    {
-      "id": 5619,
-      "category": "Arts & Culture",
-      "answer": "A Raisin in the Sun",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Bruce Norris's 2010 play \"Clybourne Park\" centers on the white family that sold the Younger family the house in what 1959 play?"
-        },
-        {
-          "points": 2,
-          "question": "Sidney Poitier and Ruby Dee originated the roles of the elder Youngers, in the first Broadway run of what Lorraine Hansberry play?"
-        },
-        {
-          "points": 1,
-          "question": "Langston Hughes's poem \"Harlem\" provided the title for what play with surprisingly few references to sultanas?"
-        }
-      ]
-    },
-    {
-      "id": 5632,
-      "category": "Science & Nature",
-      "answer": "Furlong",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Just like the old Roman \"stadia,\" what more modern unit of distance equals 1/8 of a mile?"
-        },
-        {
-          "points": 2,
-          "question": "The same distance as an oxen could plow a furrow without a coffee break, there are 220 yards in one of what unit?"
-        },
-        {
-          "points": 1,
-          "question": "The guy who played John Connor in \"T2\" could tell you that what unit of distance is now used primarily for horse racing?"
-        }
-      ]
-    },
-    {
-      "id": 5630,
+      "id": 5627,
       "category": "Social Sciences",
-      "answer": "Guyana",
+      "answer": "Sword(s)",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The only South American country with English as an official language is what sparsely-populated nation on the Atlantic?"
+          "question": "About 130 feet above the ground, the apex of Baghdad's Qaws al-Naṣr Victory Arch is formed by two WHATS?"
         },
         {
           "points": 2,
-          "question": "Venezuela has spent decades trying to annex the Essequibo region of what neighboring country whose capital is Georgetown?"
+          "question": "Russia's \"The Motherland Calls\" statue is a giant lady holding what dangerous thing in her right hand?"
         },
         {
           "points": 1,
-          "question": "Neighboring French Guiana but spelled differently, what South American country is officially a \"co-operative republic\"?"
+          "question": "Many supreme courts worldwide have a representation of Justice as a blindfolded woman holding scales and what pointy thing?"
         }
       ]
     },
     {
-      "id": 5634,
-      "category": "Entertainment",
-      "answer": "Hallmark",
+      "id": 5636,
+      "category": "Consumer Stuff",
+      "answer": "Strawberry",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "\"The Way Home,\" and \"Good Witch\" are limited series that ran on what channel that's owned by the same company as Crayola?"
+          "question": "A real springtime treat, ichigo daifuku is a mochi stuffed with what fruit?"
         },
         {
           "points": 2,
-          "question": "Appearing in \"The Wedding Veil\" trilogy and \"Crossword Mysteries,\" Lacey Chabert has done a record a 45 movies with what cable channel?"
+          "question": "Bepi Tosolini's bright-red Fragola Liqueur is flavored with what berry?"
         },
         {
           "points": 1,
-          "question": "What greeting card company is behind TV original movies like \"Three Wise Men and A Baby\" and \"Christmas Under Wraps\"?"
+          "question": "Erdbeeren und Sahne is a basic-ass German dessert combing cream with what fruit that makes up 1/3 of Neapolitan ice cream?"
+        }
+      ]
+    },
+    {
+      "id": 5635,
+      "category": "Entertainment",
+      "answer": "Ferris Bueller's Day Off",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A vintage Gordie Howe Red Wings jersey, a replica 1961 Ferrari 250 GT California Spyder, and Marc Chagall's real \"American Windows\" are production pieces from what 1986 movie?"
+        },
+        {
+          "points": 2,
+          "question": "Mostly known for the 2003 bop \"I'm Shakin',\" the band Rooney yoinked their name from an educator in what 1986 comedy?"
+        },
+        {
+          "points": 1,
+          "question": "Jennifer Aniston played Jeannie, the sister of the titular school ditcher originated by Matthew Broderick, in an early '90s TV show based on what '86 John Hughes movie?"
+        }
+      ]
+    },
+    {
+      "id": 5617,
+      "category": "Arts & Culture",
+      "answer": "Exit",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Time and fate vary. We may have multiple lives in different universes. So goes Emily St. John Mandel's 2026 novel \"WHAT Party\"?"
+        },
+        {
+          "points": 2,
+          "question": "We're all screwed. There's no escaping it. Hell is other people. That's the gist of Jean-Paul Sartre's bummer play, \"No WHAT\"?"
+        },
+        {
+          "points": 1,
+          "question": "Antigonus is chased offstage dramatically in the famous Shakespeare stage direction, \"WHAT, pursued by a beare\"?"
+        }
+      ]
+    },
+    {
+      "id": 5616,
+      "category": "Science & Nature",
+      "answer": "Intel",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The invention of the microprocessor is usually credited to Texas Instruments and what California tech company?"
+        },
+        {
+          "points": 2,
+          "question": "What semiconductor company started its alliterative \"Inside\" campaign back in 1991?"
+        },
+        {
+          "points": 1,
+          "question": "Pentium is one of the core processors pushed out by what smart tech company?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1279,
-    "dailyId": "1322",
-    "retrievedAt": "2026-12-29T19:01:46.052733+00:00"
+    "quizNumber": 1280,
+    "dailyId": "1323",
+    "retrievedAt": "2026-12-30T18:40:51.923042+00:00"
   }
 }
