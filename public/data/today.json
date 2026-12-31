@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5627,
-      "category": "Social Sciences",
-      "answer": "Sword(s)",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "About 130 feet above the ground, the apex of Baghdad's Qaws al-Naṣr Victory Arch is formed by two WHATS?"
-        },
-        {
-          "points": 2,
-          "question": "Russia's \"The Motherland Calls\" statue is a giant lady holding what dangerous thing in her right hand?"
-        },
-        {
-          "points": 1,
-          "question": "Many supreme courts worldwide have a representation of Justice as a blindfolded woman holding scales and what pointy thing?"
-        }
-      ]
-    },
-    {
-      "id": 5636,
-      "category": "Consumer Stuff",
-      "answer": "Strawberry",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "A real springtime treat, ichigo daifuku is a mochi stuffed with what fruit?"
-        },
-        {
-          "points": 2,
-          "question": "Bepi Tosolini's bright-red Fragola Liqueur is flavored with what berry?"
-        },
-        {
-          "points": 1,
-          "question": "Erdbeeren und Sahne is a basic-ass German dessert combing cream with what fruit that makes up 1/3 of Neapolitan ice cream?"
-        }
-      ]
-    },
-    {
-      "id": 5635,
-      "category": "Entertainment",
-      "answer": "Ferris Bueller's Day Off",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "A vintage Gordie Howe Red Wings jersey, a replica 1961 Ferrari 250 GT California Spyder, and Marc Chagall's real \"American Windows\" are production pieces from what 1986 movie?"
-        },
-        {
-          "points": 2,
-          "question": "Mostly known for the 2003 bop \"I'm Shakin',\" the band Rooney yoinked their name from an educator in what 1986 comedy?"
-        },
-        {
-          "points": 1,
-          "question": "Jennifer Aniston played Jeannie, the sister of the titular school ditcher originated by Matthew Broderick, in an early '90s TV show based on what '86 John Hughes movie?"
-        }
-      ]
-    },
-    {
-      "id": 5617,
+      "id": 5637,
       "category": "Arts & Culture",
-      "answer": "Exit",
+      "answer": "Midnight",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Time and fate vary. We may have multiple lives in different universes. So goes Emily St. John Mandel's 2026 novel \"WHAT Party\"?"
+          "question": "The death of Danny Hansford in Savannah, GA inspired the John Berendt true crime book \"WHEN in the Garden of Good and Evil\"?"
         },
         {
           "points": 2,
-          "question": "We're all screwed. There's no escaping it. Hell is other people. That's the gist of Jean-Paul Sartre's bummer play, \"No WHAT\"?"
+          "question": "The title group is born precisely at the moment of India's independence in the Salman Rushdie work \"WHEN's Children\"?"
         },
         {
           "points": 1,
-          "question": "Antigonus is chased offstage dramatically in the famous Shakespeare stage direction, \"WHAT, pursued by a beare\"?"
+          "question": "Show the Bostonian riding through the night, Grant Wood borrowed a title from Longfellow for his painting \"The WHEN Ride of Paul Revere\"?"
         }
       ]
     },
     {
-      "id": 5616,
+      "id": 5649,
       "category": "Science & Nature",
-      "answer": "Intel",
+      "answer": "Blobfish",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The invention of the microprocessor is usually credited to Texas Instruments and what California tech company?"
+          "question": "\"Go home evolution, you're drunk\" is the caption on Kerryn Parkinson's viral photo of what fish?"
         },
         {
           "points": 2,
-          "question": "What semiconductor company started its alliterative \"Inside\" campaign back in 1991?"
+          "question": "SNL's Kate McKinnon once played a mermaid based on what soft-boned fish that lacks a swim bladder?"
         },
         {
           "points": 1,
-          "question": "Pentium is one of the core processors pushed out by what smart tech company?"
+          "question": "Hence its demeaning nickname, what deep-sea fish turns to \"mush\" when its rapidly depressurized?"
+        }
+      ]
+    },
+    {
+      "id": 5651,
+      "category": "Consumer Stuff",
+      "answer": "Sequins",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A French name for a Venetian coin gave us the name of what decorative objects that were made of metal before the 19th century?"
+        },
+        {
+          "points": 2,
+          "question": "Though technically spangles have a hole at the top and diamanté are shaped like diamonds, both terms can be used interchangeably to refer to what material?"
+        },
+        {
+          "points": 1,
+          "question": "Olympic ice skaters and The Supremes help to popularize what material that's made up of several small and shiny ornaments strung in a \"sequence\"?"
+        }
+      ]
+    },
+    {
+      "id": 5644,
+      "category": "Social Sciences",
+      "answer": "Hannibal Barca",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What brother of Mago and Hasdrubal won the battle of Lake Trasimene, and is depicted on modern currency in Tunisia?"
+        },
+        {
+          "points": 2,
+          "question": "Even after he was defeated by Scipio at the Battle of Zama, Ancient Romans would use the phrase \"WHO is at the gates\" to imply a looming dread?"
+        },
+        {
+          "points": 1,
+          "question": "A cannibal played by Anthony Hopkins shares his first name with what Carthaginian general who marched elephants over the Alps?"
+        }
+      ]
+    },
+    {
+      "id": 5650,
+      "category": "Entertainment",
+      "answer": "New Year's Eve",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Seth Meyer and Jessica Biel play expectant parents competing for a hospital bonus, in what 2011 Katherine Heigl comedy?"
+        },
+        {
+          "points": 2,
+          "question": "Ashton Kutcher and Lea Michele play two characters stuck in an elevator that nearly kiss at midnight, in what Garry Marshall movie?"
+        },
+        {
+          "points": 1,
+          "question": "2010's \"Valentines Day\" was followed up by what other star-studded holiday comedy that takes place on December 31st?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1280,
-    "dailyId": "1323",
-    "retrievedAt": "2026-12-30T18:40:51.923042+00:00"
+    "quizNumber": 1281,
+    "dailyId": "1324",
+    "retrievedAt": "2026-12-31T18:58:00.599765+00:00"
   }
 }

@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#TACK",
-    "PIZZA",
-    "OTTER",
-    "ELECT",
-    "TECH#"
+    "#SAT#",
+    "SCRUB",
+    "PATTI",
+    "ABOUT",
+    "#SOS#"
   ],
   "across": [
     {
-      "clue": "Bulletin board fastener",
-      "answer": "TACK",
+      "clue": "Earned a dog treat, perhaps",
+      "answer": "SAT",
       "number": 1,
       "row": 0,
       "column": 1,
-      "length": 4,
+      "length": 3,
       "direction": "across"
     },
     {
-      "clue": "Circular food in a square box",
-      "answer": "PIZZA",
-      "number": 5,
+      "clue": "Wash vigorously",
+      "answer": "SCRUB",
+      "number": 4,
       "row": 1,
       "column": 0,
       "length": 5,
       "direction": "across"
     },
     {
-      "clue": "Thick-coated aquatic mammal",
-      "answer": "OTTER",
+      "clue": "___ Smith, only National Book Award winner in the Rock and Roll Hall of Fame",
+      "answer": "PATTI",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,8 +39,8 @@
       "direction": "across"
     },
     {
-      "clue": "Vote in",
-      "answer": "ELECT",
+      "clue": "Approximately",
+      "answer": "ABOUT",
       "number": 7,
       "row": 3,
       "column": 0,
@@ -48,19 +48,19 @@
       "direction": "across"
     },
     {
-      "clue": "The \"T\" of STEAM, for short",
-      "answer": "TECH",
+      "clue": "Sailor's \"Help!\"",
+      "answer": "SOS",
       "number": 8,
       "row": 4,
-      "column": 0,
-      "length": 4,
+      "column": 1,
+      "length": 3,
       "direction": "across"
     }
   ],
   "down": [
     {
-      "clue": "Vehicle ownership document",
-      "answer": "TITLE",
+      "clue": "Picket line crossers",
+      "answer": "SCABS",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -68,8 +68,8 @@
       "direction": "down"
     },
     {
-      "clue": "Bygone Mexican civilization",
-      "answer": "AZTEC",
+      "clue": "\"Star Wars\" booper and beeper, familiarly",
+      "answer": "ARTOO",
       "number": 2,
       "row": 0,
       "column": 2,
@@ -77,8 +77,8 @@
       "direction": "down"
     },
     {
-      "clue": "Language from which we get \"robot\" and \"polka\"",
-      "answer": "CZECH",
+      "clue": "Poofy skirts in a dress-up box",
+      "answer": "TUTUS",
       "number": 3,
       "row": 0,
       "column": 3,
@@ -86,21 +86,21 @@
       "direction": "down"
     },
     {
-      "clue": "Mario ___ (Nintendo racing game)",
-      "answer": "KART",
+      "clue": "Spot for a relaxing weekend",
+      "answer": "SPA",
       "number": 4,
-      "row": 0,
-      "column": 4,
-      "length": 4,
+      "row": 1,
+      "column": 0,
+      "length": 3,
       "direction": "down"
     },
     {
-      "clue": "T.S. Eliot or W.H. Auden",
-      "answer": "POET",
+      "clue": "Tiny amount",
+      "answer": "BIT",
       "number": 5,
       "row": 1,
-      "column": 0,
-      "length": 4,
+      "column": 4,
+      "length": 3,
       "direction": "down"
     }
   ],
@@ -113,6 +113,6 @@
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-30T18:40:56.542198+00:00"
+    "retrievedAt": "2026-12-31T18:58:04.675842+00:00"
   }
 }

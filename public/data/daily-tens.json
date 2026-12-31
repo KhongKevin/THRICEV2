@@ -1,98 +1,69 @@
 {
-  "date": "2026-12-30",
-  "id": 968,
-  "title": "Most Eastern States",
-  "metric": "Easternmost Point",
+  "date": "2026-12-31",
+  "id": 969,
+  "title": "Most Popular New Year's Resolutions for 2027",
+  "metric": "Forbes survey asked respondents to select up to three resolutions from a list of choices",
   "answers": [
     [
-      "Maine"
+      "Improve finances"
     ],
     [
-      "Massachusetts"
+      "Lose weight"
     ],
     [
-      "New Hampshire"
+      "Get better sleep"
     ],
     [
-      "Rhode Island"
+      "Improve mental health"
     ],
     [
-      "Vermont"
+      "Improve fitness"
     ],
     [
-      "Connecticut"
+      "Make more time for loved ones"
     ],
     [
-      "New York"
+      "Stop smoking"
     ],
     [
-      "New Jersey"
+      "Improve diet"
     ],
     [
-      "Pennsylvania"
+      "Travel more"
     ],
     [
-      "Delaware"
+      "Learn a new skill"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "WIKI",
-    "rankingUrl": "https://en.wikipedia.org/wiki/List_of_extreme_points_of_U.S._states_and_territories?utm_source=chatgpt.com",
-    "answerType": "us_states",
-    "retrievedAt": "2026-12-30T18:40:55.392398+00:00"
+    "rankingName": "Forbes Health",
+    "rankingUrl": "https://www.forbes.com/health/mind/new-years-resolutions-statistics/",
+    "answerType": "resolutions",
+    "retrievedAt": "2026-12-31T18:58:03.518012+00:00"
   },
   "possibleAnswers": [
-    "ALABAMA",
-    "ALASKA",
-    "ARIZONA",
-    "ARKANSAS",
-    "CALIFORNIA",
-    "COLORADO",
-    "CONNECTICUT",
-    "DELAWARE",
-    "FLORIDA",
-    "GEORGIA",
-    "HAWAII",
-    "IDAHO",
-    "ILLINOIS",
-    "INDIANA",
-    "IOWA",
-    "KANSAS",
-    "KENTUCKY",
-    "LOUISIANA",
-    "MAINE",
-    "MARYLAND",
-    "MASSACHUSETTS",
-    "MICHIGAN",
-    "MINNESOTA",
-    "MISSISSIPPI",
-    "MISSOURI",
-    "MONTANA",
-    "NEBRASKA",
-    "NEVADA",
-    "NEW HAMPSHIRE",
-    "NEW JERSEY",
-    "NEW MEXICO",
-    "NEW YORK",
-    "NORTH CAROLINA",
-    "NORTH DAKOTA",
-    "OHIO",
-    "OKLAHOMA",
-    "OREGON",
-    "PENNSYLVANIA",
-    "RHODE ISLAND",
-    "SOUTH CAROLINA",
-    "SOUTH DAKOTA",
-    "TENNESSEE",
-    "TEXAS",
-    "UTAH",
-    "VERMONT",
-    "VIRGINIA",
-    "WASHINGTON",
-    "WEST VIRGINIA",
-    "WISCONSIN",
-    "WYOMING"
+    "DRINK LESS ALCOHOL",
+    "FIND A NEW JOB",
+    "GET BETTER SLEEP",
+    "IMPROVE DIET",
+    "IMPROVE FINANCES",
+    "IMPROVE FITNESS",
+    "IMPROVE MENTAL HEALTH",
+    "IMPROVE WORK-LIFE BALANCE",
+    "LEARN A NEW SKILL",
+    "LOSE WEIGHT",
+    "MAKE MORE TIME FOR HOBBIES",
+    "MAKE MORE TIME FOR LOVED ONES",
+    "MEDITATE REGULARLY",
+    "PERFORM BETTER AT WORK",
+    "READ MORE BOOKS",
+    "REDUCE SCREEN/SOCIAL MEDIA TIME",
+    "SPEND MORE TIME OUTDOORS",
+    "START A BUSINESS",
+    "STOP SMOKING",
+    "TRAVEL MORE",
+    "VOLUNTEER"
   ]
 }

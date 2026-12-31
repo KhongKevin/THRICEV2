@@ -1,0 +1,11 @@
+{
+  "status": "available",
+  "date": "2026-12-31",
+  "averageScore": 7.384544829167622,
+  "maxScore": 15,
+  "retrievedAt": "2026-12-31T18:58:01.601724+00:00",
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/stats"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-31",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5637,
+      "category": "Arts & Culture",
+      "answer": "Midnight",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The death of Danny Hansford in Savannah, GA inspired the John Berendt true crime book \"WHEN in the Garden of Good and Evil\"?"
+        },
+        {
+          "points": 2,
+          "question": "The title group is born precisely at the moment of India's independence in the Salman Rushdie work \"WHEN's Children\"?"
+        },
+        {
+          "points": 1,
+          "question": "Show the Bostonian riding through the night, Grant Wood borrowed a title from Longfellow for his painting \"The WHEN Ride of Paul Revere\"?"
+        }
+      ]
+    },
+    {
+      "id": 5649,
+      "category": "Science & Nature",
+      "answer": "Blobfish",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "\"Go home evolution, you're drunk\" is the caption on Kerryn Parkinson's viral photo of what fish?"
+        },
+        {
+          "points": 2,
+          "question": "SNL's Kate McKinnon once played a mermaid based on what soft-boned fish that lacks a swim bladder?"
+        },
+        {
+          "points": 1,
+          "question": "Hence its demeaning nickname, what deep-sea fish turns to \"mush\" when its rapidly depressurized?"
+        }
+      ]
+    },
+    {
+      "id": 5651,
+      "category": "Consumer Stuff",
+      "answer": "Sequins",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "A French name for a Venetian coin gave us the name of what decorative objects that were made of metal before the 19th century?"
+        },
+        {
+          "points": 2,
+          "question": "Though technically spangles have a hole at the top and diamanté are shaped like diamonds, both terms can be used interchangeably to refer to what material?"
+        },
+        {
+          "points": 1,
+          "question": "Olympic ice skaters and The Supremes help to popularize what material that's made up of several small and shiny ornaments strung in a \"sequence\"?"
+        }
+      ]
+    },
+    {
+      "id": 5644,
+      "category": "Social Sciences",
+      "answer": "Hannibal Barca",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "What brother of Mago and Hasdrubal won the battle of Lake Trasimene, and is depicted on modern currency in Tunisia?"
+        },
+        {
+          "points": 2,
+          "question": "Even after he was defeated by Scipio at the Battle of Zama, Ancient Romans would use the phrase \"WHO is at the gates\" to imply a looming dread?"
+        },
+        {
+          "points": 1,
+          "question": "A cannibal played by Anthony Hopkins shares his first name with what Carthaginian general who marched elephants over the Alps?"
+        }
+      ]
+    },
+    {
+      "id": 5650,
+      "category": "Entertainment",
+      "answer": "New Year's Eve",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Seth Meyer and Jessica Biel play expectant parents competing for a hospital bonus, in what 2011 Katherine Heigl comedy?"
+        },
+        {
+          "points": 2,
+          "question": "Ashton Kutcher and Lea Michele play two characters stuck in an elevator that nearly kiss at midnight, in what Garry Marshall movie?"
+        },
+        {
+          "points": 1,
+          "question": "2010's \"Valentines Day\" was followed up by what other star-studded holiday comedy that takes place on December 31st?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1281,
+    "dailyId": "1324",
+    "retrievedAt": "2026-12-31T18:58:00.599765+00:00"
+  }
+}
