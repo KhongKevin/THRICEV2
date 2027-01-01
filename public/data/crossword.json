@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "title": "The Mini Crossword",
   "width": 5,
   "height": 5,
   "grid": [
-    "#SAT#",
-    "SCRUB",
-    "PATTI",
-    "ABOUT",
-    "#SOS#"
+    "#CAR#",
+    "SUSHI",
+    "UPTON",
+    "BIRDS",
+    "#DOE#"
   ],
   "across": [
     {
-      "clue": "Earned a dog treat, perhaps",
-      "answer": "SAT",
+      "clue": "Rolls-Royce, e.g",
+      "answer": "CAR",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -21,8 +21,8 @@
       "direction": "across"
     },
     {
-      "clue": "Wash vigorously",
-      "answer": "SCRUB",
+      "clue": "Rolls with rice",
+      "answer": "SUSHI",
       "number": 4,
       "row": 1,
       "column": 0,
@@ -30,8 +30,8 @@
       "direction": "across"
     },
     {
-      "clue": "___ Smith, only National Book Award winner in the Rock and Roll Hall of Fame",
-      "answer": "PATTI",
+      "clue": "Pulitzer-winning author ___ Sinclair",
+      "answer": "UPTON",
       "number": 6,
       "row": 2,
       "column": 0,
@@ -39,8 +39,8 @@
       "direction": "across"
     },
     {
-      "clue": "Approximately",
-      "answer": "ABOUT",
+      "clue": "Frequent fliers",
+      "answer": "BIRDS",
       "number": 7,
       "row": 3,
       "column": 0,
@@ -48,8 +48,8 @@
       "direction": "across"
     },
     {
-      "clue": "Sailor's \"Help!\"",
-      "answer": "SOS",
+      "clue": "Female deer",
+      "answer": "DOE",
       "number": 8,
       "row": 4,
       "column": 1,
@@ -59,8 +59,8 @@
   ],
   "down": [
     {
-      "clue": "Picket line crossers",
-      "answer": "SCABS",
+      "clue": "Valentine's Day baby",
+      "answer": "CUPID",
       "number": 1,
       "row": 0,
       "column": 1,
@@ -68,8 +68,8 @@
       "direction": "down"
     },
     {
-      "clue": "\"Star Wars\" booper and beeper, familiarly",
-      "answer": "ARTOO",
+      "clue": "Prefix with physics",
+      "answer": "ASTRO",
       "number": 2,
       "row": 0,
       "column": 2,
@@ -77,8 +77,8 @@
       "direction": "down"
     },
     {
-      "clue": "Poofy skirts in a dress-up box",
-      "answer": "TUTUS",
+      "clue": "___ Island",
+      "answer": "RHODE",
       "number": 3,
       "row": 0,
       "column": 3,
@@ -86,8 +86,8 @@
       "direction": "down"
     },
     {
-      "clue": "Spot for a relaxing weekend",
-      "answer": "SPA",
+      "clue": "Underwater vehicle ... or, when reversed, a land vehicle",
+      "answer": "SUB",
       "number": 4,
       "row": 1,
       "column": 0,
@@ -95,8 +95,8 @@
       "direction": "down"
     },
     {
-      "clue": "Tiny amount",
-      "answer": "BIT",
+      "clue": "Counterpart of outs",
+      "answer": "INS",
       "number": 5,
       "row": 1,
       "column": 4,
@@ -113,6 +113,6 @@
     "name": "WordFinder by YourDictionary",
     "url": "https://wordfinder.yourdictionary.com/crosswords/new-york-times-mini-crossword/",
     "publisher": "The New York Times",
-    "retrievedAt": "2026-12-31T18:58:04.675842+00:00"
+    "retrievedAt": "2027-01-01T18:59:22.470911+00:00"
   }
 }

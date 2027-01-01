@@ -1,69 +1,87 @@
 {
-  "date": "2026-12-31",
-  "id": 969,
-  "title": "Most Popular New Year's Resolutions for 2027",
-  "metric": "Forbes survey asked respondents to select up to three resolutions from a list of choices",
+  "date": "2027-01-01",
+  "id": 970,
+  "title": "Tallest Buildings in the World",
+  "metric": "Height to architectural top (excludes antennas, satellite dishes, other bolted on parts)",
   "answers": [
     [
-      "Improve finances"
+      "Burj Khalifa"
     ],
     [
-      "Lose weight"
+      "Merdeka Maybank Tower"
     ],
     [
-      "Get better sleep"
+      "Shanghai Tower"
     ],
     [
-      "Improve mental health"
+      "Mecca Royal Clock Tower"
     ],
     [
-      "Improve fitness"
+      "Ping An Finance Centre"
     ],
     [
-      "Make more time for loved ones"
+      "Lotte World Tower"
     ],
     [
-      "Stop smoking"
+      "One World Trade Center"
     ],
     [
-      "Improve diet"
+      "Guangzhou CTF Finance Centre"
     ],
     [
-      "Travel more"
+      "Tianjin CTF Finance Centre"
     ],
     [
-      "Learn a new skill"
+      "CITIC Tower"
     ]
   ],
   "source": {
     "name": "Daily Tens",
     "url": "https://dailytens.com/",
-    "rankingName": "Forbes Health",
-    "rankingUrl": "https://www.forbes.com/health/mind/new-years-resolutions-statistics/",
-    "answerType": "resolutions",
-    "retrievedAt": "2026-12-31T18:58:03.518012+00:00"
+    "rankingName": "WIKI",
+    "rankingUrl": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+    "answerType": "buildings",
+    "retrievedAt": "2027-01-01T18:59:22.005331+00:00"
   },
   "possibleAnswers": [
-    "DRINK LESS ALCOHOL",
-    "FIND A NEW JOB",
-    "GET BETTER SLEEP",
-    "IMPROVE DIET",
-    "IMPROVE FINANCES",
-    "IMPROVE FITNESS",
-    "IMPROVE MENTAL HEALTH",
-    "IMPROVE WORK-LIFE BALANCE",
-    "LEARN A NEW SKILL",
-    "LOSE WEIGHT",
-    "MAKE MORE TIME FOR HOBBIES",
-    "MAKE MORE TIME FOR LOVED ONES",
-    "MEDITATE REGULARLY",
-    "PERFORM BETTER AT WORK",
-    "READ MORE BOOKS",
-    "REDUCE SCREEN/SOCIAL MEDIA TIME",
-    "SPEND MORE TIME OUTDOORS",
-    "START A BUSINESS",
-    "STOP SMOKING",
-    "TRAVEL MORE",
-    "VOLUNTEER"
+    "111 WEST 57TH STREET",
+    "270 PARK AVENUE",
+    "30 HUDSON YARDS",
+    "432 PARK AVENUE",
+    "BANK OF AMERICA TOWER",
+    "BURJ KHALIFA",
+    "CENTRAL PARK TOWER",
+    "CHANGSHA IFS T1",
+    "CITIC TOWER",
+    "EMPIRE STATE BUILDING",
+    "GUANGZHOU CTF FINANCE CENTRE",
+    "GUANGZHOU INTERNATIONAL FINANCE CENTER",
+    "INTERNATIONAL COMMERCE CENTRE",
+    "INTERNATIONAL LAND-SEA CENTER",
+    "KK100",
+    "LAKHTA CENTER",
+    "LANDMARK 81",
+    "LOTTE WORLD TOWER",
+    "MARINA 101",
+    "MECCA ROYAL CLOCK TOWER",
+    "MERDEKA MAYBANK TOWER",
+    "ONE VANDERBILT",
+    "ONE WORLD TRADE CENTER",
+    "PETRONAS TOWER 1",
+    "PETRONAS TOWER 2",
+    "PING AN FINANCE CENTRE",
+    "SHANDONG INTERNATIONAL FINANCIAL CENTER",
+    "SHANGHAI TOWER",
+    "SHANGHAI WORLD FINANCIAL CENTER",
+    "ST. REGIS CHICAGO",
+    "SUZHOU INTERNATIONAL FINANCIAL CENTER",
+    "TAIPEI 101",
+    "THE EXCHANGE 106",
+    "TIANJIN CTF FINANCE CENTRE",
+    "TRUMP INTERNATIONAL HOTEL AND TOWER",
+    "WILLIS TOWER",
+    "WUHAN CENTER",
+    "WUHAN GREENLAND CENTER",
+    "ZIFENG TOWER"
   ]
 }

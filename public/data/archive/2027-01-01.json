@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "title": "Today's Trivia",
+  "rounds": [
+    {
+      "id": 5641,
+      "category": "Social Sciences",
+      "answer": "Times Square",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Near the Knickerbocker Hotel, the Marriot Marquis boasts the largest LED sign found in what bow-tie shaped plaza off 42nd Street?"
+        },
+        {
+          "points": 2,
+          "question": "Originally called Longacre Square, what Manhattan intersection got its current name after Alfred Ochs moved his newspaper HQ there?"
+        },
+        {
+          "points": 1,
+          "question": "A Waterford Crystal ball gets dropped every New Years Eve in what NYC square that's right in the middle of Broadway?"
+        }
+      ]
+    },
+    {
+      "id": 5653,
+      "category": "Consumer Stuff",
+      "answer": "Mitten",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In a popular Ukrainian folk tale, various animals crawl inside what piece of lost clothing to stay warm and stretch it to bursting?"
+        },
+        {
+          "points": 2,
+          "question": "While its Eastern Peninsula is called the \"thumb,\" Michigan's Lower Peninsula is colloquially nicknamed for what winter clothing item?"
+        },
+        {
+          "points": 1,
+          "question": "Per the nursery rhyme, the \"Three Little Kittens\" each lose a pair of what hand warmers?"
+        }
+      ]
+    },
+    {
+      "id": 5647,
+      "category": "Science & Nature",
+      "answer": "Woodpecker",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "About the size of a crow, the likely extinct \"ivory-billed\" species of what bird was once the largest of its kind in the US?"
+        },
+        {
+          "points": 2,
+          "question": "A spongy skull and a 4 inch tongue that wraps around their heads when retracted provide much needed cushioning for the brains of what sapsucker relative?"
+        },
+        {
+          "points": 1,
+          "question": "What birds make nests, attract mates, search for food, and establish territory by drilling holes in tree trunks using their beaks?"
+        }
+      ]
+    },
+    {
+      "id": 5625,
+      "category": "Arts & Culture",
+      "answer": "Goat/Ram/Sheep",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "Repping the Earthly branch symbol wèi, what animal is about to get its turn on the Chinese zodiac?"
+        },
+        {
+          "points": 2,
+          "question": "Smack dab between horse and monkey, Caprinae is the taxonomic subfamily of what barnyard animal that's about to enter a fire year?"
+        },
+        {
+          "points": 1,
+          "question": "Apparently destined for greatness, Babe Ruth and Billie Jean King were born under what animal on the Chinese zodiac?"
+        }
+      ]
+    },
+    {
+      "id": 5652,
+      "category": "Entertainment",
+      "answer": "2027",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "The copyrights on Boris Karloff's \"Frankenstein\" and Bela Lugosi's \"Dracula\" are set to expire in what year?"
+        },
+        {
+          "points": 2,
+          "question": "The sci-fi movies \"Children of Men\" and \"Babylon A.D.\" are set in the far flung future of what year?"
+        },
+        {
+          "points": 1,
+          "question": "Franchise sequels \"Sonic the Hedgehog 4\" and \"Shrek 5\" are scheduled to come out in what year?"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "name": "Thrice by Geeks Who Drink",
+    "url": "https://thrice.geekswhodrink.com/",
+    "quizNumber": 1282,
+    "dailyId": "1325",
+    "retrievedAt": "2027-01-01T18:59:19.284160+00:00"
+  }
+}
