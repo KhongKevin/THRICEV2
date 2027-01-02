@@ -1,104 +1,104 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "title": "Today's Trivia",
   "rounds": [
     {
-      "id": 5641,
+      "id": 5645,
       "category": "Social Sciences",
-      "answer": "Times Square",
+      "answer": "Tutankhamen",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "Near the Knickerbocker Hotel, the Marriot Marquis boasts the largest LED sign found in what bow-tie shaped plaza off 42nd Street?"
+          "question": "The worship of the god Aten was ended by what son of Akenaten who moved the Egyptian capital back to Thebes?"
         },
         {
           "points": 2,
-          "question": "Originally called Longacre Square, what Manhattan intersection got its current name after Alfred Ochs moved his newspaper HQ there?"
+          "question": "Scholars debate whether malaria, sickle-cell anemia, or a chariot accident caused what stepson of Nefertiti to die so young?"
         },
         {
           "points": 1,
-          "question": "A Waterford Crystal ball gets dropped every New Years Eve in what NYC square that's right in the middle of Broadway?"
+          "question": "In 1922, Howard Carter discovered the tomb of what boy pharaoh and inspiration for a novelty song by Steve Martin?"
         }
       ]
     },
     {
-      "id": 5653,
-      "category": "Consumer Stuff",
-      "answer": "Mitten",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "In a popular Ukrainian folk tale, various animals crawl inside what piece of lost clothing to stay warm and stretch it to bursting?"
-        },
-        {
-          "points": 2,
-          "question": "While its Eastern Peninsula is called the \"thumb,\" Michigan's Lower Peninsula is colloquially nicknamed for what winter clothing item?"
-        },
-        {
-          "points": 1,
-          "question": "Per the nursery rhyme, the \"Three Little Kittens\" each lose a pair of what hand warmers?"
-        }
-      ]
-    },
-    {
-      "id": 5647,
+      "id": 5646,
       "category": "Science & Nature",
-      "answer": "Woodpecker",
+      "answer": "Fireworks",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "About the size of a crow, the likely extinct \"ivory-billed\" species of what bird was once the largest of its kind in the US?"
+          "question": "Typically strontium is used for reds, barium for greens, and coppers for blues when making what highly regulated consumer goods?"
         },
         {
           "points": 2,
-          "question": "A spongy skull and a 4 inch tongue that wraps around their heads when retracted provide much needed cushioning for the brains of what sapsucker relative?"
+          "question": "Tang Dynasty alchemists were mixing potassium nitrate and sulfur when they inadvertently invented what precursor to the cannon?"
         },
         {
           "points": 1,
-          "question": "What birds make nests, attract mates, search for food, and establish territory by drilling holes in tree trunks using their beaks?"
+          "question": "Celebrations like Diwali, the 4th of July, and Chinese New Year all involve a lot of \"oohs\" and \"ahhs\" elicited by what colorful pyrotechnics?"
         }
       ]
     },
     {
-      "id": 5625,
-      "category": "Arts & Culture",
-      "answer": "Goat/Ram/Sheep",
-      "aliases": [],
-      "clues": [
-        {
-          "points": 3,
-          "question": "Repping the Earthly branch symbol wèi, what animal is about to get its turn on the Chinese zodiac?"
-        },
-        {
-          "points": 2,
-          "question": "Smack dab between horse and monkey, Caprinae is the taxonomic subfamily of what barnyard animal that's about to enter a fire year?"
-        },
-        {
-          "points": 1,
-          "question": "Apparently destined for greatness, Babe Ruth and Billie Jean King were born under what animal on the Chinese zodiac?"
-        }
-      ]
-    },
-    {
-      "id": 5652,
+      "id": 5654,
       "category": "Entertainment",
-      "answer": "2027",
+      "answer": "Steven Universe",
       "aliases": [],
       "clues": [
         {
           "points": 3,
-          "question": "The copyrights on Boris Karloff's \"Frankenstein\" and Bela Lugosi's \"Dracula\" are set to expire in what year?"
+          "question": "The song \"Love Like You\" and the self-parodying show-within-a-show \"Crying Breakfast Friends\" were created by Rebecca Sugar for what cartoon?"
         },
         {
           "points": 2,
-          "question": "The sci-fi movies \"Children of Men\" and \"Babylon A.D.\" are set in the far flung future of what year?"
+          "question": "Peridot, Lapis Lazuli, and Garnet are noted members of the Crystal Gems, a rebel force defending Earth in what 2010s Cartoon Network series?"
         },
         {
           "points": 1,
-          "question": "Franchise sequels \"Sonic the Hedgehog 4\" and \"Shrek 5\" are scheduled to come out in what year?"
+          "question": "The child of a human and a sentient space-rock, our protagonist must train to unlock his \"celestial\" powers in the show \"Steven WHO\"?"
+        }
+      ]
+    },
+    {
+      "id": 5638,
+      "category": "Arts & Culture",
+      "answer": "Janus",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "To signify war or peace, the Ancient Romans would open and close the temple doors dedicated to what god who Ovid called the \"janitor of the celestial court\"?"
+        },
+        {
+          "points": 2,
+          "question": "What Roman god of beginnings and transitions is typically depicted with two faces, one eating and one drinking?"
+        },
+        {
+          "points": 1,
+          "question": "The first month of the calendar year is named after what five-letter deity and heavenly gatekeeper?"
+        }
+      ]
+    },
+    {
+      "id": 5655,
+      "category": "Consumer Stuff",
+      "answer": "Allstate",
+      "aliases": [],
+      "clues": [
+        {
+          "points": 3,
+          "question": "In 2026, Judy Greer became the latest spokesperson for what insurance company based in Illinois?"
+        },
+        {
+          "points": 2,
+          "question": "Personifying various disasters, Dean Winters has appeared as a raccoon, a distracted teenager, and a fallen tree branch in ads for what company?"
+        },
+        {
+          "points": 1,
+          "question": "Dennis Haysbert used to repeatedly ask the question \"Are you in good hands?\" in commercials for what American insurer that starts with \"A\"?"
         }
       ]
     }
@@ -106,8 +106,8 @@
   "source": {
     "name": "Thrice by Geeks Who Drink",
     "url": "https://thrice.geekswhodrink.com/",
-    "quizNumber": 1282,
-    "dailyId": "1325",
-    "retrievedAt": "2027-01-01T18:59:19.284160+00:00"
+    "quizNumber": 1283,
+    "dailyId": "1326",
+    "retrievedAt": "2027-01-02T17:31:13.209155+00:00"
   }
 }
